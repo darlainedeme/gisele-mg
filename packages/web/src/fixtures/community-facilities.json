@@ -1,0 +1,295 @@
+{
+ "_source": "Two invented places, in the shape of GET /api/runs/{id}/community/facilities: a town with a school and a hospital just outside it, and a village with neither.",
+ "town": {
+  "population": {
+   "band": null,
+   "note": "households x persons per household, from the 2017 census (INE, IV RGPH 2017)",
+   "sources": [
+    "ine-districts-2017@v1"
+   ],
+   "status": "computed",
+   "tag": "measured",
+   "unit": "people",
+   "value": 12000.0,
+   "source": "block2.summary.persons"
+  },
+  "facilities": {
+   "school": {
+    "mapped_facilities": {
+     "value": 8,
+     "unit": "facilities",
+     "source": "block2.summary.by_subtype[public/school]",
+     "tag": "proxy"
+    },
+    "people_per_facility": {
+     "value": 1500.0,
+     "unit": "people/school",
+     "source": [
+      "block2.summary.persons",
+      "block2.summary.by_subtype[public/school]"
+     ],
+     "tag": "proxy"
+    }
+   },
+   "health": {
+    "mapped_facilities": {
+     "value": 6,
+     "unit": "facilities",
+     "source": "block2.summary.by_subtype[public/health]",
+     "tag": "proxy"
+    },
+    "people_per_facility": {
+     "value": 2000.0,
+     "unit": "people/health unit",
+     "source": [
+      "block2.summary.persons",
+      "block2.summary.by_subtype[public/health]"
+     ],
+     "tag": "proxy"
+    }
+   },
+   "clinic": {
+    "mapped_facilities": {
+     "value": 0,
+     "unit": "facilities",
+     "source": "block2/layers/facilities.json, distinct in-site clinic or health centre IDs in the official health list",
+     "tag": "proxy"
+    },
+    "people_per_facility": {
+     "value": null,
+     "unit": "people/clinic",
+     "source": [
+      "block2.summary.persons",
+      "block2/layers/facilities.json, distinct in-site clinic or health centre IDs in the official health list"
+     ],
+     "tag": "proxy"
+    }
+   }
+  },
+  "outside": {
+   "status": "available",
+   "nearest": {
+    "school": {
+     "id": "school-1",
+     "name": "Escola Secundaria Exemplo",
+     "category": "school",
+     "level": "secondary",
+     "distance_km": 0.12,
+     "location": [
+      34.751,
+      -23.061
+     ],
+     "source": {
+      "layer": "block2/layers/facilities.json",
+      "dataset": null,
+      "name": "ingd-schools@2022-12-22",
+      "url": null,
+      "edition": null,
+      "vintage": "2022"
+     },
+     "tag": "proxy"
+    },
+    "health": {
+     "id": "hospital-1",
+     "name": "Hospital Rural Exemplo",
+     "category": "hospital",
+     "level": null,
+     "distance_km": 0.34,
+     "location": [
+      34.753,
+      -23.063
+     ],
+     "source": {
+      "layer": "block2/layers/facilities.json",
+      "dataset": "overture-places",
+      "name": "Overture places",
+      "url": "https://docs.overturemaps.org/guides/places/",
+      "edition": null,
+      "vintage": null
+     },
+     "tag": "proxy"
+    },
+    "clinic": null
+   },
+   "nearest_larger": {
+    "school": {
+     "id": "school-1",
+     "name": "Escola Secundaria Exemplo",
+     "category": "school",
+     "level": "secondary",
+     "distance_km": 0.12,
+     "location": [
+      34.751,
+      -23.061
+     ],
+     "source": {
+      "layer": "block2/layers/facilities.json",
+      "dataset": null,
+      "name": "ingd-schools@2022-12-22",
+      "url": null,
+      "edition": null,
+      "vintage": "2022"
+     },
+     "tag": "proxy"
+    },
+    "health": {
+     "id": "hospital-1",
+     "name": "Hospital Rural Exemplo",
+     "category": "hospital",
+     "level": null,
+     "distance_km": 0.34,
+     "location": [
+      34.753,
+      -23.063
+     ],
+     "source": {
+      "layer": "block2/layers/facilities.json",
+      "dataset": "overture-places",
+      "name": "Overture places",
+      "url": "https://docs.overturemaps.org/guides/places/",
+      "edition": null,
+      "vintage": null
+     },
+     "tag": "proxy"
+    }
+   },
+   "searched": {
+    "mapped_places_m": 1000.0,
+    "official_lists_m": 100.0,
+    "basis": "block 2 keeps mapped places within the larger of the site's buffer and 1 km of the outline, and the official lists' points only within the official match distance, so a facility farther out is not in the saved layer",
+    "source": [
+     "block2.twin.LAYER_CLIP_M",
+     "aoi.buffer_m",
+     "block2.parameters.official_match_m"
+    ]
+   },
+   "not_found": {
+    "school": null,
+    "health": null,
+    "clinic": "No clinic found within 1 km of the outline."
+   },
+   "not_found_larger": {
+    "school": null,
+    "health": null
+   },
+   "basis": "straight-line distance from the site outline to a saved facility point",
+   "larger_types": {
+    "school": "secondary, technical or higher education",
+    "health": "hospital"
+   },
+   "source": "block2/layers/facilities.json",
+   "units": {
+    "distance_km": "km",
+    "location": "WGS84 degrees"
+   }
+  }
+ },
+ "village": {
+  "population": {
+   "band": null,
+   "note": "households x persons per household, from the 2017 census (INE, IV RGPH 2017)",
+   "sources": [
+    "ine-districts-2017@v1"
+   ],
+   "status": "computed",
+   "tag": "measured",
+   "unit": "people",
+   "value": 1900.0,
+   "source": "block2.summary.persons"
+  },
+  "facilities": {
+   "school": {
+    "mapped_facilities": {
+     "value": 1,
+     "unit": "facilities",
+     "source": "block2.summary.by_subtype[public/school]",
+     "tag": "proxy"
+    },
+    "people_per_facility": {
+     "value": 1900.0,
+     "unit": "people/school",
+     "source": [
+      "block2.summary.persons",
+      "block2.summary.by_subtype[public/school]"
+     ],
+     "tag": "proxy"
+    }
+   },
+   "health": {
+    "mapped_facilities": {
+     "value": 0,
+     "unit": "facilities",
+     "source": "block2.summary.by_subtype[public/health]",
+     "tag": "proxy"
+    },
+    "people_per_facility": {
+     "value": null,
+     "unit": "people/health unit",
+     "source": [
+      "block2.summary.persons",
+      "block2.summary.by_subtype[public/health]"
+     ],
+     "tag": "proxy"
+    }
+   },
+   "clinic": {
+    "mapped_facilities": {
+     "value": 0,
+     "unit": "facilities",
+     "source": "block2/layers/facilities.json, distinct in-site clinic or health centre IDs in the official health list",
+     "tag": "proxy"
+    },
+    "people_per_facility": {
+     "value": null,
+     "unit": "people/clinic",
+     "source": [
+      "block2.summary.persons",
+      "block2/layers/facilities.json, distinct in-site clinic or health centre IDs in the official health list"
+     ],
+     "tag": "proxy"
+    }
+   }
+  },
+  "outside": {
+   "status": "available",
+   "nearest": {
+    "school": null,
+    "health": null,
+    "clinic": null
+   },
+   "nearest_larger": {
+    "school": null,
+    "health": null
+   },
+   "searched": {
+    "mapped_places_m": 1000.0,
+    "official_lists_m": 100.0,
+    "basis": "block 2 keeps mapped places within the larger of the site's buffer and 1 km of the outline, and the official lists' points only within the official match distance, so a facility farther out is not in the saved layer",
+    "source": [
+     "block2.twin.LAYER_CLIP_M",
+     "aoi.buffer_m",
+     "block2.parameters.official_match_m"
+    ]
+   },
+   "not_found": {
+    "school": "No school found within 1 km of the outline.",
+    "health": "No health facility found within 1 km of the outline.",
+    "clinic": "No clinic found within 1 km of the outline."
+   },
+   "not_found_larger": {
+    "school": "No secondary, technical or higher school found within 1 km of the outline.",
+    "health": "No hospital found within 1 km of the outline."
+   },
+   "basis": "straight-line distance from the site outline to a saved facility point",
+   "larger_types": {
+    "school": "secondary, technical or higher education",
+    "health": "hospital"
+   },
+   "source": "block2/layers/facilities.json",
+   "units": {
+    "distance_km": "km",
+    "location": "WGS84 degrees"
+   }
+  }
+ }
+}

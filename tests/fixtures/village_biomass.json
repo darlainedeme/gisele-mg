@@ -1,0 +1,53 @@
+{
+ "design_year": 6,
+ "dung": {
+  "budget_kwh": 50000.0,
+  "fuel_amount": 27777.8,
+  "fuel_unit": "m3/yr of biogas",
+  "kg_per_kwh": 13.888888888888888,
+  "source": "glw4@2015-cattle-dvn-LHBICE-v1"
+ },
+ "note": "An invented village's biomass: a year of crop residues by harvest and of dung. The crop calendar is the tool's own, the amounts are made up.",
+ "residues": {
+  "budget_kwh": 1590500.0,
+  "cohorts": [
+   {
+    "crop": "millet",
+    "expires": "10-30",
+    "kwh": 500.0,
+    "release_index": 119,
+    "released": "04-30",
+    "usable_days": 183
+   },
+   {
+    "crop": "rice",
+    "expires": "11-01",
+    "kwh": 30000.0,
+    "release_index": 120,
+    "released": "05-01",
+    "usable_days": 184
+   },
+   {
+    "crop": "maize",
+    "expires": "11-24",
+    "kwh": 1500000.0,
+    "release_index": 143,
+    "released": "05-24",
+    "usable_days": 184
+   },
+   {
+    "crop": "sorghum",
+    "expires": "12-19",
+    "kwh": 60000.0,
+    "release_index": 169,
+    "released": "06-19",
+    "usable_days": 183
+   }
+  ],
+  "fuel_amount": 2067.7,
+  "fuel_unit": "t/yr of dry residue",
+  "kg_per_kwh": 1.3,
+  "opening": "steady",
+  "source": "mapspam-2020@2020-v2r2"
+ }
+}

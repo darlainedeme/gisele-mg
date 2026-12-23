@@ -1,0 +1,38 @@
+activity_id,name,sector,group,model,seasonality_id,pin_only
+hammer_mill,"Hammer mill (maize, sorghum)",agro-processing,village,mill,staple_harvest,false
+cassava_grater,Cassava grater,agro-processing,village,grater,flat,false
+rice_huller,Rice huller,agro-processing,village,huller,rice_harvest,false
+oil_expeller,Oil expeller,agro-processing,surplus,expeller,oilseed_harvest,false
+grain_dryer,Grain or crop dryer,agro-processing,village,service,harvest_weeks,false
+thresher_sheller,Thresher or sheller,agro-processing,village,sheller,harvest_weeks,false
+feed_mill,Feed mill,livestock and dairy,surplus,service,flat,false
+cold_room,Cold room (walk-in),fishing and cold chain,surplus,cold_room,fish_catch,false
+ice_maker,Ice maker,fishing and cold chain,surplus,ice,fish_catch,false
+chest_freezer,"Chest freezer (fish, drinks)",fishing and cold chain,local,service,fish_catch,false
+fish_dryer,Electric fish dryer,fishing and cold chain,surplus,service,fish_catch,false
+milk_chiller,Milk chiller or bulk cooler,livestock and dairy,surplus,milk,milk_flush,false
+egg_incubator,Egg incubator,livestock and dairy,local,service,flat,false
+poultry_brooder,Poultry brooder,livestock and dairy,local,service,flat,false
+irrigation_pump,Irrigation pump,irrigation,surplus,irrigation,dry_season,false
+water_kiosk,Water kiosk,water,local,water_kiosk,dry_season,false
+welding,Welding and metalwork,manufacturing,local,service,flat,false
+carpentry,Carpentry workshop,manufacturing,local,service,flat,false
+sawmill,Sawmill,manufacturing,surplus,service,flat,false
+brick_press,Brick press (electric),manufacturing,local,service,flat,false
+soap_making,Soap making,manufacturing,local,service,flat,false
+bakery,Bakery oven,manufacturing,local,service,flat,false
+barber,Barber,trade and services,local,service,flat,false
+hair_salon,Hair salon,trade and services,local,service,flat,false
+tailoring,Tailoring,trade and services,local,service,flat,false
+phone_charging,Phone charging,digital,local,service,flat,false
+mobile_money,Mobile-money agent,digital,local,service,flat,false
+bar_restaurant,Bar or restaurant,hospitality,local,service,flat,false
+shop,"Shop (fridge, lighting)",trade and services,local,service,flat,false
+agro_input_shop,Agro-input shop,trade and services,local,service,flat,false
+cinema_tv,Cinema or TV hall,hospitality,local,service,flat,false
+guest_house,Guest house,hospitality,hospitality,service,flat,false
+school_ict,School ICT room,public and community,public,public,school_terms,false
+vaccine_fridge,Vaccine fridge (health post),public and community,public,public,flat,false
+street_lighting,Street lighting,public and community,public,public,flat,false
+telecom_tower,Telecom tower (anchor),digital,anchor,anchor,flat,false
+mine_anchor,"Mine (anchor, user pin only)",mining,anchor,anchor,flat,true

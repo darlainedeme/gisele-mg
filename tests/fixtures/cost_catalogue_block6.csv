@@ -1,0 +1,88 @@
+id,category,item,unit,bought,low,central,high,status,source_to_check,notes
+pv_module,generation,PV modules landed at port,USD/Wp,imported,0.18,0.25,0.35,placeholder,IRENA 2025; supplier quotes,landed price not ex-works
+pv_mounting,generation,PV mounting structure,USD/Wp,imported,0.08,0.12,0.18,placeholder,IRENA 2025; AMDA 2024,ground-mounted
+pv_dc_bos,generation,DC cabling and combiner boxes,USD/Wp,imported,0.03,0.05,0.08,placeholder,IRENA 2025,
+inverter_pv,generation,PV or hybrid inverter,USD/kW,imported,120,180,260,placeholder,IRENA 2025; supplier quotes,
+battery_inverter,storage,Battery inverter-charger,USD/kW,imported,200,300,450,placeholder,supplier quotes,
+battery_lfp,storage,LFP battery,USD/kWh usable,imported,200,300,420,placeholder,IRENA 2025; BNEF,default chemistry
+battery_leadacid,storage,Lead-acid battery,USD/kWh usable,imported,150,220,300,placeholder,supplier quotes,selectable alternative
+battery_bms_enclosure,storage,BMS and enclosure,% of battery cost,imported,5,8,12,placeholder,supplier quotes,
+genset,generation,Diesel generator,USD/kW,imported,250,400,600,placeholder,supplier quotes,size-class curve later
+wind_small,generation,Small wind turbine,USD/kW,imported,2500,3500,5000,placeholder,IRENA 2025,only when block 5 flag is on
+monitoring,generation,Monitoring and remote control,USD/site,imported,2000,5000,10000,placeholder,AMDA 2024; operator quotes,
+earthing_protection,generation,Earthing and protection at power house,USD/site,imported,1500,3000,6000,placeholder,EPC quotes,
+powerhouse,site,Power house building,USD/m2,local,150,250,400,placeholder,local quotes,
+fencing,site,Fencing,USD/m,local,15,25,40,placeholder,local quotes,
+civil_works,site,Civil works and access,USD/site,local,3000,8000,15000,placeholder,local quotes,
+land_lease,site,Land lease,USD/ha/yr,local,100,500,1500,placeholder,field plan,block 11 collects
+lv_abc_4x16,network,LV aerial bundled cable 4x16,USD/m,imported,3,5,8,placeholder,supplier quotes; Aleks catalogue,
+lv_abc_4x35,network,LV aerial bundled cable 4x35,USD/m,imported,5,8,12,placeholder,supplier quotes; Aleks catalogue,
+lv_abc_4x50,network,LV aerial bundled cable 4x50,USD/m,imported,6,10,15,placeholder,supplier quotes; Aleks catalogue,
+lv_abc_4x70,network,LV aerial bundled cable 4x70,USD/m,imported,8,13,19,placeholder,supplier quotes; Aleks catalogue,
+lv_abc_4x95,network,LV aerial bundled cable 4x95,USD/m,imported,10,16,24,placeholder,supplier quotes; Aleks catalogue,
+trenching,network,Trenching and backfill,USD/m,local,5,10,20,placeholder,local quotes,by surface type later
+pole_wood_9m,network,Wooden pole 9 m,USD/each,local,80,150,250,placeholder,local quotes,
+pole_concrete_9m,network,Concrete pole 9 m,USD/each,local,150,280,450,placeholder,local quotes,
+pole_hardware,network,Pole hardware and insulators,USD/pole,imported,20,40,70,placeholder,supplier quotes,
+stay,network,Stay set,USD/each,local,30,50,80,placeholder,supplier quotes,
+earthing_pole,network,Earthing set per pole,USD/each,local,20,40,70,placeholder,supplier quotes,
+switch_sectionaliser,network,Sectionalising switch,USD/each,imported,300,600,1200,placeholder,supplier quotes,
+breaker_feeder,network,Feeder breaker,USD/each,imported,200,400,800,placeholder,supplier quotes,
+transformer,network,Distribution transformer,USD/kVA,imported,50,80,120,placeholder,supplier quotes,MV option only
+mv_line,network,MV overhead line,USD/km,imported,8000,15000,25000,placeholder,ESMAP 2022; utility unit costs,MV option only
+meter_1ph,connections,Prepaid meter single-phase,USD/each,imported,50,80,130,placeholder,AMDA 2024; supplier quotes,
+meter_3ph,connections,Prepaid meter three-phase,USD/each,imported,150,250,400,placeholder,supplier quotes,
+meter_anchor,connections,Anchor meter with CTs,USD/each,imported,400,700,1200,placeholder,supplier quotes,
+drop_cable,connections,Service drop cable,USD/m,imported,1.0,1.8,3.0,placeholder,supplier quotes,
+drop_fittings,connections,Service drop fittings,USD/drop,imported,15,30,50,placeholder,supplier quotes,
+indoor_readyboard,connections,Household ready-board or indoor wiring,USD/household,local,25,45,80,placeholder,AMDA 2024; operator quotes,
+indoor_commercial,connections,Commercial installation,USD/each,local,80,150,300,placeholder,local quotes,
+design_engineering,soft,Design and engineering,% of hardware,imported,3,5,8,placeholder,ESMAP 2022,
+permitting,soft,Permits and licence,USD/site,local,500,2000,5000,placeholder,country table,country rule overrides
+community_engagement,soft,Community engagement,USD/site,local,1000,3000,6000,placeholder,ESMAP 2022,
+project_development,soft,Project development,% of hardware,imported,3,6,10,placeholder,AMDA 2024,
+installation_labour,soft,Installation labour,% of hardware,local,8,12,18,placeholder,AMDA 2024; local rates,
+transport_rate,soft,Transport,USD/tonne-km,local,0.08,0.15,0.30,placeholder,freight quotes,needs component weights
+transport_minimum,soft,Transport minimum,USD/site,local,1000,2500,5000,placeholder,freight quotes,
+insurance,soft,Insurance,% of capex/yr,imported,0.5,1.0,2.0,placeholder,operator data,
+spare_parts,soft,Spare parts,% of hardware,imported,1,2,4,placeholder,ESMAP 2022,
+contingency,soft,Contingency,% of capex,imported,5,10,15,placeholder,convention,
+staff_technician,opex,Technician,USD/month,local,150,300,500,placeholder,country labour rates,
+staff_sales,opex,Sales and collection agent,USD/month,local,100,200,350,placeholder,country labour rates,
+staff_guard,opex,Guard,USD/month,local,60,120,200,placeholder,country labour rates,
+staff_manager,opex,Manager or administrator,USD/month,local,300,600,1000,placeholder,country labour rates,
+om_pv,opex,PV maintenance,% of PV capex/yr,imported,0.5,1.0,1.5,placeholder,IRENA 2025,
+om_battery,opex,Battery maintenance,% of battery capex/yr,imported,1,2,3,placeholder,supplier data,
+om_genset,opex,Generator maintenance,USD/operating hour,imported,0.5,1.0,2.0,placeholder,supplier data,
+om_network,opex,Network maintenance,% of network capex/yr,local,1,2,3,placeholder,ESMAP 2022,
+communication,opex,Communication and data,USD/month,local,20,50,100,placeholder,operator data,
+transport_opex,opex,Operating transport,USD/month,local,50,150,300,placeholder,operator data (AMDA benchmarking),
+collection_fees,opex,Mobile money and bank fees,% of revenue,local,1,2,3,placeholder,AMDA 2024,
+life_pv,lifetime,PV modules,years,n/a,20,25,30,placeholder,IRENA 2025,
+life_inverter,lifetime,Inverters,years,n/a,8,10,15,placeholder,supplier data,
+life_battery_lfp,lifetime,LFP battery,years or cycles,n/a,8 or 3000,10 or 4500,15 or 6000,placeholder,supplier data,earlier of the two
+life_battery_leadacid,lifetime,Lead-acid battery,years or cycles,n/a,3 or 800,5 or 1200,7 or 1800,placeholder,supplier data,earlier of the two
+life_genset,lifetime,Diesel generator,operating hours,n/a,15000,20000,30000,placeholder,supplier data,
+life_meter,lifetime,Meters,years,n/a,8,10,15,placeholder,supplier data,
+life_poles,lifetime,Poles,years,n/a,15,25,40,placeholder,supplier data,wood lower
+life_cable,lifetime,Cables,years,n/a,25,30,40,placeholder,supplier data,
+shs_kit_50,alternative,Solar home system kit 50 W (panel + battery + lights + phone charging) cash retail,USD/kit,imported,120,180,260,placeholder,GOGLA sales data; Lighting Global; retail scan,for the solar-home-system benchmark in block 9
+shs_kit_100,alternative,Solar home system kit 100 W (TV-capable) cash retail,USD/kit,imported,250,400,600,placeholder,GOGLA; Lighting Global,
+shs_kit_200,alternative,Solar home system kit 200 W (fridge-capable) cash retail,USD/kit,imported,600,900,1400,placeholder,GOGLA; d.light and Sun King price lists,
+shs_payg_uplift,alternative,PAYG total payments over cash price,ratio,n/a,1.3,1.6,2.0,placeholder,GOGLA PAYG reports; 60 Decibels,applies when the household buys on PAYG
+life_shs,lifetime,Solar home system kit,years,n/a,3,5,8,placeholder,GOGLA; Lighting Global quality assurance,battery sets the life
+freight_road_paved,soft,Road freight on paved roads,USD/tonne-km,local,0.05,0.09,0.15,placeholder,AfDB and World Bank corridor freight studies; freight quotes,rate applied on the AfTS-Db paved segments of the route
+freight_road_unpaved,soft,Road freight on unpaved roads and tracks,USD/tonne-km,local,0.10,0.20,0.40,placeholder,freight quotes,rate applied on unpaved segments and the last mile
+freight_inland_water,soft,Inland waterway freight (lake or river),USD/tonne-km,local,0.03,0.06,0.12,placeholder,freight quotes; Lake Victoria operators,for island and lakeshore sites
+freight_rail,soft,Rail freight,USD/tonne-km,local,0.03,0.05,0.10,placeholder,AfTS-Db rail cost table; national railway tariffs,only where the route uses a rail corridor
+port_handling,soft,Port handling and clearing,USD/tonne,local,20,40,80,placeholder,port tariff schedules; freight forwarders,charged once at the port of entry
+grid_mv_line_33kv,grid_extension,MV line 33 kV overhead,USD/km,imported,8000,15000,25000,placeholder,ESMAP ESM227; OnSSET defaults; country utility,routed length along roads
+grid_mv_line_11kv,grid_extension,MV line 11 kV overhead,USD/km,imported,6000,11000,18000,placeholder,ESMAP ESM227; OnSSET defaults,
+grid_swer_line,grid_extension,Single-wire earth return line,USD/km,imported,3000,6000,9000,placeholder,ESMAP ESM227,where the country uses SWER
+grid_transformer,grid_extension,MV/LV transformer incl. installation,USD/kVA,imported,40,70,120,placeholder,utility price lists; OnSSET defaults,
+grid_terrain_multiplier,grid_extension,Terrain and crossing multiplier on line cost,factor,local,1.0,1.2,1.6,placeholder,block 7 cost surface,
+grid_line_om,grid_extension,MV line O&M,% capex/yr,local,1,2,3,placeholder,OnSSET defaults,
+grid_cost_of_supply,grid_extension,Utility cost of supply at MV,USD/kWh,local,0.06,0.10,0.16,placeholder,utility tariff filings (EDM for MOZ),not the retail tariff
+grid_td_losses,grid_extension,T&D losses to the MV point,%,local,10,15,25,placeholder,utility annual reports; World Bank WDI,
+grid_outage_hours,grid_extension,Grid outage hours,h/yr,local,100,500,1500,placeholder,World Bank Enterprise Surveys,valued at the cost of lost load
+grid_connection_fee,grid_extension,Utility connection fee paid by the household,USD/connection,local,10,50,150,placeholder,utility connection policy,

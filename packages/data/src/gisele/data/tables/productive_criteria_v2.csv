@@ -1,0 +1,198 @@
+activity_id,criterion_id,component,feature,function,a_low,a_central,a_high,b_low,b_central,b_high,classes,gate,g_low,g_central,g_high,weight,unknown_score,unknown_gate,source,quality
+agro_input_shop,cropland,resource,cropland_share_5km,ramp,0.05,0.05,0.05,0.3,0.3,0.3,,,,,,1,0.5,pass,ASSUMPTION: farm inputs sell where fields are,ASSUMPTION
+agro_input_shop,road_access,resource,road_access_score,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"road class at the site, class{paved 1.0; unpaved all-weather 0.7; track 0.3}: direction from Abegaz and Ngoboka 2023, values ASSUMPTION",ASSUMPTION
+agro_input_shop,economic_mass,market,mass_ghijklm_25km,ramp,p50,p50,p50,p95,p95,p95,,,,,,0.1,0,pass,"Schlosser and Russell 2026 (CCG pre-release, CC BY 4.0), sector mass within 25 km; weight at most 0.1 of the market term",ASSUMPTION
+agro_input_shop,town_10k,market,tt_10k_h,decay,2,4,8,,,,,,,,,1,0.5,pass,"Nagler and Naude 2014 IZA DP 8008 p.17, a gentle gradient",measured SSA
+agro_input_shop,households,demand,households,ramp,150,150,150,600,600,600,,,,,,0.75,0.5,pass,ASSUMPTION,ASSUMPTION
+agro_input_shop,market_room,demand,room_share.agro_input_shop,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"1 - existing / expected units, expected from the catalogue's units per 1,000 households; the existing count is block 4's layer one and the user's pins; ramp and weight ASSUMPTION",ASSUMPTION
+agro_input_shop,wealth,demand,rwi,ramp,-1,-1,-1,0.5,0.5,0.5,,,,,,0.25,0.5,pass,Nagler and Naude 2017: wealth raises enterprise operation; ramp ASSUMPTION (prototype 5.3),measured SSA
+agro_input_shop,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+archetype.fishing,landing,strength,landing_tag,flag,,,,,,,true:1;false:0,,,,,0.5,0,pass,"a pier, quay, slipway, fish market or port within 1 km (OSM tags through Overture, AfTS-Db ports); half weight because tags are sparse (2 of 5 known fishing places have one); ASSUMPTION, tagged default",ASSUMPTION
+archetype.fishing,market,strength,tt_50k_h,decay,2,3,5,,,,,,,,,1,0.5,pass,"fresh fish needs a market: travel time to a town of 50,000; PRODUSE's Kiyindi and Ssenyi lie 35 to 40 km of dirt road from the highway; half-distance ASSUMPTION, tagged default",ASSUMPTION
+archetype.fishing,shore,strength,shore_building_share,ramp,0,0,0,0.3,0.5,0.7,,,,,,1,0.5,pass,"the share of buildings within 300 m of fishable water: how much of the settlement lives on the shore; ramp ASSUMPTION, tagged default",ASSUMPTION
+archetype.fishing,size,strength,fishing_vessels,ramp,0,0,0,10,27,60,,,,,,1,0.5,pass,"the boats the settlement supports (households x persons per household over 42 people a boat, Medard et al.), full at Mozambique's average fishing centre, 27 boats (42,723 vessels over 1,600 centres, 2022 artisanal census; 10 and 60 the band); a 27-building spot must not rank near the top; ramp tagged default",ASSUMPTION
+archetype.fishing,water,strength,fishable_water_km,decay,0.25,0.5,1,,,,,,,,,1,0.5,pass,"the settlement's edge to fishable water; half-distance ASSUMPTION, tagged default",ASSUMPTION
+bakery,road_access,resource,road_access_score,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"road class at the site, class{paved 1.0; unpaved all-weather 0.7; track 0.3}: direction from Abegaz and Ngoboka 2023, values ASSUMPTION",ASSUMPTION
+bakery,economic_mass,market,mass_ghijklm_25km,ramp,p50,p50,p50,p95,p95,p95,,,,,,0.1,0,pass,"Schlosser and Russell 2026 (CCG pre-release, CC BY 4.0), sector mass within 25 km; weight at most 0.1 of the market term",ASSUMPTION
+bakery,town_10k,market,tt_10k_h,decay,2,4,8,,,,,,,,,1,0.5,pass,"Nagler and Naude 2014 IZA DP 8008 p.17, a gentle gradient",measured SSA
+bakery,households,demand,households,ramp,300,300,300,1000,1000,1000,,,,,,0.75,0.5,pass,ASSUMPTION,ASSUMPTION
+bakery,market_room,demand,room_share.bakery,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"1 - existing / expected units, expected from the catalogue's units per 1,000 households; the existing count is block 4's layer one and the user's pins; ramp and weight ASSUMPTION",ASSUMPTION
+bakery,wealth,demand,rwi,ramp,-1,-1,-1,0.5,0.5,0.5,,,,,,0.25,0.5,pass,Nagler and Naude 2017: wealth raises enterprise operation; ramp ASSUMPTION (prototype 5.3),measured SSA
+bakery,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+bar_restaurant,road_access,resource,road_access_score,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"road class at the site, class{paved 1.0; unpaved all-weather 0.7; track 0.3}: direction from Abegaz and Ngoboka 2023, values ASSUMPTION",ASSUMPTION
+bar_restaurant,economic_mass,market,mass_ghijklm_25km,ramp,p50,p50,p50,p95,p95,p95,,,,,,0.1,0,pass,"Schlosser and Russell 2026 (CCG pre-release, CC BY 4.0), sector mass within 25 km; weight at most 0.1 of the market term",ASSUMPTION
+bar_restaurant,town_10k,market,tt_10k_h,decay,2,4,8,,,,,,,,,1,0.5,pass,"Nagler and Naude 2014 IZA DP 8008 p.17, a gentle gradient",measured SSA
+bar_restaurant,households,demand,households,ramp,100,100,100,400,400,400,,,,,,0.75,0.5,pass,ASSUMPTION,ASSUMPTION
+bar_restaurant,market_room,demand,room_share.bar_restaurant,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"1 - existing / expected units, expected from the catalogue's units per 1,000 households; the existing count is block 4's layer one and the user's pins; ramp and weight ASSUMPTION",ASSUMPTION
+bar_restaurant,wealth,demand,rwi,ramp,-1,-1,-1,0.5,0.5,0.5,,,,,,0.25,0.5,pass,Nagler and Naude 2017: wealth raises enterprise operation; ramp ASSUMPTION (prototype 5.3),measured SSA
+bar_restaurant,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+barber,road_access,resource,road_access_score,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"road class at the site, class{paved 1.0; unpaved all-weather 0.7; track 0.3}: direction from Abegaz and Ngoboka 2023, values ASSUMPTION",ASSUMPTION
+barber,economic_mass,market,mass_ghijklm_25km,ramp,p50,p50,p50,p95,p95,p95,,,,,,0.1,0,pass,"Schlosser and Russell 2026 (CCG pre-release, CC BY 4.0), sector mass within 25 km; weight at most 0.1 of the market term",ASSUMPTION
+barber,town_10k,market,tt_10k_h,decay,2,4,8,,,,,,,,,1,0.5,pass,"Nagler and Naude 2014 IZA DP 8008 p.17, a gentle gradient",measured SSA
+barber,households,demand,households,ramp,100,100,100,400,400,400,,,,,,0.75,0.5,pass,ASSUMPTION,ASSUMPTION
+barber,market_room,demand,room_share.barber,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"1 - existing / expected units, expected from the catalogue's units per 1,000 households; the existing count is block 4's layer one and the user's pins; ramp and weight ASSUMPTION",ASSUMPTION
+barber,wealth,demand,rwi,ramp,-1,-1,-1,0.5,0.5,0.5,,,,,,0.25,0.5,pass,Nagler and Naude 2017: wealth raises enterprise operation; ramp ASSUMPTION (prototype 5.3),measured SSA
+barber,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+brick_press,road_access,resource,road_access_score,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"road class at the site, class{paved 1.0; unpaved all-weather 0.7; track 0.3}: direction from Abegaz and Ngoboka 2023, values ASSUMPTION",ASSUMPTION
+brick_press,economic_mass,market,mass_ghijklm_25km,ramp,p50,p50,p50,p95,p95,p95,,,,,,0.1,0,pass,"Schlosser and Russell 2026 (CCG pre-release, CC BY 4.0), sector mass within 25 km; weight at most 0.1 of the market term",ASSUMPTION
+brick_press,town_10k,market,tt_10k_h,decay,2,4,8,,,,,,,,,1,0.5,pass,"Nagler and Naude 2014 IZA DP 8008 p.17, a gentle gradient",measured SSA
+brick_press,households,demand,households,ramp,300,300,300,1000,1000,1000,,,,,,0.75,0.5,pass,ASSUMPTION,ASSUMPTION
+brick_press,market_room,demand,room_share.brick_press,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"1 - existing / expected units, expected from the catalogue's units per 1,000 households; the existing count is block 4's layer one and the user's pins; ramp and weight ASSUMPTION",ASSUMPTION
+brick_press,wealth,demand,rwi,ramp,-1,-1,-1,0.5,0.5,0.5,,,,,,0.25,0.5,pass,Nagler and Naude 2017: wealth raises enterprise operation; ramp ASSUMPTION (prototype 5.3),measured SSA
+brick_press,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+carpentry,economic_mass,market,mass_ghijklm_25km,ramp,p50,p50,p50,p95,p95,p95,,,,,,0.1,0,pass,"Schlosser and Russell 2026 (CCG pre-release, CC BY 4.0), sector mass within 25 km; weight at most 0.1 of the market term",ASSUMPTION
+carpentry,town_10k,market,tt_10k_h,decay,2,4,8,,,,,,,,,1,0.5,pass,"Nagler and Naude 2014 IZA DP 8008 p.17, a gentle gradient",measured SSA
+carpentry,households,demand,households,ramp,150,150,150,600,600,600,,,,,,0.75,0.5,pass,PRODUSE Uganda: wood and metal manufacturing 9% of non-primary firms (p.99); ramp ASSUMPTION,measured SSA
+carpentry,market_room,demand,room_share.carpentry,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"1 - existing / expected units, expected from the catalogue's units per 1,000 households; the existing count is block 4's layer one and the user's pins; ramp and weight ASSUMPTION",ASSUMPTION
+carpentry,wealth,demand,rwi,ramp,-1,-1,-1,0.5,0.5,0.5,,,,,,0.25,0.5,pass,Nagler and Naude 2017: wealth raises enterprise operation; ramp ASSUMPTION (prototype 5.3),measured SSA
+carpentry,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+cassava_grater,cropland,resource,cropland_share_3km,ramp,0.05,0.05,0.05,0.3,0.3,0.3,,,,,,1,0.5,pass,demoted from a 20% gate to a score: ASSUMPTION,ASSUMPTION
+cassava_grater,staple,resource,cassava_processed_t,ramp,40,75,150,160,300,600,,,,,,1,0.5,pass,"ASSUMPTION: 250 kg/day of fresh roots for 300 days (RMI20 Table 5, 2,500 kg/day at 9% use); the milling structure; a score, not a gate; the ramp to four times the gate, ASSUMPTION",ASSUMPTION
+cassava_grater,town_10k,market,tt_10k_h,decay,2,4,8,,,,,,,,,1,0.5,pass,"Nagler and Naude 2014 IZA DP 8008 p.17, a gentle gradient",measured SSA
+cassava_grater,households,demand,households,ramp,100,150,200,200,300,450,,min,100,150,200,1,0.5,pass,CrossBoundary 2024 p.4: one mill per 200 to 300 households,measured SSA
+cassava_grater,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+chest_freezer,road_access,resource,road_access_score,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"road class at the site, class{paved 1.0; unpaved all-weather 0.7; track 0.3}: direction from Abegaz and Ngoboka 2023, values ASSUMPTION",ASSUMPTION
+chest_freezer,economic_mass,market,mass_ghijklm_25km,ramp,p50,p50,p50,p95,p95,p95,,,,,,0.1,0,pass,"Schlosser and Russell 2026 (CCG pre-release, CC BY 4.0), sector mass within 25 km; weight at most 0.1 of the market term",ASSUMPTION
+chest_freezer,town_10k,market,tt_10k_h,decay,2,4,8,,,,,,,,,1,0.5,pass,"Nagler and Naude 2014 IZA DP 8008 p.17, a gentle gradient",measured SSA
+chest_freezer,households,demand,households,ramp,100,100,100,400,400,400,,,,,,0.75,0.5,pass,ASSUMPTION,ASSUMPTION
+chest_freezer,market_room,demand,room_share.chest_freezer,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"1 - existing / expected units, expected from the catalogue's units per 1,000 households; the existing count is block 4's layer one and the user's pins; ramp and weight ASSUMPTION",ASSUMPTION
+chest_freezer,wealth,demand,rwi,ramp,-1,-1,-1,0.5,0.5,0.5,,,,,,0.25,0.5,pass,Nagler and Naude 2017: wealth raises enterprise operation; ramp ASSUMPTION (prototype 5.3),measured SSA
+chest_freezer,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+cinema_tv,road_access,resource,road_access_score,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"road class at the site, class{paved 1.0; unpaved all-weather 0.7; track 0.3}: direction from Abegaz and Ngoboka 2023, values ASSUMPTION",ASSUMPTION
+cinema_tv,economic_mass,market,mass_ghijklm_25km,ramp,p50,p50,p50,p95,p95,p95,,,,,,0.1,0,pass,"Schlosser and Russell 2026 (CCG pre-release, CC BY 4.0), sector mass within 25 km; weight at most 0.1 of the market term",ASSUMPTION
+cinema_tv,town_10k,market,tt_10k_h,decay,2,4,8,,,,,,,,,1,0.5,pass,"Nagler and Naude 2014 IZA DP 8008 p.17, a gentle gradient",measured SSA
+cinema_tv,households,demand,households,ramp,150,150,150,600,600,600,,,,,,0.75,0.5,pass,ASSUMPTION,ASSUMPTION
+cinema_tv,market_room,demand,room_share.cinema_tv,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"1 - existing / expected units, expected from the catalogue's units per 1,000 households; the existing count is block 4's layer one and the user's pins; ramp and weight ASSUMPTION",ASSUMPTION
+cinema_tv,wealth,demand,rwi,ramp,-1,-1,-1,0.5,0.5,0.5,,,,,,0.25,0.5,pass,Nagler and Naude 2017: wealth raises enterprise operation; ramp ASSUMPTION (prototype 5.3),measured SSA
+cinema_tv,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+cold_room,fishable_water,resource,fishable_water_km,decay,0.5,1,2,,,,,max,5,5,5,2,0.5,fail,"landing sites sit on the shore, PRODUSE Uganda p.98; distance from the polygon edge to the sea, a lake or a large river; values ASSUMPTION",ASSUMPTION
+cold_room,landing_evidence,resource,landing_evidence,flag,,,,,,,true:1;false:0.5,,,,,1,0.5,pass,"a landing, harbour, pier, slipway or fish-market tag within 1 km, or 20% of buildings within 300 m of the shore; absence halves, never zeroes (archetype 1)",ASSUMPTION
+cold_room,town_50k,market,tt_50k_h,decay,2,3,5,,,,,max,8,8,8,1,0.5,pass,"PRODUSE Kiyindi and Ssenyi: 70 km from Kampala behind 35 to 40 km of dirt road, a working ice-and-truck chain; gate at 8 h",measured SSA
+cold_room,households,demand,households,ramp,100,100,100,500,500,500,,,,,,1,0.5,pass,ASSUMPTION: the landing matters more than the count,ASSUMPTION
+cold_room,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+egg_incubator,road_access,resource,road_access_score,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"road class at the site, class{paved 1.0; unpaved all-weather 0.7; track 0.3}: direction from Abegaz and Ngoboka 2023, values ASSUMPTION",ASSUMPTION
+egg_incubator,economic_mass,market,mass_ghijklm_25km,ramp,p50,p50,p50,p95,p95,p95,,,,,,0.1,0,pass,"Schlosser and Russell 2026 (CCG pre-release, CC BY 4.0), sector mass within 25 km; weight at most 0.1 of the market term",ASSUMPTION
+egg_incubator,town_10k,market,tt_10k_h,decay,2,4,8,,,,,,,,,1,0.5,pass,"Nagler and Naude 2014 IZA DP 8008 p.17, a gentle gradient",measured SSA
+egg_incubator,households,demand,households,ramp,100,100,100,400,400,400,,,,,,0.75,0.5,pass,ASSUMPTION,ASSUMPTION
+egg_incubator,market_room,demand,room_share.egg_incubator,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"1 - existing / expected units, expected from the catalogue's units per 1,000 households; the existing count is block 4's layer one and the user's pins; ramp and weight ASSUMPTION",ASSUMPTION
+egg_incubator,wealth,demand,rwi,ramp,-1,-1,-1,0.5,0.5,0.5,,,,,,0.25,0.5,pass,Nagler and Naude 2017: wealth raises enterprise operation; ramp ASSUMPTION (prototype 5.3),measured SSA
+egg_incubator,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+feed_mill,staple,resource,maize_processed_t,ramp,30,60,120,120,240,480,,min,30,60,120,1,0.5,fail,"ASSUMPTION: maize for feed, the oil press's structure",ASSUMPTION
+feed_mill,town_20k,market,tt_20k_h,decay,1.5,3,5,,,,,,,,,1,0.5,pass,"ASSUMPTION, as the oil press",ASSUMPTION
+feed_mill,households,demand,households,ramp,300,300,300,1000,1000,1000,,,,,,1,0.5,pass,ASSUMPTION,ASSUMPTION
+feed_mill,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+fish_dryer,fishable_water,resource,fishable_water_km,decay,0.5,1,2,,,,,max,5,5,5,2,0.5,fail,"landing sites sit on the shore, PRODUSE Uganda p.98; distance from the polygon edge to the sea, a lake or a large river; values ASSUMPTION",ASSUMPTION
+fish_dryer,landing_evidence,resource,landing_evidence,flag,,,,,,,true:1;false:0.5,,,,,1,0.5,pass,"a landing, harbour, pier, slipway or fish-market tag within 1 km, or 20% of buildings within 300 m of the shore; absence halves, never zeroes (archetype 1)",ASSUMPTION
+fish_dryer,town_50k,market,tt_50k_h,decay,2,3,5,,,,,max,8,8,8,1,0.5,pass,"PRODUSE Kiyindi and Ssenyi: 70 km from Kampala behind 35 to 40 km of dirt road, a working ice-and-truck chain; gate at 8 h",measured SSA
+fish_dryer,households,demand,households,ramp,100,100,100,500,500,500,,,,,,1,0.5,pass,ASSUMPTION: the landing matters more than the count,ASSUMPTION
+fish_dryer,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+grain_dryer,cropland,resource,cropland_share_3km,ramp,0.05,0.05,0.05,0.3,0.3,0.3,,,,,,1,0.5,pass,demoted from a 20% gate to a score: ASSUMPTION,ASSUMPTION
+grain_dryer,staple,resource,cereal_processed_t,ramp,15,30,60,60,120,240,,,,,,1,0.5,pass,"the milling staple gate with all cereals for drying; a score, not a gate; the ramp to four times the gate, ASSUMPTION",ASSUMPTION
+grain_dryer,town_10k,market,tt_10k_h,decay,2,4,8,,,,,,,,,1,0.5,pass,"Nagler and Naude 2014 IZA DP 8008 p.17, a gentle gradient",measured SSA
+grain_dryer,households,demand,households,ramp,100,150,200,200,300,450,,min,100,150,200,1,0.5,pass,CrossBoundary 2024 p.4: one mill per 200 to 300 households,measured SSA
+grain_dryer,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+guest_house,attraction,resource,attraction_score,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"protected area or lake shore within 10 km 1.0, a marketplace 0.5; PRODUSE Uganda p.99; ASSUMPTION",ASSUMPTION
+guest_house,through_traffic,market,road_class_score,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,class{primary or trunk 1.0; secondary 0.7; tertiary 0.3; other 0}; PRODUSE pp.129-130 names transit traffic; values ASSUMPTION,ASSUMPTION
+guest_house,households,demand,households,ramp,300,300,300,1000,1000,1000,,,,,,0.5,0.5,pass,"low weight, ASSUMPTION",ASSUMPTION
+guest_house,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+hair_salon,road_access,resource,road_access_score,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"road class at the site, class{paved 1.0; unpaved all-weather 0.7; track 0.3}: direction from Abegaz and Ngoboka 2023, values ASSUMPTION",ASSUMPTION
+hair_salon,economic_mass,market,mass_ghijklm_25km,ramp,p50,p50,p50,p95,p95,p95,,,,,,0.1,0,pass,"Schlosser and Russell 2026 (CCG pre-release, CC BY 4.0), sector mass within 25 km; weight at most 0.1 of the market term",ASSUMPTION
+hair_salon,town_10k,market,tt_10k_h,decay,2,4,8,,,,,,,,,1,0.5,pass,"Nagler and Naude 2014 IZA DP 8008 p.17, a gentle gradient",measured SSA
+hair_salon,households,demand,households,ramp,100,100,100,400,400,400,,,,,,0.75,0.5,pass,ASSUMPTION,ASSUMPTION
+hair_salon,market_room,demand,room_share.hair_salon,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"1 - existing / expected units, expected from the catalogue's units per 1,000 households; the existing count is block 4's layer one and the user's pins; ramp and weight ASSUMPTION",ASSUMPTION
+hair_salon,wealth,demand,rwi,ramp,-1,-1,-1,0.5,0.5,0.5,,,,,,0.25,0.5,pass,Nagler and Naude 2017: wealth raises enterprise operation; ramp ASSUMPTION (prototype 5.3),measured SSA
+hair_salon,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+hammer_mill,cropland,resource,cropland_share_3km,ramp,0.05,0.05,0.05,0.3,0.3,0.3,,,,,,1,0.5,pass,demoted from a 20% gate to a score: ASSUMPTION,ASSUMPTION
+hammer_mill,staple,resource,staple_processed_t,ramp,15,30,60,60,120,240,,,,,,1,0.5,pass,"throughput about 100 kg/day for about 300 days, CrossBoundary 2024 p.15; processed shares Farthing et al. 2023 SI Table SI-1; a score, not a gate; the ramp to four times the gate, ASSUMPTION",measured SSA
+hammer_mill,town_10k,market,tt_10k_h,decay,2,4,8,,,,,,,,,1,0.5,pass,"Nagler and Naude 2014 IZA DP 8008 p.17, a gentle gradient",measured SSA
+hammer_mill,households,demand,households,ramp,100,150,200,200,300,450,,min,100,150,200,1,0.5,pass,CrossBoundary 2024 p.4: one mill per 200 to 300 households,measured SSA
+hammer_mill,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+ice_maker,fishable_water,resource,fishable_water_km,decay,0.5,1,2,,,,,max,5,5,5,2,0.5,fail,"landing sites sit on the shore, PRODUSE Uganda p.98; distance from the polygon edge to the sea, a lake or a large river; values ASSUMPTION",ASSUMPTION
+ice_maker,landing_evidence,resource,landing_evidence,flag,,,,,,,true:1;false:0.5,,,,,1,0.5,pass,"a landing, harbour, pier, slipway or fish-market tag within 1 km, or 20% of buildings within 300 m of the shore; absence halves, never zeroes (archetype 1)",ASSUMPTION
+ice_maker,town_50k,market,tt_50k_h,decay,2,3,5,,,,,max,8,8,8,1,0.5,pass,"PRODUSE Kiyindi and Ssenyi: 70 km from Kampala behind 35 to 40 km of dirt road, a working ice-and-truck chain; gate at 8 h",measured SSA
+ice_maker,households,demand,households,ramp,100,100,100,500,500,500,,,,,,1,0.5,pass,ASSUMPTION: the landing matters more than the count,ASSUMPTION
+ice_maker,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+irrigation_pump,cropland_at_water,resource,cropland_share_near_water,ramp,0.1,0.1,0.1,0.4,0.4,0.4,,min,0.1,0.1,0.1,1,0.5,fail,"WorldCover cropland within 1 km of the qualifying water, ASSUMPTION",ASSUMPTION
+irrigation_pump,slope,resource,slope_pct,class,,,,,,,2:1;4:0.8;8:0.6;inf:0.3,max,5,8,12,1,0.5,pass,"Schmitter et al. 2018 Table 5, constraint above 8%",modelling convention
+irrigation_pump,surface_water,resource,perennial_water_m,class,,,,,,,50:1;100:0.8;200:0.6;300:0.4;inf:0.2,max,500,1000,2000,1,0.5,fail,Schmitter et al. 2018 Table 5 (score 5 under 50 m to 1 beyond 300 m); gate distance ASSUMPTION,modelling convention
+irrigation_pump,town_50k,market,tt_50k_h,decay,2,3,5,,,,,,,,,1,0.5,pass,"horticulture pays back (Wamalwa et al. 2022); scaled from Dorosh, ASSUMPTION",other region / indirect
+irrigation_pump,households,demand,households,ramp,50,50,50,200,200,200,,,,,,0.5,0.5,pass,"low weight, ASSUMPTION",ASSUMPTION
+irrigation_pump,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+milk_chiller,cattle,resource,cattle_per_km2_5km,ramp,5,8,12,15,20,30,,min,5,8,12,1,0.5,fail,"derived: 0.87 L per head per day (Farthing: 43.2% dairy cows, 735 L/cow/yr, Zambia), half marketed, a 200 L/day chiller in 5 km needs about 6 head/km2",modelling convention
+milk_chiller,economic_mass,market,mass_cdef_25km,ramp,p50,p50,p50,p95,p95,p95,,,,,,0.1,0,pass,"Schlosser and Russell 2026 (CCG pre-release, CC BY 4.0), sector mass within 25 km; weight at most 0.1 of the market term",ASSUMPTION
+milk_chiller,town_50k,market,tt_50k_h,decay,1.5,2,3,,,,,max,4,4,4,1,0.5,pass,Draaijer 2002 (collect within four hours); values ASSUMPTION,ASSUMPTION
+milk_chiller,households,demand,households,ramp,100,100,100,300,300,300,,,,,,0.5,0.5,pass,"low weight, ASSUMPTION",ASSUMPTION
+milk_chiller,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+mobile_money,coverage,resource,coverage_score,ramp,0,0,0,1,1,1,,min,0.8,0.8,0.8,1,0.8,pass,"class{none 0; 2G 0.4; 3G 0.8; 4G 1.0}, gate 2G for charging, 3G for digital; Abegaz and Ngoboka 2023 (direction); unknown scores 3G, ASSUMPTION",ASSUMPTION
+mobile_money,town_10k,market,tt_10k_h,decay,2,4,8,,,,,,,,,1,0.5,pass,"Nagler and Naude 2014 IZA DP 8008 p.17, a gentle gradient",measured SSA
+mobile_money,households,demand,households,ramp,100,100,100,400,400,400,,,,,,0.75,0.5,pass,Nagler and Naude 2017 (direction); ramp ASSUMPTION,measured SSA
+mobile_money,market_room,demand,room_share.mobile_money,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"1 - existing / expected units, expected from the catalogue's units per 1,000 households; the existing count is block 4's layer one and the user's pins; ramp and weight ASSUMPTION",ASSUMPTION
+mobile_money,wealth,demand,rwi,ramp,-1,-1,-1,0.5,0.5,0.5,,,,,,0.25,0.5,pass,Nagler and Naude 2017: wealth raises enterprise operation; ramp ASSUMPTION (prototype 5.3),measured SSA
+mobile_money,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+oil_expeller,oilseed,resource,oilseed_processed_t,ramp,30,60,120,120,240,480,,min,30,60,120,1,0.5,fail,"expeller 150 to 200 kg/h, Farthing SI Table SI-4; 60 t = 150 kg/h for 4 h over 100 days, ASSUMPTION",ASSUMPTION
+oil_expeller,economic_mass,market,mass_cdef_25km,ramp,p50,p50,p50,p95,p95,p95,,,,,,0.1,0,pass,"Schlosser and Russell 2026 (CCG pre-release, CC BY 4.0), sector mass within 25 km; weight at most 0.1 of the market term",ASSUMPTION
+oil_expeller,town_market,market,tt_20k_h,decay,1.5,3,5,,,,,,,,,1,0.5,pass,"scaled from Dorosh et al. 2010 to a town of 20,000, ASSUMPTION",other region / indirect
+oil_expeller,households,demand,households,ramp,100,100,100,300,300,300,,,,,,1,0.5,pass,"shared structure with milling, ASSUMPTION",ASSUMPTION
+oil_expeller,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+phone_charging,coverage,resource,coverage_score,ramp,0,0,0,1,1,1,,min,0.4,0.4,0.4,1,0.8,pass,"class{none 0; 2G 0.4; 3G 0.8; 4G 1.0}, gate 2G for charging, 3G for digital; Abegaz and Ngoboka 2023 (direction); unknown scores 3G, ASSUMPTION",ASSUMPTION
+phone_charging,town_10k,market,tt_10k_h,decay,2,4,8,,,,,,,,,1,0.5,pass,"Nagler and Naude 2014 IZA DP 8008 p.17, a gentle gradient",measured SSA
+phone_charging,households,demand,households,ramp,100,100,100,400,400,400,,,,,,0.75,0.5,pass,Nagler and Naude 2017 (direction); ramp ASSUMPTION,measured SSA
+phone_charging,market_room,demand,room_share.phone_charging,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"1 - existing / expected units, expected from the catalogue's units per 1,000 households; the existing count is block 4's layer one and the user's pins; ramp and weight ASSUMPTION",ASSUMPTION
+phone_charging,wealth,demand,rwi,ramp,-1,-1,-1,0.5,0.5,0.5,,,,,,0.25,0.5,pass,Nagler and Naude 2017: wealth raises enterprise operation; ramp ASSUMPTION (prototype 5.3),measured SSA
+phone_charging,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+poultry_brooder,road_access,resource,road_access_score,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"road class at the site, class{paved 1.0; unpaved all-weather 0.7; track 0.3}: direction from Abegaz and Ngoboka 2023, values ASSUMPTION",ASSUMPTION
+poultry_brooder,economic_mass,market,mass_ghijklm_25km,ramp,p50,p50,p50,p95,p95,p95,,,,,,0.1,0,pass,"Schlosser and Russell 2026 (CCG pre-release, CC BY 4.0), sector mass within 25 km; weight at most 0.1 of the market term",ASSUMPTION
+poultry_brooder,town_10k,market,tt_10k_h,decay,2,4,8,,,,,,,,,1,0.5,pass,"Nagler and Naude 2014 IZA DP 8008 p.17, a gentle gradient",measured SSA
+poultry_brooder,households,demand,households,ramp,100,100,100,400,400,400,,,,,,0.75,0.5,pass,ASSUMPTION,ASSUMPTION
+poultry_brooder,market_room,demand,room_share.poultry_brooder,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"1 - existing / expected units, expected from the catalogue's units per 1,000 households; the existing count is block 4's layer one and the user's pins; ramp and weight ASSUMPTION",ASSUMPTION
+poultry_brooder,wealth,demand,rwi,ramp,-1,-1,-1,0.5,0.5,0.5,,,,,,0.25,0.5,pass,Nagler and Naude 2017: wealth raises enterprise operation; ramp ASSUMPTION (prototype 5.3),measured SSA
+poultry_brooder,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+rice_huller,cropland,resource,cropland_share_3km,ramp,0.05,0.05,0.05,0.3,0.3,0.3,,,,,,1,0.5,pass,demoted from a 20% gate to a score: ASSUMPTION,ASSUMPTION
+rice_huller,staple,resource,rice_processed_t,ramp,15,30,60,60,120,240,,,,,,1,0.5,pass,"the milling structure with rice only; a score, not a gate; the ramp to four times the gate, ASSUMPTION",ASSUMPTION
+rice_huller,town_10k,market,tt_10k_h,decay,2,4,8,,,,,,,,,1,0.5,pass,"Nagler and Naude 2014 IZA DP 8008 p.17, a gentle gradient",measured SSA
+rice_huller,households,demand,households,ramp,100,150,200,200,300,450,,min,100,150,200,1,0.5,pass,CrossBoundary 2024 p.4: one mill per 200 to 300 households,measured SSA
+rice_huller,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+sawmill,forest_licence,resource,forest_licence,flag,,,,,,,true:1;false:0,,,,,1,0,pass,"commercial harvest in Mozambique needs a simple licence or a forest concession (Lei n.o 10/99, Lei de Florestas e Fauna Bravia, and its regulation, Decreto n.o 12/2002); no open map of licences or concessions is read, so it counts only when the user confirms one with a pin; tagged default",ASSUMPTION
+sawmill,tree_cover,resource,tree_share_10km,ramp,0.15,0.15,0.15,0.5,0.5,0.5,,min,0.15,0.3,0.45,1,0.5,pass,"GFW's 30% canopy default does not transfer to WorldCover shares; kept for the sawmill only, ASSUMPTION",modelling convention
+sawmill,timber_buyers,market,timber_buyers_km,decay,10,25,50,,,,,,,,,0.5,0,pass,"the nearest place that buys sawn timber, Overture places: hardware, building-supply and furniture stores and carpenters (Overture has no sawmill or lumber category in Mozambique); half-distance ASSUMPTION, tagged default",ASSUMPTION
+sawmill,town_20k,market,tt_20k_h,decay,2,3,5,,,,,,,,,1,0.5,pass,ASSUMPTION,ASSUMPTION
+sawmill,households,demand,households,ramp,150,150,150,600,600,600,,,,,,0.5,0.5,pass,ASSUMPTION,ASSUMPTION
+sawmill,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+sawmill,truck_road,constraint,road_access_score,ramp,0,0,0,1,1,1,,min,0.3,0.7,1,1,0.5,fail,"logs come in and sawn timber leaves by truck: an unpaved all-weather road or better at the site (class paved 1.0, unpaved all-weather 0.7, track 0.3); gate ASSUMPTION, tagged default",ASSUMPTION
+shop,road_access,resource,road_access_score,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"road class at the site, class{paved 1.0; unpaved all-weather 0.7; track 0.3}: direction from Abegaz and Ngoboka 2023, values ASSUMPTION",ASSUMPTION
+shop,economic_mass,market,mass_ghijklm_25km,ramp,p50,p50,p50,p95,p95,p95,,,,,,0.1,0,pass,"Schlosser and Russell 2026 (CCG pre-release, CC BY 4.0), sector mass within 25 km; weight at most 0.1 of the market term",ASSUMPTION
+shop,town_10k,market,tt_10k_h,decay,2,4,8,,,,,,,,,1,0.5,pass,"Nagler and Naude 2014 IZA DP 8008 p.17, a gentle gradient",measured SSA
+shop,households,demand,households,ramp,100,100,100,400,400,400,,,,,,0.75,0.5,pass,ASSUMPTION,ASSUMPTION
+shop,market_room,demand,room_share.shop,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"1 - existing / expected units, expected from the catalogue's units per 1,000 households; the existing count is block 4's layer one and the user's pins; ramp and weight ASSUMPTION",ASSUMPTION
+shop,wealth,demand,rwi,ramp,-1,-1,-1,0.5,0.5,0.5,,,,,,0.25,0.5,pass,Nagler and Naude 2017: wealth raises enterprise operation; ramp ASSUMPTION (prototype 5.3),measured SSA
+shop,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+soap_making,road_access,resource,road_access_score,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"road class at the site, class{paved 1.0; unpaved all-weather 0.7; track 0.3}: direction from Abegaz and Ngoboka 2023, values ASSUMPTION",ASSUMPTION
+soap_making,economic_mass,market,mass_ghijklm_25km,ramp,p50,p50,p50,p95,p95,p95,,,,,,0.1,0,pass,"Schlosser and Russell 2026 (CCG pre-release, CC BY 4.0), sector mass within 25 km; weight at most 0.1 of the market term",ASSUMPTION
+soap_making,town_10k,market,tt_10k_h,decay,2,4,8,,,,,,,,,1,0.5,pass,"Nagler and Naude 2014 IZA DP 8008 p.17, a gentle gradient",measured SSA
+soap_making,households,demand,households,ramp,300,300,300,1000,1000,1000,,,,,,0.75,0.5,pass,ASSUMPTION,ASSUMPTION
+soap_making,market_room,demand,room_share.soap_making,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"1 - existing / expected units, expected from the catalogue's units per 1,000 households; the existing count is block 4's layer one and the user's pins; ramp and weight ASSUMPTION",ASSUMPTION
+soap_making,wealth,demand,rwi,ramp,-1,-1,-1,0.5,0.5,0.5,,,,,,0.25,0.5,pass,Nagler and Naude 2017: wealth raises enterprise operation; ramp ASSUMPTION (prototype 5.3),measured SSA
+soap_making,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+tailoring,road_access,resource,road_access_score,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"road class at the site, class{paved 1.0; unpaved all-weather 0.7; track 0.3}: direction from Abegaz and Ngoboka 2023, values ASSUMPTION",ASSUMPTION
+tailoring,economic_mass,market,mass_ghijklm_25km,ramp,p50,p50,p50,p95,p95,p95,,,,,,0.1,0,pass,"Schlosser and Russell 2026 (CCG pre-release, CC BY 4.0), sector mass within 25 km; weight at most 0.1 of the market term",ASSUMPTION
+tailoring,town_10k,market,tt_10k_h,decay,2,4,8,,,,,,,,,1,0.5,pass,"Nagler and Naude 2014 IZA DP 8008 p.17, a gentle gradient",measured SSA
+tailoring,households,demand,households,ramp,100,100,100,400,400,400,,,,,,0.75,0.5,pass,ASSUMPTION,ASSUMPTION
+tailoring,market_room,demand,room_share.tailoring,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"1 - existing / expected units, expected from the catalogue's units per 1,000 households; the existing count is block 4's layer one and the user's pins; ramp and weight ASSUMPTION",ASSUMPTION
+tailoring,wealth,demand,rwi,ramp,-1,-1,-1,0.5,0.5,0.5,,,,,,0.25,0.5,pass,Nagler and Naude 2017: wealth raises enterprise operation; ramp ASSUMPTION (prototype 5.3),measured SSA
+tailoring,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+thresher_sheller,cropland,resource,cropland_share_3km,ramp,0.05,0.05,0.05,0.3,0.3,0.3,,,,,,1,0.5,pass,demoted from a 20% gate to a score: ASSUMPTION,ASSUMPTION
+thresher_sheller,staple,resource,maize_processed_t,ramp,15,30,60,60,120,240,,,,,,1,0.5,pass,"the milling staple gate with maize only for shelling; a score, not a gate; the ramp to four times the gate, ASSUMPTION",ASSUMPTION
+thresher_sheller,town_10k,market,tt_10k_h,decay,2,4,8,,,,,,,,,1,0.5,pass,"Nagler and Naude 2014 IZA DP 8008 p.17, a gentle gradient",measured SSA
+thresher_sheller,households,demand,households,ramp,100,150,200,200,300,450,,min,100,150,200,1,0.5,pass,CrossBoundary 2024 p.4: one mill per 200 to 300 households,measured SSA
+thresher_sheller,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+water_kiosk,water_need,resource,water_point_distance_m,ramp,250,250,250,1000,1000,1000,,min,250,500,750,1,0.5,pass,"WHO/UNICEF JMP basic service, 30-minute round trip; the household-weighted median distance; unknown scores 0.5, never absent",ASSUMPTION
+water_kiosk,town_10k,market,tt_10k_h,decay,2,4,8,,,,,,,,,1,0.5,pass,"Nagler and Naude 2014 IZA DP 8008 p.17, a gentle gradient",measured SSA
+water_kiosk,households,demand,households,ramp,150,150,150,500,500,500,,,,,,1,0.5,pass,ASSUMPTION,ASSUMPTION
+water_kiosk,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION
+welding,road_access,resource,road_access_score,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"road class at the site, class{paved 1.0; unpaved all-weather 0.7; track 0.3}: direction from Abegaz and Ngoboka 2023, values ASSUMPTION",ASSUMPTION
+welding,economic_mass,market,mass_ghijklm_25km,ramp,p50,p50,p50,p95,p95,p95,,,,,,0.1,0,pass,"Schlosser and Russell 2026 (CCG pre-release, CC BY 4.0), sector mass within 25 km; weight at most 0.1 of the market term",ASSUMPTION
+welding,town_10k,market,tt_10k_h,decay,2,4,8,,,,,,,,,1,0.5,pass,"Nagler and Naude 2014 IZA DP 8008 p.17, a gentle gradient",measured SSA
+welding,households,demand,households,ramp,150,150,150,600,600,600,,,,,,0.75,0.5,pass,ASSUMPTION,ASSUMPTION
+welding,market_room,demand,room_share.welding,ramp,0,0,0,1,1,1,,,,,,1,0.5,pass,"1 - existing / expected units, expected from the catalogue's units per 1,000 households; the existing count is block 4's layer one and the user's pins; ramp and weight ASSUMPTION",ASSUMPTION
+welding,wealth,demand,rwi,ramp,-1,-1,-1,0.5,0.5,0.5,,,,,,0.25,0.5,pass,Nagler and Naude 2017: wealth raises enterprise operation; ramp ASSUMPTION (prototype 5.3),measured SSA
+welding,protected,constraint,protected_share,flag,,,,,,,,max,0.99,0.99,0.99,1,0.5,pass,a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land,ASSUMPTION

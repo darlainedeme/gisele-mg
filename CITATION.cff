@@ -1,0 +1,82 @@
+cff-version: 1.2.0
+message: "If you use GISEle-MG, please cite it, and cite the engines your result rests on (references below)."
+type: software
+title: "GISEle-MG: a GIS-based pre-feasibility tool for mini-grids"
+version: 0.1.0
+authors:
+  - family-names: Edeme
+    given-names: Darlain
+    affiliation: "Politecnico di Milano"
+license: EUPL-1.2
+url: "https://gisele.energy"
+keywords:
+  - mini-grids
+  - rural electrification
+  - GIS
+  - energy access
+  - pre-feasibility
+references:
+  - type: conference-paper
+    title: "Novel Spatially-Aware LV Electrical Design Tool to support electrification initiatives in urban contexts"
+    authors:
+      - {family-names: Dimovski, given-names: Aleksandar}
+      - {family-names: Caminiti, given-names: "Corrado Maria"}
+      - {family-names: Ragaini, given-names: Enrico}
+      - {family-names: Barbieri, given-names: Jacopo}
+      - {family-names: Fratelli, given-names: Davide}
+      - {family-names: Merlo, given-names: Marco}
+    collection-title: "2025 International Conference on Clean Electrical Power (ICCEP)"
+    year: 2025
+    start: 654
+    end: 661
+    doi: 10.1109/ICCEP65222.2025.11143768
+  - type: software
+    title: MicroGridsPy
+    version: "2.1"
+    authors:
+      - {family-names: Stevanato, given-names: Nicolò}
+      - {family-names: Onori, given-names: Alessandro}
+      - {family-names: Mereu, given-names: Riccardo}
+      - {family-names: Colombo, given-names: Emanuela}
+    license: EUPL-1.2
+    commit: 1838a6c4b2937a2255223098d14621d2d5a951a6
+    repository-code: "https://github.com/MicroGridsPy/MicroGridsPy"
+  - type: article
+    title: "Generating high-resolution multi-energy load profiles for remote areas with an open-source stochastic model"
+    authors:
+      - {family-names: Lombardi, given-names: Francesco}
+      - {family-names: Balderrama, given-names: Sergio}
+      - {family-names: Quoilin, given-names: Sylvain}
+      - {family-names: Colombo, given-names: Emanuela}
+    journal: Energy
+    volume: 177
+    start: 433
+    end: 444
+    year: 2019
+    doi: 10.1016/j.energy.2019.04.097
+  - type: data
+    title: "Load-demand archetypes for rural users in Sub-Saharan Africa"
+    version: "1.0.0"
+    authors:
+      - {family-names: Stevanato, given-names: Nicolò}
+    year: 2026
+    doi: 10.5281/zenodo.22832973
+    license: CC-BY-4.0
+  - type: article
+    title: "Pandapower: An Open-Source Python Tool for Convenient Modeling, Analysis, and Optimization of Electric Power Systems"
+    authors:
+      - {family-names: Thurner, given-names: Leon}
+      - {family-names: Scheidler, given-names: Alexander}
+      - {family-names: Schafer, given-names: Florian}
+      - {family-names: Menke, given-names: Jan-Hendrik}
+      - {family-names: Dollichon, given-names: Julian}
+      - {family-names: Meier, given-names: Friederike}
+      - {family-names: Meinecke, given-names: Steffen}
+      - {family-names: Braun, given-names: Martin}
+    journal: "IEEE Transactions on Power Systems"
+    volume: 33
+    issue: 6
+    start: 6510
+    end: 6521
+    year: 2018
+    doi: 10.1109/TPWRS.2018.2829021

@@ -1,0 +1,1777 @@
+{
+ "note": "Invented villages: the shape of a run's features, tariff lines and calendar, with invented values. No real place.",
+ "sites": {
+  "village_a": {
+   "calendar": {
+    "harvest_months": [
+     3,
+     4,
+     5
+    ],
+    "source": "FEWS NET, Mozambique Seasonal Calendar (October 2024), southern areas: main harvest mid-March to May",
+    "zone": "southern"
+   },
+   "features": {
+    "attraction_score": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "overture-land-use",
+      "overture-water",
+      "overture-places"
+     ],
+     "tag": "proxy",
+     "unit": "score",
+     "value": 0.0
+    },
+    "building_density_pctile": {
+     "fallback": false,
+     "note": "invented figure: buildings per km2 against the country's rural DRE settlements",
+     "sources": [
+      "block2 twin (run output)",
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "proxy",
+     "unit": "percentile",
+     "value": 0.011
+    },
+    "cassava_processed_t": {
+     "fallback": false,
+     "note": "cassava_t_10km x 0.4, cassava_grater's share processed locally",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 1000.0
+    },
+    "cassava_t_10km": {
+     "fallback": false,
+     "note": "MapSPAM 2020 production in the catchment (the polygon's equivalent radius plus r), area-weighted",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 2700.0
+    },
+    "cassava_t_3km": {
+     "fallback": false,
+     "note": "MapSPAM 2020 production in the catchment (the polygon's equivalent radius plus r), area-weighted",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 550.0
+    },
+    "cattle_per_km2_5km": {
+     "fallback": false,
+     "note": "GLW4 2015 cattle within 5 km of the polygon, area-weighted",
+     "sources": [
+      "glw4@2015-cattle-dvn-LHBICE-v1"
+     ],
+     "tag": "proxy",
+     "unit": "head/km2",
+     "value": 4.0
+    },
+    "cereal_processed_t": {
+     "fallback": false,
+     "note": "cereal_t_10km x 0.4, hammer_mill's share processed locally",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 150.0
+    },
+    "cereal_t_10km": {
+     "fallback": false,
+     "note": "MapSPAM 2020 production in the catchment (the polygon's equivalent radius plus r), area-weighted",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 320.0
+    },
+    "cereal_t_3km": {
+     "fallback": false,
+     "note": "MapSPAM 2020 production in the catchment (the polygon's equivalent radius plus r), area-weighted",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 88.0
+    },
+    "commercial_buildings": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "block2 twin (run output)"
+     ],
+     "tag": "proxy",
+     "unit": "buildings",
+     "value": 3.6
+    },
+    "coverage_score": {
+     "fallback": false,
+     "note": "no coverage map is read: a mast within 10 km scores 3G (0.8), ASSUMPTION; otherwise unknown",
+     "sources": [
+      "overture-infrastructure"
+     ],
+     "tag": "default",
+     "unit": "score",
+     "value": null
+    },
+    "cropland_ha_10km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "esa-worldcover@v200-2021"
+     ],
+     "tag": "proxy",
+     "unit": "ha",
+     "value": 1300.0
+    },
+    "cropland_ha_3km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "esa-worldcover@v200-2021"
+     ],
+     "tag": "proxy",
+     "unit": "ha",
+     "value": 460.0
+    },
+    "cropland_ha_5km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "esa-worldcover@v200-2021"
+     ],
+     "tag": "proxy",
+     "unit": "ha",
+     "value": 830.0
+    },
+    "cropland_ha_near_water": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "esa-worldcover@v200-2021",
+      "overture-water"
+     ],
+     "tag": "proxy",
+     "unit": "ha",
+     "value": 66.0
+    },
+    "cropland_share_10km": {
+     "fallback": false,
+     "note": "WorldCover cropland within 10 km of the polygon",
+     "sources": [
+      "esa-worldcover@v200-2021"
+     ],
+     "tag": "proxy",
+     "unit": "share",
+     "value": 0.023
+    },
+    "cropland_share_1km": {
+     "fallback": false,
+     "note": "WorldCover cropland within 1 km of the polygon",
+     "sources": [
+      "esa-worldcover@v200-2021"
+     ],
+     "tag": "proxy",
+     "unit": "share",
+     "value": 0.043
+    },
+    "cropland_share_3km": {
+     "fallback": false,
+     "note": "WorldCover cropland within 3 km of the polygon",
+     "sources": [
+      "esa-worldcover@v200-2021"
+     ],
+     "tag": "proxy",
+     "unit": "share",
+     "value": 0.038
+    },
+    "cropland_share_5km": {
+     "fallback": false,
+     "note": "WorldCover cropland within 5 km of the polygon",
+     "sources": [
+      "esa-worldcover@v200-2021"
+     ],
+     "tag": "proxy",
+     "unit": "share",
+     "value": 0.028
+    },
+    "cropland_share_near_water": {
+     "fallback": false,
+     "note": "WorldCover cropland within 1 km of perennial water, inside 3 km of the polygon",
+     "sources": [
+      "esa-worldcover@v200-2021",
+      "overture-water"
+     ],
+     "tag": "proxy",
+     "unit": "share",
+     "value": 0.034
+    },
+    "fishable_water_km": {
+     "fallback": false,
+     "note": "from the polygon's edge to the sea, a lake or river of 1 km2 or more, or 100 ha of WorldCover permanent water; none within 12 km (99 stands for 'not in reach')",
+     "sources": [
+      "overture-water",
+      "esa-worldcover@v200-2021"
+     ],
+     "tag": "proxy",
+     "unit": "km",
+     "value": 110.0
+    },
+    "forest_licence": {
+     "fallback": false,
+     "note": "no open map of licences or concessions is read: unknown until the user pins one",
+     "sources": [],
+     "tag": null,
+     "unit": null,
+     "value": null
+    },
+    "ggcmi_maize_maturity_day": {
+     "fallback": false,
+     "note": "GGCMI Phase 3 rainfed maize (Jaegermeyr et al. 2021; source flag Dimou et al. 2018), a cross-check only: its maturity misses the FEWS NET harvest window",
+     "sources": [
+      "ggcmi-crop-calendar@phase3-v1.01-zenodo-5062513"
+     ],
+     "tag": "proxy",
+     "unit": "day of year",
+     "value": 210.0
+    },
+    "ggcmi_maize_planting_day": {
+     "fallback": false,
+     "note": "GGCMI Phase 3 rainfed maize (Jaegermeyr et al. 2021; source flag Dimou et al. 2018), a cross-check only: its maturity misses the FEWS NET harvest window",
+     "sources": [
+      "ggcmi-crop-calendar@phase3-v1.01-zenodo-5062513"
+     ],
+     "tag": "proxy",
+     "unit": "day of year",
+     "value": 340.0
+    },
+    "groundwater_ok": {
+     "fallback": false,
+     "note": "no groundwater map is read yet (BGS, MacDonald et al. 2012)",
+     "sources": [],
+     "tag": null,
+     "unit": null,
+     "value": null
+    },
+    "households": {
+     "fallback": false,
+     "note": "block 2's households in the polygon",
+     "sources": [
+      "block2 twin (run output)"
+     ],
+     "tag": "proxy",
+     "unit": "households",
+     "value": 350.0
+    },
+    "industrial_mine_km": {
+     "fallback": false,
+     "note": "no industrial mine confirmed by the user (999 stands for none)",
+     "sources": [],
+     "tag": "default",
+     "unit": "km",
+     "value": 920.0
+    },
+    "landing_evidence": {
+     "fallback": false,
+     "note": "a pier, quay, slipway, fish market or port within 1 km, or 20% of buildings within 300 m of the shore",
+     "sources": [
+      "overture-infrastructure",
+      "overture-places",
+      "afts-ports@zenodo-17861120",
+      "block2 twin (run output)"
+     ],
+     "tag": "proxy",
+     "unit": null,
+     "value": false
+    },
+    "landing_tag": {
+     "fallback": false,
+     "note": "a pier, quay, slipway, fish market or port within 1 km",
+     "sources": [
+      "overture-infrastructure",
+      "overture-places",
+      "afts-ports@zenodo-17861120"
+     ],
+     "tag": "proxy",
+     "unit": null,
+     "value": false
+    },
+    "maize_processed_t": {
+     "fallback": false,
+     "note": "maize_t_10km x 0.4, thresher_sheller's share processed locally",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 110.0
+    },
+    "maize_t_10km": {
+     "fallback": false,
+     "note": "MapSPAM 2020 production in the catchment (the polygon's equivalent radius plus r), area-weighted",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 300.0
+    },
+    "maize_t_3km": {
+     "fallback": false,
+     "note": "MapSPAM 2020 production in the catchment (the polygon's equivalent radius plus r), area-weighted",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 62.0
+    },
+    "marketplace": {
+     "fallback": false,
+     "note": "a market place within 2 km (Overture places)",
+     "sources": [
+      "overture-places"
+     ],
+     "tag": "proxy",
+     "unit": null,
+     "value": false
+    },
+    "mass_cdef_10km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0",
+      "ccg-economic-activity"
+     ],
+     "tag": "proxy",
+     "unit": "CCG units",
+     "value": 0.0
+    },
+    "mass_cdef_25km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0",
+      "ccg-economic-activity"
+     ],
+     "tag": "proxy",
+     "unit": "CCG units",
+     "value": 0.0
+    },
+    "mass_cdef_50km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0",
+      "ccg-economic-activity"
+     ],
+     "tag": "proxy",
+     "unit": "CCG units",
+     "value": 26000.0
+    },
+    "mass_ghijklm_10km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0",
+      "ccg-economic-activity"
+     ],
+     "tag": "proxy",
+     "unit": "CCG units",
+     "value": 0.0
+    },
+    "mass_ghijklm_25km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0",
+      "ccg-economic-activity"
+     ],
+     "tag": "proxy",
+     "unit": "CCG units",
+     "value": 22.0
+    },
+    "mass_ghijklm_50km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0",
+      "ccg-economic-activity"
+     ],
+     "tag": "proxy",
+     "unit": "CCG units",
+     "value": 28000.0
+    },
+    "mass_nopqrs_10km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0",
+      "ccg-economic-activity"
+     ],
+     "tag": "proxy",
+     "unit": "CCG units",
+     "value": 0.0
+    },
+    "mass_nopqrs_25km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0",
+      "ccg-economic-activity"
+     ],
+     "tag": "proxy",
+     "unit": "CCG units",
+     "value": 0.0
+    },
+    "mass_nopqrs_50km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0",
+      "ccg-economic-activity"
+     ],
+     "tag": "proxy",
+     "unit": "CCG units",
+     "value": 7200.0
+    },
+    "norm.mass_cdef_10km.p50": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 0.0
+    },
+    "norm.mass_cdef_10km.p95": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 14000.0
+    },
+    "norm.mass_cdef_25km.p50": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 320.0
+    },
+    "norm.mass_cdef_25km.p95": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 310000.0
+    },
+    "norm.mass_cdef_50km.p50": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 6000.0
+    },
+    "norm.mass_cdef_50km.p95": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 3400000.0
+    },
+    "norm.mass_ghijklm_10km.p50": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 0.0
+    },
+    "norm.mass_ghijklm_10km.p95": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 6400.0
+    },
+    "norm.mass_ghijklm_25km.p50": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 400.0
+    },
+    "norm.mass_ghijklm_25km.p95": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 110000.0
+    },
+    "norm.mass_ghijklm_50km.p50": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 5400.0
+    },
+    "norm.mass_ghijklm_50km.p95": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 460000.0
+    },
+    "norm.mass_nopqrs_10km.p50": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 0.0
+    },
+    "norm.mass_nopqrs_10km.p95": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 3100.0
+    },
+    "norm.mass_nopqrs_25km.p50": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 320.0
+    },
+    "norm.mass_nopqrs_25km.p95": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 44000.0
+    },
+    "norm.mass_nopqrs_50km.p50": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 2300.0
+    },
+    "norm.mass_nopqrs_50km.p95": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 160000.0
+    },
+    "oilseed_processed_t": {
+     "fallback": false,
+     "note": "oilseed_t_5km x 0.3, oil_expeller's share processed locally",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 19.0
+    },
+    "oilseed_t_5km": {
+     "fallback": false,
+     "note": "MapSPAM 2020 production in the catchment (the polygon's equivalent radius plus r), area-weighted",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 58.0
+    },
+    "perennial_water_m": {
+     "fallback": false,
+     "note": "from the polygon's edge to a permanent river, canal, lake, reservoir or pond",
+     "sources": [
+      "overture-water"
+     ],
+     "tag": "proxy",
+     "unit": "m",
+     "value": 38.0
+    },
+    "port_km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "afts-ports@zenodo-17861120"
+     ],
+     "tag": "proxy",
+     "unit": "km",
+     "value": 200.0
+    },
+    "protected_share": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "overture-land-use"
+     ],
+     "tag": "proxy",
+     "unit": "share",
+     "value": 0.0
+    },
+    "quarry_km": {
+     "fallback": false,
+     "note": "a quarry or extraction site: a prompt, never a trigger",
+     "sources": [
+      "overture-land-use"
+     ],
+     "tag": "proxy",
+     "unit": "km",
+     "value": null
+    },
+    "rice_processed_t": {
+     "fallback": false,
+     "note": "rice_t_10km x 0.9, rice_huller's share processed locally",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 5.8
+    },
+    "rice_t_10km": {
+     "fallback": false,
+     "note": "MapSPAM 2020 production in the catchment (the polygon's equivalent radius plus r), area-weighted",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 6.3
+    },
+    "rice_t_3km": {
+     "fallback": false,
+     "note": "MapSPAM 2020 production in the catchment (the polygon's equivalent radius plus r), area-weighted",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 1.4
+    },
+    "road_access_score": {
+     "fallback": false,
+     "note": "paved 1.0, unpaved all-weather 0.7, track 0.3 (ASSUMPTION)",
+     "sources": [
+      "overture-segments"
+     ],
+     "tag": "proxy",
+     "unit": "score",
+     "value": 0.7
+    },
+    "road_class_score": {
+     "fallback": false,
+     "note": "through traffic: primary or trunk 1.0, secondary 0.7, tertiary 0.3, other 0 (ASSUMPTION)",
+     "sources": [
+      "overture-segments"
+     ],
+     "tag": "proxy",
+     "unit": "score",
+     "value": 0.3
+    },
+    "rwi": {
+     "fallback": false,
+     "note": "the DRE settlement that overlaps the polygon most",
+     "sources": [
+      "dre-atlas-settlements (Meta RWI)"
+     ],
+     "tag": "proxy",
+     "unit": "index",
+     "value": -0.49
+    },
+    "share_without_improved_water": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "overture-infrastructure"
+     ],
+     "tag": null,
+     "unit": "share",
+     "value": null
+    },
+    "shore_building_share": {
+     "fallback": false,
+     "note": "buildings within 300 m of fishable water",
+     "sources": [
+      "block2 twin (run output)",
+      "overture-water"
+     ],
+     "tag": "proxy",
+     "unit": "share",
+     "value": 0.0
+    },
+    "slope_pct": {
+     "fallback": false,
+     "note": "median slope within 1 km of the polygon",
+     "sources": [
+      "copernicus-dem-glo30"
+     ],
+     "tag": "proxy",
+     "unit": "%",
+     "value": 2.9
+    },
+    "staple_processed_t": {
+     "fallback": false,
+     "note": "staple_t_10km x 0.4, hammer_mill's share processed locally",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 460.0
+    },
+    "staple_t_10km": {
+     "fallback": false,
+     "note": "MapSPAM 2020 production in the catchment (the polygon's equivalent radius plus r), area-weighted",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 1400.0
+    },
+    "staple_t_3km": {
+     "fallback": false,
+     "note": "MapSPAM 2020 production in the catchment (the polygon's equivalent radius plus r), area-weighted",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 290.0
+    },
+    "timber_buyers_km": {
+     "fallback": false,
+     "note": "the nearest hardware, building-supply or furniture store or carpenter",
+     "sources": [
+      "overture-places@2026-09-23.0"
+     ],
+     "tag": "proxy",
+     "unit": "km",
+     "value": 98.0
+    },
+    "tree_share_10km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "esa-worldcover@v200-2021"
+     ],
+     "tag": "proxy",
+     "unit": "share",
+     "value": 0.49
+    },
+    "tt_100k_h": {
+     "fallback": false,
+     "note": "road-network travel time to a town of 100,000 or more (DRE Atlas towns), the best of the site's cell and its ring",
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "proxy",
+     "unit": "h",
+     "value": 2.5
+    },
+    "tt_10k_h": {
+     "fallback": false,
+     "note": "road-network travel time to a town of 10,000 or more (DRE Atlas towns), the best of the site's cell and its ring",
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "proxy",
+     "unit": "h",
+     "value": 1.5
+    },
+    "tt_20k_h": {
+     "fallback": false,
+     "note": "road-network travel time to a town of 20,000 or more (DRE Atlas towns), the best of the site's cell and its ring",
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "proxy",
+     "unit": "h",
+     "value": 1.5
+    },
+    "tt_50k_h": {
+     "fallback": false,
+     "note": "road-network travel time to a town of 50,000 or more (DRE Atlas towns), the best of the site's cell and its ring",
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "proxy",
+     "unit": "h",
+     "value": 1.2
+    },
+    "water_point_distance_m": {
+     "fallback": false,
+     "note": "no mapped water point within reach: unknown, never absent",
+     "sources": [
+      "overture-infrastructure"
+     ],
+     "tag": null,
+     "unit": "m",
+     "value": null
+    }
+   },
+   "reference_tariffs": {
+    "AMDA 2024 commercial average, Eastern and Southern Africa (p.51)": 0.38,
+    "day tariff, 25% of the central (ESMAP 2000, Inversin, pp.189-197), default": 0.275,
+    "diesel parity for a mill (ESMAP 2022, p.124, Jumeme)": 0.32,
+    "verdict tariff, investor lens": 1.1
+   },
+   "tariff_source": "the planner lens's verdict tariff (USD 1.1) x block 9's productive_tariff_ratio 1",
+   "tariff_usd_kwh": 1.1
+  },
+  "village_b": {
+   "calendar": {
+    "harvest_months": [
+     3,
+     4,
+     5
+    ],
+    "source": "FEWS NET, Mozambique Seasonal Calendar (October 2024), southern areas: main harvest mid-March to May",
+    "zone": "southern"
+   },
+   "features": {
+    "attraction_score": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "overture-land-use",
+      "overture-water",
+      "overture-places"
+     ],
+     "tag": "proxy",
+     "unit": "score",
+     "value": 1.0
+    },
+    "building_density_pctile": {
+     "fallback": false,
+     "note": "invented figure: buildings per km2 against the country's rural DRE settlements",
+     "sources": [
+      "block2 twin (run output)",
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "proxy",
+     "unit": "percentile",
+     "value": 0.71
+    },
+    "cassava_processed_t": {
+     "fallback": false,
+     "note": "cassava_t_10km x 0.4, cassava_grater's share processed locally",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 760.0
+    },
+    "cassava_t_10km": {
+     "fallback": false,
+     "note": "MapSPAM 2020 production in the catchment (the polygon's equivalent radius plus r), area-weighted",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 1700.0
+    },
+    "cassava_t_3km": {
+     "fallback": false,
+     "note": "MapSPAM 2020 production in the catchment (the polygon's equivalent radius plus r), area-weighted",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 100.0
+    },
+    "cattle_per_km2_5km": {
+     "fallback": false,
+     "note": "GLW4 2015 cattle within 5 km of the polygon, area-weighted",
+     "sources": [
+      "glw4@2015-cattle-dvn-LHBICE-v1"
+     ],
+     "tag": "proxy",
+     "unit": "head/km2",
+     "value": 4.8
+    },
+    "cereal_processed_t": {
+     "fallback": false,
+     "note": "cereal_t_10km x 0.4, hammer_mill's share processed locally",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 26.0
+    },
+    "cereal_t_10km": {
+     "fallback": false,
+     "note": "MapSPAM 2020 production in the catchment (the polygon's equivalent radius plus r), area-weighted",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 76.0
+    },
+    "cereal_t_3km": {
+     "fallback": false,
+     "note": "MapSPAM 2020 production in the catchment (the polygon's equivalent radius plus r), area-weighted",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 6.7
+    },
+    "commercial_buildings": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "block2 twin (run output)"
+     ],
+     "tag": "proxy",
+     "unit": "buildings",
+     "value": 36.0
+    },
+    "coverage_score": {
+     "fallback": false,
+     "note": "no coverage map is read: a mast within 10 km scores 3G (0.8), ASSUMPTION; otherwise unknown",
+     "sources": [
+      "overture-infrastructure"
+     ],
+     "tag": "default",
+     "unit": "score",
+     "value": null
+    },
+    "cropland_ha_10km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "esa-worldcover@v200-2021"
+     ],
+     "tag": "proxy",
+     "unit": "ha",
+     "value": 2600.0
+    },
+    "cropland_ha_3km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "esa-worldcover@v200-2021"
+     ],
+     "tag": "proxy",
+     "unit": "ha",
+     "value": 580.0
+    },
+    "cropland_ha_5km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "esa-worldcover@v200-2021"
+     ],
+     "tag": "proxy",
+     "unit": "ha",
+     "value": 800.0
+    },
+    "cropland_ha_near_water": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "esa-worldcover@v200-2021",
+      "overture-water"
+     ],
+     "tag": "proxy",
+     "unit": "ha",
+     "value": 0.0
+    },
+    "cropland_share_10km": {
+     "fallback": false,
+     "note": "WorldCover cropland within 10 km of the polygon",
+     "sources": [
+      "esa-worldcover@v200-2021"
+     ],
+     "tag": "proxy",
+     "unit": "share",
+     "value": 0.057
+    },
+    "cropland_share_1km": {
+     "fallback": false,
+     "note": "WorldCover cropland within 1 km of the polygon",
+     "sources": [
+      "esa-worldcover@v200-2021"
+     ],
+     "tag": "proxy",
+     "unit": "share",
+     "value": 0.16
+    },
+    "cropland_share_3km": {
+     "fallback": false,
+     "note": "WorldCover cropland within 3 km of the polygon",
+     "sources": [
+      "esa-worldcover@v200-2021"
+     ],
+     "tag": "proxy",
+     "unit": "share",
+     "value": 0.1
+    },
+    "cropland_share_5km": {
+     "fallback": false,
+     "note": "WorldCover cropland within 5 km of the polygon",
+     "sources": [
+      "esa-worldcover@v200-2021"
+     ],
+     "tag": "proxy",
+     "unit": "share",
+     "value": 0.065
+    },
+    "cropland_share_near_water": {
+     "fallback": false,
+     "note": "WorldCover cropland within 1 km of perennial water, inside 3 km of the polygon",
+     "sources": [
+      "esa-worldcover@v200-2021",
+      "overture-water"
+     ],
+     "tag": "proxy",
+     "unit": "share",
+     "value": 0.0
+    },
+    "fishable_water_km": {
+     "fallback": false,
+     "note": "from the polygon's edge to the sea, a lake or river of 1 km2 or more, or 100 ha of WorldCover permanent water",
+     "sources": [
+      "overture-water",
+      "esa-worldcover@v200-2021"
+     ],
+     "tag": "proxy",
+     "unit": "km",
+     "value": 7.7
+    },
+    "forest_licence": {
+     "fallback": false,
+     "note": "no open map of licences or concessions is read: unknown until the user pins one",
+     "sources": [],
+     "tag": null,
+     "unit": null,
+     "value": null
+    },
+    "ggcmi_maize_maturity_day": {
+     "fallback": false,
+     "note": "GGCMI Phase 3 rainfed maize (Jaegermeyr et al. 2021; source flag Dimou et al. 2018), a cross-check only: its maturity misses the FEWS NET harvest window",
+     "sources": [
+      "ggcmi-crop-calendar@phase3-v1.01-zenodo-5062513"
+     ],
+     "tag": "proxy",
+     "unit": "day of year",
+     "value": 220.0
+    },
+    "ggcmi_maize_planting_day": {
+     "fallback": false,
+     "note": "GGCMI Phase 3 rainfed maize (Jaegermeyr et al. 2021; source flag Dimou et al. 2018), a cross-check only: its maturity misses the FEWS NET harvest window",
+     "sources": [
+      "ggcmi-crop-calendar@phase3-v1.01-zenodo-5062513"
+     ],
+     "tag": "proxy",
+     "unit": "day of year",
+     "value": 360.0
+    },
+    "groundwater_ok": {
+     "fallback": false,
+     "note": "no groundwater map is read yet (BGS, MacDonald et al. 2012)",
+     "sources": [],
+     "tag": null,
+     "unit": null,
+     "value": null
+    },
+    "households": {
+     "fallback": false,
+     "note": "block 2's households in the polygon",
+     "sources": [
+      "block2 twin (run output)"
+     ],
+     "tag": "proxy",
+     "unit": "households",
+     "value": 1300.0
+    },
+    "industrial_mine_km": {
+     "fallback": false,
+     "note": "no industrial mine confirmed by the user (999 stands for none)",
+     "sources": [],
+     "tag": "default",
+     "unit": "km",
+     "value": 910.0
+    },
+    "landing_evidence": {
+     "fallback": false,
+     "note": "a pier, quay, slipway, fish market or port within 1 km, or 20% of buildings within 300 m of the shore",
+     "sources": [
+      "overture-infrastructure",
+      "overture-places",
+      "afts-ports@zenodo-17861120",
+      "block2 twin (run output)"
+     ],
+     "tag": "proxy",
+     "unit": null,
+     "value": false
+    },
+    "landing_tag": {
+     "fallback": false,
+     "note": "a pier, quay, slipway, fish market or port within 1 km",
+     "sources": [
+      "overture-infrastructure",
+      "overture-places",
+      "afts-ports@zenodo-17861120"
+     ],
+     "tag": "proxy",
+     "unit": null,
+     "value": false
+    },
+    "maize_processed_t": {
+     "fallback": false,
+     "note": "maize_t_10km x 0.4, thresher_sheller's share processed locally",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 8.9
+    },
+    "maize_t_10km": {
+     "fallback": false,
+     "note": "MapSPAM 2020 production in the catchment (the polygon's equivalent radius plus r), area-weighted",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 21.0
+    },
+    "maize_t_3km": {
+     "fallback": false,
+     "note": "MapSPAM 2020 production in the catchment (the polygon's equivalent radius plus r), area-weighted",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 1.9
+    },
+    "marketplace": {
+     "fallback": false,
+     "note": "a market place within 2 km (Overture places)",
+     "sources": [
+      "overture-places"
+     ],
+     "tag": "proxy",
+     "unit": null,
+     "value": false
+    },
+    "mass_cdef_10km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0",
+      "ccg-economic-activity"
+     ],
+     "tag": "proxy",
+     "unit": "CCG units",
+     "value": 0.0
+    },
+    "mass_cdef_25km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0",
+      "ccg-economic-activity"
+     ],
+     "tag": "proxy",
+     "unit": "CCG units",
+     "value": 0.0
+    },
+    "mass_cdef_50km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0",
+      "ccg-economic-activity"
+     ],
+     "tag": "proxy",
+     "unit": "CCG units",
+     "value": 0.0
+    },
+    "mass_ghijklm_10km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0",
+      "ccg-economic-activity"
+     ],
+     "tag": "proxy",
+     "unit": "CCG units",
+     "value": 28.0
+    },
+    "mass_ghijklm_25km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0",
+      "ccg-economic-activity"
+     ],
+     "tag": "proxy",
+     "unit": "CCG units",
+     "value": 41.0
+    },
+    "mass_ghijklm_50km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0",
+      "ccg-economic-activity"
+     ],
+     "tag": "proxy",
+     "unit": "CCG units",
+     "value": 120.0
+    },
+    "mass_nopqrs_10km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0",
+      "ccg-economic-activity"
+     ],
+     "tag": "proxy",
+     "unit": "CCG units",
+     "value": 26.0
+    },
+    "mass_nopqrs_25km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0",
+      "ccg-economic-activity"
+     ],
+     "tag": "proxy",
+     "unit": "CCG units",
+     "value": 21.0
+    },
+    "mass_nopqrs_50km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0",
+      "ccg-economic-activity"
+     ],
+     "tag": "proxy",
+     "unit": "CCG units",
+     "value": 100.0
+    },
+    "norm.mass_cdef_10km.p50": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 0.0
+    },
+    "norm.mass_cdef_10km.p95": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 13000.0
+    },
+    "norm.mass_cdef_25km.p50": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 370.0
+    },
+    "norm.mass_cdef_25km.p95": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 340000.0
+    },
+    "norm.mass_cdef_50km.p50": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 5800.0
+    },
+    "norm.mass_cdef_50km.p95": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 3500000.0
+    },
+    "norm.mass_ghijklm_10km.p50": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 0.0
+    },
+    "norm.mass_ghijklm_10km.p95": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 5700.0
+    },
+    "norm.mass_ghijklm_25km.p50": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 440.0
+    },
+    "norm.mass_ghijklm_25km.p95": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 140000.0
+    },
+    "norm.mass_ghijklm_50km.p50": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 5300.0
+    },
+    "norm.mass_ghijklm_50km.p95": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 400000.0
+    },
+    "norm.mass_nopqrs_10km.p50": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 0.0
+    },
+    "norm.mass_nopqrs_10km.p95": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 3400.0
+    },
+    "norm.mass_nopqrs_25km.p50": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 290.0
+    },
+    "norm.mass_nopqrs_25km.p95": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 38000.0
+    },
+    "norm.mass_nopqrs_50km.p50": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 2400.0
+    },
+    "norm.mass_nopqrs_50km.p95": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "default",
+     "unit": null,
+     "value": 170000.0
+    },
+    "oilseed_processed_t": {
+     "fallback": false,
+     "note": "oilseed_t_5km x 0.3, oil_expeller's share processed locally",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 8.9
+    },
+    "oilseed_t_5km": {
+     "fallback": false,
+     "note": "MapSPAM 2020 production in the catchment (the polygon's equivalent radius plus r), area-weighted",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 28.0
+    },
+    "perennial_water_m": {
+     "fallback": false,
+     "note": "from the polygon's edge to a permanent river, canal, lake, reservoir or pond",
+     "sources": [
+      "overture-water"
+     ],
+     "tag": "proxy",
+     "unit": "m",
+     "value": 6400.0
+    },
+    "port_km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "afts-ports@zenodo-17861120"
+     ],
+     "tag": "proxy",
+     "unit": "km",
+     "value": 130.0
+    },
+    "protected_share": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "overture-land-use"
+     ],
+     "tag": "proxy",
+     "unit": "share",
+     "value": 0.0
+    },
+    "quarry_km": {
+     "fallback": false,
+     "note": "a quarry or extraction site: a prompt, never a trigger",
+     "sources": [
+      "overture-land-use"
+     ],
+     "tag": "proxy",
+     "unit": "km",
+     "value": null
+    },
+    "rice_processed_t": {
+     "fallback": false,
+     "note": "rice_t_10km x 0.9, rice_huller's share processed locally",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 4.6
+    },
+    "rice_t_10km": {
+     "fallback": false,
+     "note": "MapSPAM 2020 production in the catchment (the polygon's equivalent radius plus r), area-weighted",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 6.4
+    },
+    "rice_t_3km": {
+     "fallback": false,
+     "note": "MapSPAM 2020 production in the catchment (the polygon's equivalent radius plus r), area-weighted",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 0.45
+    },
+    "road_access_score": {
+     "fallback": false,
+     "note": "paved 1.0, unpaved all-weather 0.7, track 0.3 (ASSUMPTION)",
+     "sources": [
+      "overture-segments"
+     ],
+     "tag": "proxy",
+     "unit": "score",
+     "value": 1.0
+    },
+    "road_class_score": {
+     "fallback": false,
+     "note": "through traffic: primary or trunk 1.0, secondary 0.7, tertiary 0.3, other 0 (ASSUMPTION)",
+     "sources": [
+      "overture-segments"
+     ],
+     "tag": "proxy",
+     "unit": "score",
+     "value": 0.7
+    },
+    "rwi": {
+     "fallback": false,
+     "note": "the DRE settlement that overlaps the polygon most",
+     "sources": [
+      "dre-atlas-settlements (Meta RWI)"
+     ],
+     "tag": "proxy",
+     "unit": "index",
+     "value": -0.11
+    },
+    "share_without_improved_water": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "overture-infrastructure"
+     ],
+     "tag": null,
+     "unit": "share",
+     "value": null
+    },
+    "shore_building_share": {
+     "fallback": false,
+     "note": "buildings within 300 m of fishable water",
+     "sources": [
+      "block2 twin (run output)",
+      "overture-water"
+     ],
+     "tag": "proxy",
+     "unit": "share",
+     "value": 0.0
+    },
+    "slope_pct": {
+     "fallback": false,
+     "note": "median slope within 1 km of the polygon",
+     "sources": [
+      "copernicus-dem-glo30"
+     ],
+     "tag": "proxy",
+     "unit": "%",
+     "value": 3.8
+    },
+    "staple_processed_t": {
+     "fallback": false,
+     "note": "staple_t_10km x 0.4, hammer_mill's share processed locally",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 310.0
+    },
+    "staple_t_10km": {
+     "fallback": false,
+     "note": "MapSPAM 2020 production in the catchment (the polygon's equivalent radius plus r), area-weighted",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 790.0
+    },
+    "staple_t_3km": {
+     "fallback": false,
+     "note": "MapSPAM 2020 production in the catchment (the polygon's equivalent radius plus r), area-weighted",
+     "sources": [
+      "mapspam-2020@2020-v2r2"
+     ],
+     "tag": "proxy",
+     "unit": "t/yr",
+     "value": 37.0
+    },
+    "timber_buyers_km": {
+     "fallback": false,
+     "note": "the nearest hardware, building-supply or furniture store or carpenter",
+     "sources": [
+      "overture-places@2026-09-23.0"
+     ],
+     "tag": "proxy",
+     "unit": "km",
+     "value": 67.0
+    },
+    "tree_share_10km": {
+     "fallback": false,
+     "note": null,
+     "sources": [
+      "esa-worldcover@v200-2021"
+     ],
+     "tag": "proxy",
+     "unit": "share",
+     "value": 0.61
+    },
+    "tt_100k_h": {
+     "fallback": false,
+     "note": "road-network travel time to a town of 100,000 or more (DRE Atlas towns), the best of the site's cell and its ring",
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "proxy",
+     "unit": "h",
+     "value": 1.5
+    },
+    "tt_10k_h": {
+     "fallback": false,
+     "note": "road-network travel time to a town of 10,000 or more (DRE Atlas towns), the best of the site's cell and its ring",
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "proxy",
+     "unit": "h",
+     "value": 0.082
+    },
+    "tt_20k_h": {
+     "fallback": false,
+     "note": "road-network travel time to a town of 20,000 or more (DRE Atlas towns), the best of the site's cell and its ring",
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "proxy",
+     "unit": "h",
+     "value": 0.89
+    },
+    "tt_50k_h": {
+     "fallback": false,
+     "note": "road-network travel time to a town of 50,000 or more (DRE Atlas towns), the best of the site's cell and its ring",
+     "sources": [
+      "productive-cells@v1-2026-09-23.0"
+     ],
+     "tag": "proxy",
+     "unit": "h",
+     "value": 1.3
+    },
+    "water_point_distance_m": {
+     "fallback": false,
+     "note": "no mapped water point within reach: unknown, never absent",
+     "sources": [
+      "overture-infrastructure"
+     ],
+     "tag": null,
+     "unit": "m",
+     "value": null
+    }
+   },
+   "reference_tariffs": {
+    "AMDA 2024 commercial average, Eastern and Southern Africa (p.51)": 0.38,
+    "day tariff, 25% of the central (ESMAP 2000, Inversin, pp.189-197), default": 0.28,
+    "diesel parity for a mill (ESMAP 2022, p.124, Jumeme)": 0.32,
+    "verdict tariff, investor lens": 1.12
+   },
+   "tariff_source": "the planner lens's verdict tariff (USD 1.12) x block 9's productive_tariff_ratio 1",
+   "tariff_usd_kwh": 1.12
+  }
+ }
+}

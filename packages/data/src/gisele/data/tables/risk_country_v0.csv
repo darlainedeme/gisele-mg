@@ -1,0 +1,6 @@
+iso3,minigrid_regulation,regulation_source,security_class,security_note,eia_framework,eia_categories,eia_source,status,source_to_check
+MOZ,yes,"Decreto 93/2021, Regulamento de Acesso à Energia nas Zonas Fora da Rede (ARENE)",medium,"national class: the insurgency in Cabo Delgado since 2017; most of the country is calm",Decreto 54/2015 (Regulamento sobre o Processo de Avaliação do Impacto Ambiental),"A+,A,B,C",Decreto 54/2015 art. 3 and annexes I to IV,placeholder,the security class needs a sourced national rating
+KEN,no,"the register lists no gazetted mini-grid regulation",medium,placeholder,Environmental Management and Co-ordination Act (EIA regulations),"high,medium,low",EMCA 1999 and the EIA and Audit Regulations,placeholder,check the 2024 mini-grid regulations' status
+UGA,yes,ERA mini-grid licensing framework,medium,placeholder,National Environment Act 2019,"I,II,III",National Environment Act 2019 schedules,placeholder,
+RWA,yes,RURA mini-grid regulations,low,placeholder,Organic Law on Environment 2018,"I,II,III",Ministerial order on EIA,placeholder,
+NGA,yes,NERC Mini-Grid Regulation 2023,high,placeholder,EIA Act 1992,"I,II,III",EIA Act 1992 schedules,placeholder,

@@ -1,0 +1,53 @@
+{
+  "note": "The PV siting's continuation: the blocks' own words and what a reader is shown, the cases both gisele.api.pv_labels (tests/api/test_pv_labels.py) and pvMark.ts (pvMark.test.ts) are held to. The first eight are the blocks' strings on a continuation; the next two are left as they are; the last two are the civil works, the catalogue's value plus the plot's site works.",
+  "cases": [
+    {
+      "in": "moved by the user",
+      "out": "placed on the PV plot"
+    },
+    {
+      "in": "a point the user placed, not one of the plot finder's plots: block 5's land checks are for its plots, so the field plan checks this one",
+      "out": "the PV siting's 1st plot, not one of the plot finder's plots: block 5's land checks are for its plots, so the field plan checks this one"
+    },
+    {
+      "in": "entered by the user as a what-if (the PV siting's plot Pfirst (run r_first): fitted fence over kWp); default 8.0: docs/methods/06-site-and-resource.md: 8 m2 per kWp until the country row",
+      "out": "fitted fence of the PV plot over its kWp, plot Pfirst of run r_first; default 8.0: docs/methods/06-site-and-resource.md: 8 m2 per kWp until the country row"
+    },
+    {
+      "in": "entered by the user as a what-if (the PV siting's plot Pfirst (run r_first): its site works); default 8000",
+      "out": "site works of the PV plot, plot Pfirst of run r_first; default 8000"
+    },
+    {
+      "in": "a user edit; entered by the user as a what-if (the PV siting's plot Pfirst (run r_first): its site works); default 8000; Civil works on the plot; placeholder, source to check: local quotes",
+      "out": "site works of the PV plot, plot Pfirst of run r_first; default 8000; Civil works on the plot; placeholder, source to check: local quotes"
+    },
+    {
+      "in": "the power house is not on one of block 5's plots (placed by the user, or the load centre): its access is not priced",
+      "out": "the power house is on the PV plot, not one of block 5's plots: its track is in the plot's site works, on the civil works line"
+    },
+    {
+      "in": "access track not priced: the power house is not on one of block 5's plots (placed by the user, or the load centre): its access is not priced",
+      "out": "access track not priced: the power house is on the PV plot, not one of block 5's plots: its track is in the plot's site works, on the civil works line"
+    },
+    {
+      "in": "the user placed the power house",
+      "out": "the PV siting placed the power house on its 1st plot"
+    },
+    {
+      "in": "proposed plot, rank 1",
+      "out": "proposed plot, rank 1"
+    },
+    {
+      "in": "entered by the user as a what-if",
+      "out": "entered by the user as a what-if"
+    },
+    {
+      "in": "entered by the user as a what-if (the PV siting's plot Pfirst (run r_first): the catalogue's civil works USD 8000.00 plus its site works USD 1756.42); default 8000",
+      "out": "the catalogue's civil works (USD 8,000) plus the site works of the PV plot (USD 1,756), plot Pfirst of run r_first; default 8000"
+    },
+    {
+      "in": "a user edit; entered by the user as a what-if (the PV siting's plot Pfirst (run r_first): the catalogue's civil works USD 8000.00 plus its site works USD 1756.42); default 8000; Civil works on the plot; placeholder, source to check: local quotes",
+      "out": "the catalogue's civil works (USD 8,000) plus the site works of the PV plot (USD 1,756), plot Pfirst of run r_first; default 8000; Civil works on the plot; placeholder, source to check: local quotes"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+/* Field plan keeps its six sub-pages. Long lists share a labelled scroll area. */
+.field-plan .field-explanation { margin: 0; }
+.field-check-columns { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); gap: 20px; }
+.field-plan h3 { font-size: 14px; line-height: 1.4; margin: 0 0 5px; }
+.field-plan .field-checks { padding-left: 23px; margin: 0; }
+.field-checks > li { padding: 10px 6px 12px; border-top: 1px solid var(--line); }
+.field-checks > li::marker { font-weight: 600; }
+.field-checks p, .field-samples p, .field-people p, .field-forms p { margin: 5px 0; }
+.field-checks .dropped { opacity: .6; }
+.field-plan .field-metric { font-size: 12px; font-variant-numeric: tabular-nums; }
+.field-plan .swing { width: 100%; margin: 7px 0; }
+.field-plan .swing i { background: var(--oi-blue); }
+.field-samples, .field-people { list-style: none; padding: 0; margin: 0; }
+.field-samples > li, .field-people > li { padding: 12px 0; border-top: 1px solid var(--line); }
+.field-forms { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.field-forms > section { padding: 12px; border: 1px solid var(--line); border-radius: 8px; }
+.field-plan .row { flex-wrap: wrap; }
+.field-plan .scrollbox { padding: 12px; }
+.field-plan .planned { margin-top: 14px; }
+.field-plan :is(p, li, td) { overflow-wrap: anywhere; }
+.field-map-controls { display: grid; gap: 6px; }
+.field-map-controls label { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.field-map-controls select { min-height: 32px; }
+.w-narrow .field-check-columns, .w-narrow .field-forms { grid-template-columns: minmax(0, 1fr); }
+.w-narrow .field-plan .tiles.t3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.w-narrow .field-plan .tiles.t3 .tile:last-child { grid-column: 1 / -1; }
+@media (max-width: 700px) {
+  .field-map-controls select { min-height: 44px; }
+  .field-check-columns, .field-forms { grid-template-columns: minmax(0, 1fr); }
+  .field-plan .scrollbox { max-height: none; overflow: visible; }
+  .field-plan .tiles.t3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .field-plan .tiles.t3 .tile:last-child { grid-column: 1 / -1; }
+}

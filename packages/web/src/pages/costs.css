@@ -1,0 +1,79 @@
+.cost-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 20px;
+  align-items: start;
+}
+.cost-grid > * {
+  min-width: 0;
+}
+.cost-benchmarks {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 8px 16px;
+}
+.cost-grid .block {
+  margin: 0;
+}
+.cost-grid .ck,
+.cost-grid .block > .note,
+.panel[data-page="costs"] > p.note {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.cost-reference { margin-top: 6px; }
+.cost-reference-label { font-size: 12px; font-weight: 600; line-height: 1.25; }
+.cost-reference-value { font-size: 12px; line-height: 1.25; color: var(--ink-2); }
+.cost-reference svg, .cost-benchmark-axis { display: block; }
+.cost-benchmark-axis { font-size: 18px; fill: var(--ink-2); }
+.cost-capital-chart .ck { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); column-gap: 16px; margin-bottom: 6px; }
+.cost-capital-chart .ck-title, .cost-capital-chart .ck-foot { grid-column: 1 / -1; }
+.cost-capital-chart .ck-svg { height: 150px; }
+.cost-capital-chart .ck-svg .ck-in { font-size: 16px; }
+.cost-capital-chart .ck-legend { display: grid; grid-template-columns: 1fr; align-content: center; }
+.cost-capital-chart > .note { margin: 6px 0; }
+.cost-capital-chart .cost-choice { margin: 6px 0; }
+.cost-source {
+  margin: 4px 0 12px;
+}
+.cost-choice {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 12px 0;
+}
+.cost-choice select {
+  max-width: 100%;
+}
+.cost-replacements {
+  grid-template-columns: minmax(0, 1fr) minmax(180px, 0.35fr);
+}
+.cost-replacements .t td {
+  white-space: normal;
+  /* a word breaks only where it can't fit its column whole */
+  overflow-wrap: break-word;
+}
+.cost-replacements .t .n {
+  white-space: nowrap;
+}
+.cost-replacements .t th:last-child {
+  width: 50%;
+}
+.cost-replacements .t th, .cost-replacements .t td { padding-top: 4px; padding-bottom: 4px; }
+@media (max-width: 1050px) {
+  .cost-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .cost-grid .ck-svg {
+    max-height: 260px;
+  }
+}
+@media (max-width: 900px) {
+  main.canvas:has(.panel[data-page="costs"]) > .mapwrap:not(.full) {
+    height: 250px;
+    min-height: 250px;
+  }
+  /* Mobile stacks the map above even a full-width panel, so keep its key usable. */
+  main.canvas.w-full:has(.panel[data-page="costs"]) > .mapwrap:not(.full) .mapside { display: flex; }
+  main.canvas.w-full:has(.panel[data-page="costs"]) > .mapwrap:not(.full) :is(.mapcredit, .mapdrawn, .maplibregl-control-container) { display: block; }
+}

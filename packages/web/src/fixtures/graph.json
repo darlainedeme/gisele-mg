@@ -1,0 +1,5607 @@
+{
+ "graph": {
+  "nodes": [
+   {
+    "id": "block1",
+    "title": "Context",
+    "page": "context",
+    "version": "block1/31",
+    "after": [],
+    "soft": [],
+    "inputs": [
+     "run.as_of_year",
+     "edits.block1",
+     "edit.household_rule",
+     "country"
+    ],
+    "axes": [],
+    "key_upstream": [],
+    "key_soft": [],
+    "content_key": true,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "keyed on its output below it: an edit of the country's row that leaves the context alone re-runs neither the grid route nor block 9",
+    "tables": [
+     "country-table"
+    ],
+    "starts_when_site_fixed": true
+   },
+   {
+    "id": "block2",
+    "title": "Community",
+    "page": "community",
+    "version": "block2/22",
+    "after": [],
+    "soft": [],
+    "inputs": [
+     "run.as_of_year",
+     "run.overrides",
+     "features.block2",
+     "edits.block2",
+     "edit.persons_per_household"
+    ],
+    "axes": [],
+    "key_upstream": [],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [
+     "country-table"
+    ],
+    "starts_when_site_fixed": true
+   },
+   {
+    "id": "block3",
+    "title": "Demand",
+    "page": "demand",
+    "version": "block3/74",
+    "after": [
+     "block2"
+    ],
+    "soft": [],
+    "inputs": [
+     "run.offer",
+     "run.bundles",
+     "run.pinned",
+     "run.households_surveyed",
+     "run.draws",
+     "run.seed",
+     "edits.block3",
+     "edit.public_facilities",
+     "edit.wealth_between",
+     "edit.fill_wealth",
+     "edit.wealth_tables",
+     "run.pins_public",
+     "country"
+    ],
+    "axes": [
+     "bundle",
+     "draw"
+    ],
+    "key_upstream": [
+     "block2"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [
+     "country-table"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block3_high",
+    "title": "Design horizon",
+    "page": "network",
+    "version": "block3/74",
+    "after": [
+     "block2"
+    ],
+    "soft": [],
+    "inputs": [
+     "run.offer",
+     "run.pinned",
+     "run.households_surveyed",
+     "run.draws",
+     "run.seed",
+     "edits.block3",
+     "edit.public_facilities",
+     "edit.wealth_between",
+     "edit.fill_wealth",
+     "edit.wealth_tables",
+     "run.pins_public",
+     "edit.horizon_bundle",
+     "country"
+    ],
+    "axes": [
+     "draw"
+    ],
+    "key_upstream": [
+     "block2"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "the high growth bundle, run only under the named sensitivity horizon_high_growth; by default it records 'not needed'",
+    "tables": [
+     "country-table"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block4",
+    "title": "Productive use",
+    "page": "productive",
+    "version": "block4/38",
+    "after": [
+     "block3"
+    ],
+    "soft": [],
+    "inputs": [
+     "run.offer",
+     "run.bundles",
+     "edits.block4",
+     "run.anchors",
+     "run.survey",
+     "run.financing",
+     "run.seed",
+     "run.pins_productive",
+     "run.productive_v2",
+     "edit.productive_tariff_ratio",
+     "country",
+     "productive_types"
+    ],
+    "axes": [
+     "bundle"
+    ],
+    "key_upstream": [
+     "block3"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [
+     "country-table",
+     "productive-use-types"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block5",
+    "title": "Site and resource",
+    "page": "resource",
+    "version": "block5/33",
+    "after": [
+     "block2"
+    ],
+    "soft": [],
+    "inputs": [
+     "edits.block5",
+     "run.anchor_points",
+     "features.block5",
+     "run.plot_fit",
+     "data.wind",
+     "data.biomass",
+     "data.hydro"
+    ],
+    "axes": [],
+    "key_upstream": [
+     "block2"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block5_pick",
+    "title": "Power house plot",
+    "page": "resource",
+    "version": "block5_pick/1",
+    "after": [
+     "block5"
+    ],
+    "soft": [],
+    "inputs": [
+     "run.plot_rank",
+     "run.root_point",
+     "run.moved"
+    ],
+    "axes": [],
+    "key_upstream": [
+     "block5"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block7_route",
+    "title": "Routing",
+    "page": "network",
+    "version": "block7/55",
+    "after": [
+     "block2",
+     "block5",
+     "block5_pick"
+    ],
+    "soft": [],
+    "inputs": [
+     "edit.public_facilities",
+     "edits.block7",
+     "run.anchor_nodes",
+     "run.pin_nodes",
+     "run.tried",
+     "features.block7"
+    ],
+    "axes": [],
+    "key_upstream": [
+     "block2",
+     "block5",
+     "block5_pick"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [
+     "public_facilities/4"
+    ],
+    "tolerant": false,
+    "background": false,
+    "note": "the tree is routed once for full uptake and shared by both lenses",
+    "tables": [],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block7_connect",
+    "title": "Connection cost cap",
+    "page": "network",
+    "version": "block7/55",
+    "after": [
+     "block7_route",
+     "block3",
+     "block4"
+    ],
+    "soft": [],
+    "inputs": [
+     "edits.block7",
+     "edits.block4",
+     "run.anchors",
+     "run.pins",
+     "catalogue.block7",
+     "lens.operating_model",
+     "country"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block7_route",
+     "block3",
+     "block4"
+    ],
+    "key_soft": [],
+    "content_key": true,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [
+     "cost-catalogue",
+     "country-table"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block6_preview",
+    "title": "Supply preview",
+    "page": "supply",
+    "version": "block6/50",
+    "after": [
+     "block4",
+     "block5"
+    ],
+    "soft": [
+     "block7_connect"
+    ],
+    "inputs": [
+     "lens.rate",
+     "catalogue.block6",
+     "edits.block6",
+     "edits.ws05",
+     "run.supply",
+     "country",
+     "derived.engine"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block4",
+     "block5"
+    ],
+    "key_soft": [
+     "block7_connect"
+    ],
+    "content_key": false,
+    "uses": [
+     "finance/2"
+    ],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [
+     "country-table",
+     "cost-catalogue"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block7_search",
+    "title": "Network search",
+    "page": "network",
+    "version": "block7/55",
+    "after": [
+     "block7_route",
+     "block3",
+     "block4",
+     "block3_high"
+    ],
+    "soft": [
+     "block7_connect"
+    ],
+    "inputs": [
+     "edits.block7",
+     "edits.block4",
+     "run.anchors",
+     "run.pins",
+     "catalogue.block7",
+     "run.configuration",
+     "run.seed",
+     "lens.operating_model",
+     "country"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block7_route",
+     "block3",
+     "block4",
+     "block3_high"
+    ],
+    "key_soft": [
+     "block7_connect"
+    ],
+    "content_key": false,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "designs every feeder and transformer count on the loads alone, keyed without the rate: both lenses share it when their operating models and connected sets agree",
+    "tables": [
+     "cost-catalogue",
+     "country-table"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block7_chosen",
+    "title": "Kept design",
+    "page": "network",
+    "version": "block7/55",
+    "after": [
+     "block7_search",
+     "block7_route",
+     "block3",
+     "block4",
+     "block3_high"
+    ],
+    "soft": [
+     "block7_connect",
+     "block6_preview"
+    ],
+    "inputs": [
+     "derived.chosen_design"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block7_search"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [
+     "finance/2"
+    ],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block7",
+    "title": "Network",
+    "page": "network",
+    "version": "block7/55",
+    "after": [
+     "block7_chosen",
+     "block7_search",
+     "block7_route",
+     "block3",
+     "block4"
+    ],
+    "soft": [
+     "block7_connect",
+     "block6_preview"
+    ],
+    "inputs": [
+     "derived.loss_value",
+     "derived.supply_source_kw",
+     "lens.rate",
+     "edits.finance",
+     "edits.block7",
+     "country"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block7_chosen",
+     "block7_search"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [
+     "finance/2"
+    ],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [
+     "country-table"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block6",
+    "title": "Supply",
+    "page": "supply",
+    "version": "block6/50",
+    "after": [
+     "block4",
+     "block5"
+    ],
+    "soft": [
+     "block7_connect",
+     "block7",
+     "block5_pick"
+    ],
+    "inputs": [
+     "lens.rate",
+     "catalogue.block6",
+     "edits.block6",
+     "edits.ws05",
+     "run.supply",
+     "derived.loss_levels",
+     "country",
+     "run.hydro_bus",
+     "derived.engine"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block4",
+     "block5"
+    ],
+    "key_soft": [
+     "block7_connect"
+    ],
+    "content_key": false,
+    "uses": [
+     "finance/2"
+    ],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [
+     "country-table",
+     "cost-catalogue"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block8",
+    "title": "Costs",
+    "page": "costs",
+    "version": "block8/37",
+    "after": [
+     "block3",
+     "block4",
+     "block5",
+     "block5_pick",
+     "block6",
+     "block7"
+    ],
+    "soft": [],
+    "inputs": [
+     "edits.block8",
+     "edits.ws05",
+     "catalogue.all",
+     "lens.rate",
+     "run.supply",
+     "run.seed",
+     "lens.operating_model",
+     "country"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block3",
+     "block4",
+     "block5",
+     "block5_pick",
+     "block6",
+     "block7"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [
+     "finance/2"
+    ],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [
+     "cost-catalogue",
+     "country-table"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "grid_route",
+    "title": "Grid route",
+    "page": "context",
+    "version": "grid_route/4",
+    "after": [
+     "block1",
+     "block5_pick"
+    ],
+    "soft": [],
+    "inputs": [
+     "derived.grid_targets",
+     "edit.grid_offroad"
+    ],
+    "axes": [],
+    "key_upstream": [
+     "block5_pick"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "the MV route to the grid, shared by both lenses",
+    "tables": [],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block9",
+    "title": "Business model",
+    "page": "business",
+    "version": "block9/37",
+    "after": [
+     "block1",
+     "block3",
+     "block4",
+     "block6",
+     "block8"
+    ],
+    "soft": [
+     "block7_connect",
+     "grid_route"
+    ],
+    "inputs": [
+     "edits.block9",
+     "edits.ws07",
+     "catalogue.all",
+     "lens.rate",
+     "edits.block8",
+     "edits.ws05",
+     "lens.operating_model",
+     "lens",
+     "run.seed",
+     "country"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block1",
+     "block3",
+     "block4",
+     "block6",
+     "block8"
+    ],
+    "key_soft": [
+     "block7_connect",
+     "grid_route"
+    ],
+    "content_key": false,
+    "uses": [
+     "finance/2"
+    ],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [
+     "cost-catalogue",
+     "country-table"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "affordability",
+    "title": "Affordability loop",
+    "page": "business",
+    "version": "affordability/37",
+    "after": [
+     "block3",
+     "block4",
+     "block5",
+     "block6",
+     "block7",
+     "block7_route",
+     "block8",
+     "block9"
+    ],
+    "soft": [
+     "block7_connect",
+     "grid_route"
+    ],
+    "inputs": [
+     "run.mode",
+     "edits.loop",
+     "lens",
+     "country",
+     "derived.engine"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block3",
+     "block4",
+     "block5",
+     "block6",
+     "block7",
+     "block7_route",
+     "block8",
+     "block9"
+    ],
+    "key_soft": [
+     "block7_connect",
+     "grid_route"
+    ],
+    "content_key": false,
+    "uses": [],
+    "tolerant": true,
+    "background": false,
+    "note": "always ends in one of three outcomes: price and uptake meet, they never meet (with the least-gap tariff and why), or infeasible (the step and why)",
+    "tables": [
+     "country-table"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "row11_yield",
+    "title": "Solar yield record and P values",
+    "page": "supply",
+    "version": "row11_yield/1",
+    "after": [
+     "block5"
+    ],
+    "soft": [],
+    "inputs": [
+     "edits.row11_yield"
+    ],
+    "axes": [],
+    "key_upstream": [
+     "block5"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [
+     "quantiles/1"
+    ],
+    "tolerant": false,
+    "background": false,
+    "note": "reads block 5's stored solar years; nothing reads it back",
+    "tables": [],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block9_rates",
+    "title": "Discount-rate scenarios (block 9)",
+    "page": "business",
+    "version": "block9_rates/6",
+    "after": [
+     "affordability"
+    ],
+    "soft": [],
+    "inputs": [
+     "edits.ws10"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "affordability"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "finance-only rescoring of the headline's affordable-tariff design; no sizing",
+    "tables": [],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "row11_study",
+    "title": "User-chosen sensitivity, a rescore of the fixed design",
+    "page": "business",
+    "version": "row11_study/2",
+    "after": [
+     "affordability"
+    ],
+    "soft": [],
+    "inputs": [
+     "edits.row11_study"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "affordability"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "one-at-a-time and named scenarios on the affordable-tariff design's stored finance; finance only, never a redesign",
+    "tables": [],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "affordability_range",
+    "title": "The whole range's smallest subsidy",
+    "page": "business",
+    "version": "affordability/37",
+    "after": [
+     "affordability",
+     "block3",
+     "block4",
+     "block5",
+     "block6",
+     "block7",
+     "block7_route",
+     "block8",
+     "block9"
+    ],
+    "soft": [
+     "block7_connect",
+     "grid_route"
+    ],
+    "inputs": [
+     "run.mode",
+     "edits.loop",
+     "lens",
+     "country",
+     "derived.engine"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "affordability",
+     "block3",
+     "block4",
+     "block5",
+     "block6",
+     "block7",
+     "block7_route",
+     "block8",
+     "block9"
+    ],
+    "key_soft": [
+     "block7_connect",
+     "grid_route"
+    ],
+    "content_key": false,
+    "uses": [],
+    "tolerant": true,
+    "background": true,
+    "note": "the verdict's second line where price and uptake never meet: the whole range's smallest subsidy, searched and sized on the full year after the headline, so the page reads as a finished verdict first",
+    "tables": [
+     "country-table"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block6_mgpy",
+    "title": "MicroGridsPy",
+    "page": "supply",
+    "version": "mgpy/54",
+    "after": [
+     "affordability",
+     "block3",
+     "block4",
+     "block5",
+     "block6",
+     "block7",
+     "block7_route",
+     "block8",
+     "block9"
+    ],
+    "soft": [
+     "block7_connect",
+     "grid_route"
+    ],
+    "inputs": [
+     "lens.rate",
+     "catalogue.block6",
+     "edits.block6",
+     "edits.ws05",
+     "edits.finance",
+     "edits.mgpy",
+     "run.supply",
+     "run.as_of_year",
+     "run.supply_engine",
+     "run.mode",
+     "edits.loop",
+     "lens",
+     "country"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "affordability",
+     "block3",
+     "block4",
+     "block5",
+     "block6",
+     "block7",
+     "block7_route",
+     "block8",
+     "block9"
+    ],
+    "key_soft": [
+     "block7_connect",
+     "grid_route"
+    ],
+    "content_key": false,
+    "uses": [
+     "finance/2"
+    ],
+    "tolerant": false,
+    "background": true,
+    "note": "MicroGridsPy 2.1 sizes the supply again at the verdict's tariff, year by year with capacity expansion, on a worker of its own, and the verdict's point is costed again on its sizing: its numbers replace the preview's there (the preview-first design)",
+    "tables": [
+     "country-table",
+     "cost-catalogue"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block6_wind_check",
+    "title": "Wind machines, every count, and the optimistic case",
+    "page": "supply",
+    "version": "block6/50",
+    "after": [
+     "block6",
+     "block4",
+     "block5"
+    ],
+    "soft": [
+     "block7_connect",
+     "block7"
+    ],
+    "inputs": [
+     "lens.rate",
+     "catalogue.block6",
+     "edits.block6",
+     "edits.ws05",
+     "run.supply",
+     "derived.loss_levels",
+     "country",
+     "derived.engine"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block6",
+     "block4",
+     "block5"
+    ],
+    "key_soft": [
+     "block7_connect"
+    ],
+    "content_key": false,
+    "uses": [
+     "finance/2"
+    ],
+    "tolerant": false,
+    "background": true,
+    "note": "the wind machine counts searched in full after the pages, every count solved on the replayed cost with whole generator units: where it chooses other machines than the pages' quick search, Supply says so and offers the re-run that searches every count (the numbers on the pages are the quick search's); and wind's two cases beside the run, the optimistic case on the windiest cell nearby and the low-price sensitivity, sized on the pages' run and never its sizing",
+    "tables": [
+     "country-table",
+     "cost-catalogue"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block6_biomass_check",
+    "title": "Biomass units, whole generator units",
+    "page": "supply",
+    "version": "block6/50",
+    "after": [
+     "block6",
+     "block4",
+     "block5"
+    ],
+    "soft": [
+     "block7_connect",
+     "block7"
+    ],
+    "inputs": [
+     "lens.rate",
+     "catalogue.block6",
+     "edits.block6",
+     "edits.ws05",
+     "run.supply",
+     "derived.loss_levels",
+     "country",
+     "derived.engine"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block6",
+     "block4",
+     "block5"
+    ],
+    "key_soft": [
+     "block7_connect"
+    ],
+    "content_key": false,
+    "uses": [
+     "finance/2"
+    ],
+    "tolerant": false,
+    "background": true,
+    "note": "the biomass units searched again after the pages, on the replayed cost with whole generator units: where it chooses other units than the pages' quick search, Supply says so and offers the re-run with whole units in the search (the numbers on the pages are the quick search's)",
+    "tables": [
+     "country-table",
+     "cost-catalogue"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block7_plots",
+    "title": "Plot search",
+    "page": "network",
+    "version": "block7/55",
+    "after": [
+     "block7",
+     "block2",
+     "block3",
+     "block4",
+     "block3_high",
+     "block5",
+     "block5_pick",
+     "block7_route",
+     "affordability"
+    ],
+    "soft": [
+     "block7_connect",
+     "block6_preview"
+    ],
+    "inputs": [
+     "edits.block7",
+     "edits.block4",
+     "catalogue.block7",
+     "catalogue.access",
+     "run.configuration",
+     "run.anchor_nodes",
+     "run.pin_nodes",
+     "run.seed",
+     "lens.operating_model",
+     "run.placed",
+     "run.tried",
+     "run.batch",
+     "country"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block7",
+     "block2",
+     "block3",
+     "block4",
+     "block3_high",
+     "block5",
+     "block5_pick",
+     "block7_route"
+    ],
+    "key_soft": [
+     "block7_connect",
+     "block6_preview"
+    ],
+    "content_key": false,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "block 5's other plots, weighed after the verdict and only when the kept design's LV run from the power house passes the reach",
+    "tables": [
+     "cost-catalogue",
+     "country-table"
+    ],
+    "starts_when_site_fixed": false
+   }
+  ],
+  "inputs": [
+   {
+    "id": "run.as_of_year",
+    "label": "the as-of year of a back-cast",
+    "params": [
+     "as_of_year"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block1",
+     "block2",
+     "block6_mgpy"
+    ]
+   },
+   {
+    "id": "run.overrides",
+    "label": "the user's building reclassifications",
+    "params": [
+     "overrides"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block2"
+    ]
+   },
+   {
+    "id": "features.block2",
+    "label": "drawn and removed buildings",
+    "params": [
+     "features"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block2"
+    ]
+   },
+   {
+    "id": "features.block5",
+    "label": "PV exclusions and required areas",
+    "params": [
+     "features"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block5"
+    ]
+   },
+   {
+    "id": "features.block7",
+    "label": "drawn roads and grid exclusions",
+    "params": [
+     "features"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block7_route"
+    ]
+   },
+   {
+    "id": "run.offer",
+    "label": "the offer (tariff, fee, blocks, wiring)",
+    "params": [
+     "offer"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block3_high",
+     "block4"
+    ]
+   },
+   {
+    "id": "run.bundles",
+    "label": "the scenario bundles the run asks for",
+    "params": [
+     "bundles"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block4"
+    ]
+   },
+   {
+    "id": "run.pinned",
+    "label": "the households the user pins as connected",
+    "params": [
+     "pinned"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block3_high"
+    ]
+   },
+   {
+    "id": "run.households_surveyed",
+    "label": "block 3's surveyed households, from block 11's return path (measured)",
+    "params": [
+     "households_surveyed"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block3_high"
+    ]
+   },
+   {
+    "id": "run.draws",
+    "label": "the number of Monte Carlo draws",
+    "params": [
+     "draws"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block3_high"
+    ]
+   },
+   {
+    "id": "run.seed",
+    "label": "the run's seed",
+    "params": [
+     "seed"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block3_high",
+     "block4",
+     "block7_search",
+     "block8",
+     "block9",
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "run.anchors",
+    "label": "the anchor loads",
+    "params": [
+     "anchors"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block4",
+     "block7_connect",
+     "block7_search"
+    ]
+   },
+   {
+    "id": "run.anchor_points",
+    "label": "the anchor loads' points",
+    "params": [
+     "anchors"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block5"
+    ]
+   },
+   {
+    "id": "run.anchor_nodes",
+    "label": "the anchor loads' buildings and points",
+    "params": [
+     "anchors"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block7_route",
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "run.survey",
+    "label": "block 4's surveyed businesses (measured)",
+    "params": [
+     "survey"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block4"
+    ]
+   },
+   {
+    "id": "run.financing",
+    "label": "appliance financing on or off",
+    "params": [
+     "appliance_financing"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block4"
+    ]
+   },
+   {
+    "id": "run.pins",
+    "label": "the facilities the user pins",
+    "params": [
+     "pins"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block7_connect",
+     "block7_search"
+    ]
+   },
+   {
+    "id": "run.pins_public",
+    "label": "the public facilities the user pins",
+    "params": [
+     "pins"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block3_high"
+    ]
+   },
+   {
+    "id": "run.pins_productive",
+    "label": "the productive loads the user pins",
+    "params": [
+     "pins"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block4"
+    ]
+   },
+   {
+    "id": "run.productive_v2",
+    "label": "productive use v2 sized into the run, and its datasets' versions",
+    "params": [
+     "productive_v2"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block4"
+    ]
+   },
+   {
+    "id": "edit.productive_tariff_ratio",
+    "label": "the productive tariff's ratio to the verdict tariff, which v2 prices at",
+    "params": [],
+    "edits": [
+     "block9.productive_tariff_ratio"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block4"
+    ]
+   },
+   {
+    "id": "run.pin_nodes",
+    "label": "the pinned facilities' buildings and points",
+    "params": [
+     "pins"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block7_route",
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "run.plot_rank",
+    "label": "a lower-ranked plot the user picks",
+    "params": [
+     "plot_rank"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block5_pick"
+    ]
+   },
+   {
+    "id": "run.root_point",
+    "label": "the power house dragged on the map",
+    "params": [
+     "root_point"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block5_pick"
+    ]
+   },
+   {
+    "id": "run.plot_fit",
+    "label": "the plot-PV loop's pass: block 6's PV the plot is sized for",
+    "params": [
+     "plot_fit"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block5"
+    ]
+   },
+   {
+    "id": "run.moved",
+    "label": "block 7's recommended move of the power house",
+    "params": [
+     "power_house_move"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block5_pick"
+    ]
+   },
+   {
+    "id": "run.tried",
+    "label": "the plots a move already tried",
+    "params": [
+     "power_house_tried"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block7_route",
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "run.hydro_bus",
+    "label": "where a hydro scheme's tie runs to: the run's power house pins, keyed only with a scheme",
+    "params": [
+     "plot_rank",
+     "root_point",
+     "power_house_move"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block6"
+    ]
+   },
+   {
+    "id": "run.placed",
+    "label": "whether the user placed or pinned the power house",
+    "params": [
+     "root_point",
+     "plot_rank"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "run.supply",
+    "label": "the supply settings",
+    "params": [
+     "supply"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block6_preview",
+     "block6",
+     "block8",
+     "block6_mgpy",
+     "block6_wind_check",
+     "block6_biomass_check"
+    ]
+   },
+   {
+    "id": "run.configuration",
+    "label": "the supply configuration",
+    "params": [
+     "supply"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block7_search",
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "run.mode",
+    "label": "cost-reflective or fixed offer",
+    "params": [
+     "mode"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "affordability",
+     "affordability_range",
+     "block6_mgpy"
+    ]
+   },
+   {
+    "id": "run.batch",
+    "label": "batch mode (block 13)",
+    "params": [
+     "batch"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "run.supply_engine",
+    "label": "the engine that sizes the supply: block 6's LP with MicroGridsPy after the verdict (single sites and a batch's shortlist), block 6's LP alone, or MicroGridsPy everywhere (the loop re-run on it)",
+    "params": [
+     "supply_engine"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block6_mgpy"
+    ]
+   },
+   {
+    "id": "derived.engine",
+    "label": "the engine a sizing step uses: the preview's LP alone, or MicroGridsPy with its settings and calendar (the loop re-run on MicroGridsPy)",
+    "params": [
+     "supply_engine",
+     "as_of_year"
+    ],
+    "edits": [
+     "mgpy.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block6_preview",
+     "block6",
+     "affordability",
+     "affordability_range",
+     "block6_wind_check",
+     "block6_biomass_check"
+    ]
+   },
+   {
+    "id": "edits.block1",
+    "label": "block 1's parameters",
+    "params": [],
+    "edits": [
+     "block1.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block1"
+    ]
+   },
+   {
+    "id": "edit.household_rule",
+    "label": "block 2's household rule, which block 1's population and consumption count by",
+    "params": [],
+    "edits": [
+     "block2.household_rule",
+     "block2.households_fill_census",
+     "block2.homestead_caps_by_size",
+     "block2.homestead_override_rule2",
+     "block2.household_min_area_m2",
+     "block2.household_area_m2",
+     "block2.max_households"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block1"
+    ]
+   },
+   {
+    "id": "edits.block2",
+    "label": "block 2's parameters, with block 1's served threshold, drop and MV ceiling",
+    "params": [],
+    "edits": [
+     "block2.*",
+     "block1.hrea_threshold",
+     "block1.drop_distance_m",
+     "block1.mv_max_kv"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block2"
+    ]
+   },
+   {
+    "id": "edit.persons_per_household",
+    "label": "the country table's persons per household",
+    "params": [],
+    "edits": [
+     "country.persons_per_household"
+    ],
+    "upstream": [],
+    "tables": [
+     "country-table"
+    ],
+    "lens": false,
+    "read_by": [
+     "block2"
+    ]
+   },
+   {
+    "id": "edits.block3",
+    "label": "block 3's parameters",
+    "params": [],
+    "edits": [
+     "block3.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block3_high"
+    ]
+   },
+   {
+    "id": "edit.public_facilities",
+    "label": "all public facility loads",
+    "params": [],
+    "edits": [
+     "block3.all_public_facilities"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block3_high",
+     "block7_route"
+    ]
+   },
+   {
+    "id": "edit.wealth_between",
+    "label": "block 1's share of wealth variance between the relative wealth index's cells, which block 3's wealth score reads too",
+    "params": [],
+    "edits": [
+     "block1.wealth_between_share"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block3_high"
+    ]
+   },
+   {
+    "id": "edit.fill_wealth",
+    "label": "block 1's switch for the wealth of the households the census fill adds, which block 3's scores and consumption read too",
+    "params": [],
+    "edits": [
+     "block1.fill_wealth_from_site"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block3_high"
+    ]
+   },
+   {
+    "id": "edit.wealth_tables",
+    "label": "block 1's switch for the homestead tables a homestead's wealth is ranked in, which block 3's scores and consumption read too",
+    "params": [],
+    "edits": [
+     "block1.wealth_rank_run_tables"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block3_high"
+    ]
+   },
+   {
+    "id": "edit.horizon_bundle",
+    "label": "the design horizon's bundle (a named sensitivity)",
+    "params": [],
+    "edits": [
+     "block7.horizon_bundle"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3_high"
+    ]
+   },
+   {
+    "id": "edits.block4",
+    "label": "block 4's parameters",
+    "params": [],
+    "edits": [
+     "block4.*",
+     "ws03.appliance_finance"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block4",
+     "block7_connect",
+     "block7_search",
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "edits.block5",
+    "label": "block 5's parameters",
+    "params": [],
+    "edits": [
+     "block5.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block5"
+    ]
+   },
+   {
+    "id": "data.wind",
+    "label": "the Global Wind Atlas 10 m layer, with the wind reading on",
+    "params": [],
+    "edits": [
+     "block5.wind_option"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block5"
+    ]
+   },
+   {
+    "id": "data.biomass",
+    "label": "MapSPAM 2020 and GLW4, with the biomass reading on",
+    "params": [],
+    "edits": [
+     "block5.biomass_option"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block5"
+    ]
+   },
+   {
+    "id": "data.hydro",
+    "label": "HydroRIVERS and RiverATLAS, with the hydro reading on",
+    "params": [
+     "batch"
+    ],
+    "edits": [
+     "block5.hydro_option"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block5"
+    ]
+   },
+   {
+    "id": "edits.block6",
+    "label": "block 6's parameters",
+    "params": [],
+    "edits": [
+     "block6.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block6_preview",
+     "block6",
+     "block6_mgpy",
+     "block6_wind_check",
+     "block6_biomass_check"
+    ]
+   },
+   {
+    "id": "edits.ws05",
+    "label": "asset ageing",
+    "params": [],
+    "edits": [
+     "ws05.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block6_preview",
+     "block6",
+     "block8",
+     "block9",
+     "block6_mgpy",
+     "block6_wind_check",
+     "block6_biomass_check"
+    ]
+   },
+   {
+    "id": "edits.block7",
+    "label": "block 7's parameters",
+    "params": [],
+    "edits": [
+     "block7.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block7_route",
+     "block7_connect",
+     "block7_search",
+     "block7",
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "edits.block8",
+    "label": "block 8's parameters",
+    "params": [],
+    "edits": [
+     "block8.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block8",
+     "block9"
+    ]
+   },
+   {
+    "id": "edits.block9",
+    "label": "block 9's parameters",
+    "params": [],
+    "edits": [
+     "block9.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block9"
+    ]
+   },
+   {
+    "id": "edits.ws07",
+    "label": "dated grant and loan terms",
+    "params": [],
+    "edits": [
+     "ws07.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block9"
+    ]
+   },
+   {
+    "id": "edits.ws10",
+    "label": "discount-rate scenarios",
+    "params": [],
+    "edits": [
+     "ws10.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block9_rates"
+    ]
+   },
+   {
+    "id": "edits.row11_yield",
+    "label": "the solar yield record",
+    "params": [],
+    "edits": [
+     "row11.yield_record",
+     "row11.combined_satellite_share",
+     "row11.combined_model_share",
+     "row11.combined_loss_share",
+     "row11.combined_correlation",
+     "row11.horizon_years",
+     "row11.interannual_lag1_correlation"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "row11_yield"
+    ]
+   },
+   {
+    "id": "edits.row11_study",
+    "label": "the user-chosen sensitivity study",
+    "params": [],
+    "edits": [
+     "row11.sensitivity",
+     "row11.factors",
+     "row11.scenarios",
+     "row11.range_capex",
+     "row11.range_opex",
+     "row11.range_demand_kwh",
+     "row11.range_connections",
+     "row11.range_payment_rate",
+     "row11.range_wacc",
+     "row11.range_cost_of_debt",
+     "row11.range_inflation_differential",
+     "row11.range_tax_rate",
+     "row11.range_tariff",
+     "row11.morris",
+     "row11.morris_trajectories",
+     "row11.morris_levels",
+     "row11.morris_seed",
+     "row11.morris_resamples",
+     "row11.morris_max_points"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "row11_study"
+    ]
+   },
+   {
+    "id": "edits.finance",
+    "label": "the cost of capital's parameters",
+    "params": [],
+    "edits": [
+     "finance.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block7",
+     "block6_mgpy"
+    ]
+   },
+   {
+    "id": "edits.loop",
+    "label": "the affordability loop's parameters",
+    "params": [],
+    "edits": [
+     "loop.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "affordability",
+     "affordability_range",
+     "block6_mgpy"
+    ]
+   },
+   {
+    "id": "edits.mgpy",
+    "label": "MicroGridsPy's settings: the expansion step, the MILP sensitivity, the resolution",
+    "params": [],
+    "edits": [
+     "mgpy.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block6_mgpy"
+    ]
+   },
+   {
+    "id": "edit.grid_offroad",
+    "label": "the grid route's off-road multiplier",
+    "params": [],
+    "edits": [
+     "block9.grid_offroad_multiplier"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "grid_route"
+    ]
+   },
+   {
+    "id": "catalogue.all",
+    "label": "every unit cost of the catalogue",
+    "params": [],
+    "edits": [
+     "catalogue.*"
+    ],
+    "upstream": [],
+    "tables": [
+     "cost-catalogue"
+    ],
+    "lens": false,
+    "read_by": [
+     "block8",
+     "block9"
+    ]
+   },
+   {
+    "id": "catalogue.block6",
+    "label": "the unit costs block 6 prices (the power house)",
+    "params": [],
+    "edits": [
+     "catalogue.mode",
+     "catalogue.lv_*",
+     "catalogue.pv_module",
+     "catalogue.pv_mounting",
+     "catalogue.pv_dc_bos",
+     "catalogue.inverter_pv",
+     "catalogue.battery_lfp",
+     "catalogue.battery_leadacid",
+     "catalogue.battery_bms_enclosure",
+     "catalogue.battery_inverter",
+     "catalogue.genset",
+     "catalogue.installation_labour",
+     "catalogue.design_engineering",
+     "catalogue.project_development",
+     "catalogue.contingency",
+     "catalogue.om_pv",
+     "catalogue.om_battery",
+     "catalogue.om_genset",
+     "catalogue.life_pv",
+     "catalogue.life_inverter",
+     "catalogue.life_battery_lfp",
+     "catalogue.life_battery_leadacid",
+     "catalogue.life_genset",
+     "catalogue.wind_small",
+     "catalogue.life_cable",
+     "catalogue.om_network",
+     "catalogue.breaker_feeder",
+     "catalogue.pole_wood_9m",
+     "catalogue.pole_hardware",
+     "catalogue.drop_cable",
+     "catalogue.drop_fittings",
+     "catalogue.trenching",
+     "catalogue.minigrid_mv_line_33kv",
+     "catalogue.minigrid_mv_line_11kv",
+     "catalogue.minigrid_swer_line",
+     "catalogue.minigrid_mv_line_single_phase",
+     "catalogue.mv_conductor_acsr_25",
+     "catalogue.mv_conductor_acsr_50",
+     "catalogue.mv_conductor_acsr_100",
+     "catalogue.transformer",
+     "catalogue.transformer_fixed",
+     "catalogue.transformer_1ph_5kva",
+     "catalogue.transformer_1ph_10kva",
+     "catalogue.transformer_1ph_16kva",
+     "catalogue.transformer_3ph_10kva",
+     "catalogue.transformer_3ph_16kva",
+     "catalogue.step_up_transformer",
+     "catalogue.mv_recloser"
+    ],
+    "upstream": [],
+    "tables": [
+     "cost-catalogue"
+    ],
+    "lens": false,
+    "read_by": [
+     "block6_preview",
+     "block6",
+     "block6_mgpy",
+     "block6_wind_check",
+     "block6_biomass_check"
+    ]
+   },
+   {
+    "id": "catalogue.block7",
+    "label": "the unit costs block 7 prices (cables, poles, transformers, MV)",
+    "params": [],
+    "edits": [
+     "catalogue.mode",
+     "catalogue.regional",
+     "catalogue.lv_*",
+     "catalogue.breaker_feeder",
+     "catalogue.pole_wood_9m",
+     "catalogue.pole_hardware",
+     "catalogue.drop_cable",
+     "catalogue.drop_fittings",
+     "catalogue.trenching",
+     "catalogue.minigrid_mv_line_33kv",
+     "catalogue.minigrid_mv_line_11kv",
+     "catalogue.minigrid_swer_line",
+     "catalogue.minigrid_mv_line_single_phase",
+     "catalogue.mv_conductor_acsr_25",
+     "catalogue.mv_conductor_acsr_50",
+     "catalogue.mv_conductor_acsr_100",
+     "catalogue.transformer",
+     "catalogue.transformer_fixed",
+     "catalogue.transformer_1ph_5kva",
+     "catalogue.transformer_1ph_10kva",
+     "catalogue.transformer_1ph_16kva",
+     "catalogue.transformer_3ph_10kva",
+     "catalogue.transformer_3ph_16kva",
+     "catalogue.step_up_transformer",
+     "catalogue.mv_recloser"
+    ],
+    "upstream": [],
+    "tables": [
+     "cost-catalogue"
+    ],
+    "lens": false,
+    "read_by": [
+     "block7_connect",
+     "block7_search",
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "catalogue.access",
+    "label": "the access track's unit cost, which the plot ranking adds to each plot",
+    "params": [],
+    "edits": [
+     "catalogue.mode",
+     "catalogue.regional",
+     "catalogue.access_track"
+    ],
+    "upstream": [],
+    "tables": [
+     "cost-catalogue"
+    ],
+    "lens": false,
+    "read_by": [
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "country",
+    "label": "the user's edits of the country table's row",
+    "params": [],
+    "edits": [
+     "country.*"
+    ],
+    "upstream": [],
+    "tables": [
+     "country-table"
+    ],
+    "lens": false,
+    "read_by": [
+     "block1",
+     "block3",
+     "block3_high",
+     "block4",
+     "block7_connect",
+     "block6_preview",
+     "block7_search",
+     "block7",
+     "block6",
+     "block8",
+     "block9",
+     "affordability",
+     "affordability_range",
+     "block6_mgpy",
+     "block6_wind_check",
+     "block6_biomass_check",
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "productive_types",
+    "label": "the productive-use types table",
+    "params": [],
+    "edits": [],
+    "upstream": [],
+    "tables": [
+     "productive-use-types"
+    ],
+    "lens": false,
+    "read_by": [
+     "block4"
+    ]
+   },
+   {
+    "id": "lens",
+    "label": "the lens's name, which the output records",
+    "params": [],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": true,
+    "read_by": [
+     "block9",
+     "affordability",
+     "affordability_range",
+     "block6_mgpy"
+    ]
+   },
+   {
+    "id": "lens.rate",
+    "label": "the lens's discount rate, with the lens it belongs to: the social rate for the planner, the country's cost of capital for the investor",
+    "params": [],
+    "edits": [
+     "finance.*"
+    ],
+    "upstream": [],
+    "tables": [
+     "country-table"
+    ],
+    "lens": true,
+    "read_by": [
+     "block6_preview",
+     "block7",
+     "block6",
+     "block8",
+     "block9",
+     "block6_mgpy",
+     "block6_wind_check",
+     "block6_biomass_check"
+    ]
+   },
+   {
+    "id": "lens.operating_model",
+    "label": "the operating model that leads under the lens: public for the planner, private local for the investor, unless the user sets one",
+    "params": [],
+    "edits": [
+     "block9.operating_model"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": true,
+    "read_by": [
+     "block7_connect",
+     "block7_search",
+     "block8",
+     "block9",
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "derived.loss_value",
+    "label": "the supply preview's generation cost, the value block 7 puts on lost energy",
+    "params": [],
+    "edits": [],
+    "upstream": [
+     "block6_preview"
+    ],
+    "tables": [],
+    "lens": true,
+    "read_by": [
+     "block7"
+    ]
+   },
+   {
+    "id": "derived.supply_source_kw",
+    "label": "the supply preview's battery inverter and generator, what carries a motor's start",
+    "params": [],
+    "edits": [],
+    "upstream": [
+     "block6_preview"
+    ],
+    "tables": [],
+    "lens": true,
+    "read_by": [
+     "block7"
+    ]
+   },
+   {
+    "id": "derived.loss_levels",
+    "label": "block 7's losses as block 6 reads them",
+    "params": [],
+    "edits": [],
+    "upstream": [
+     "block7"
+    ],
+    "tables": [],
+    "lens": true,
+    "read_by": [
+     "block6",
+     "block6_wind_check",
+     "block6_biomass_check"
+    ]
+   },
+   {
+    "id": "derived.chosen_design",
+    "label": "which design the lens keeps on lifetime cost, and the year its reported losses are read on, the plant's where it is set before the load (13 Dec 2026)",
+    "params": [],
+    "edits": [
+     "finance.*",
+     "ws05.asset_ageing_enabled",
+     "ws05.asset_ageing_design",
+     "block6.design_year"
+    ],
+    "upstream": [
+     "block7_search",
+     "block6_preview"
+    ],
+    "tables": [],
+    "lens": true,
+    "read_by": [
+     "block7_chosen"
+    ]
+   },
+   {
+    "id": "derived.grid_targets",
+    "label": "block 1's grid connection points",
+    "params": [],
+    "edits": [],
+    "upstream": [
+     "block1"
+    ],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "grid_route"
+    ]
+   }
+  ],
+  "axes": [
+   {
+    "id": "bundle",
+    "label": "scenario bundle",
+    "values": [
+     "low",
+     "central",
+     "high"
+    ],
+    "note": "block 3 computes every bundle the run asks for; blocks 4 to 12 read the run's own bundle, central or else the first one asked for"
+   },
+   {
+    "id": "lens",
+    "label": "lens",
+    "values": [
+     "planner",
+     "investor"
+    ],
+    "note": "the planner discounts at the country's social rate, the public operating model leads and the connection cost cap is off; the investor discounts at the country's cost of capital, the private operating model leads and the cap is on. Blocks 0 to 5 are shared, blocks 6 to 12 run once per lens in the same run, and the page switches between them with no recompute"
+   },
+   {
+    "id": "draw",
+    "label": "Monte Carlo draw",
+    "values": [],
+    "note": "the draws of willingness to pay, take-up and unit costs live inside blocks 3, 8 and 9's outputs as bands; no step runs once per draw"
+   }
+  ],
+  "lenses": [
+   "planner",
+   "investor"
+  ],
+  "default_lens": "planner",
+  "pages": {
+   "site": "Site",
+   "context": "Context",
+   "community": "Community",
+   "demand": "Demand",
+   "productive": "Productive use",
+   "resource": "Site and resource",
+   "supply": "Supply",
+   "network": "Network",
+   "costs": "Costs",
+   "business": "Business model"
+  },
+  "branch_separator": "@"
+ },
+ "income_graph": {
+  "nodes": [
+   {
+    "id": "block1",
+    "title": "Context",
+    "page": "context",
+    "version": "block1/31",
+    "after": [],
+    "soft": [],
+    "inputs": [
+     "run.as_of_year",
+     "edits.block1",
+     "edit.household_rule",
+     "country"
+    ],
+    "axes": [],
+    "key_upstream": [],
+    "key_soft": [],
+    "content_key": true,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "keyed on its output below it: an edit of the country's row that leaves the context alone re-runs neither the grid route nor block 9",
+    "tables": [
+     "country-table"
+    ],
+    "starts_when_site_fixed": true
+   },
+   {
+    "id": "block2",
+    "title": "Community",
+    "page": "community",
+    "version": "block2/22",
+    "after": [],
+    "soft": [],
+    "inputs": [
+     "run.as_of_year",
+     "run.overrides",
+     "features.block2",
+     "edits.block2",
+     "edit.persons_per_household"
+    ],
+    "axes": [],
+    "key_upstream": [],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [
+     "country-table"
+    ],
+    "starts_when_site_fixed": true
+   },
+   {
+    "id": "block3",
+    "title": "Demand",
+    "page": "demand",
+    "version": "block3/74",
+    "after": [
+     "block2"
+    ],
+    "soft": [],
+    "inputs": [
+     "run.offer",
+     "run.bundles",
+     "run.pinned",
+     "run.households_surveyed",
+     "run.draws",
+     "run.seed",
+     "edits.block3",
+     "edit.public_facilities",
+     "edit.wealth_between",
+     "edit.fill_wealth",
+     "edit.wealth_tables",
+     "run.pins_public",
+     "country",
+     "edit.income_feedback",
+     "edit.horizon_bundle"
+    ],
+    "axes": [
+     "bundle",
+     "draw"
+    ],
+    "key_upstream": [
+     "block2"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [
+     "block3_income/13"
+    ],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [
+     "country-table"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block4",
+    "title": "Productive use",
+    "page": "productive",
+    "version": "block4/38",
+    "after": [
+     "block3"
+    ],
+    "soft": [],
+    "inputs": [
+     "run.offer",
+     "run.bundles",
+     "edits.block4",
+     "run.anchors",
+     "run.survey",
+     "run.financing",
+     "run.seed",
+     "run.pins_productive",
+     "run.productive_v2",
+     "edit.productive_tariff_ratio",
+     "country",
+     "productive_types"
+    ],
+    "axes": [
+     "bundle"
+    ],
+    "key_upstream": [
+     "block3"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [
+     "country-table",
+     "productive-use-types"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block3_income",
+    "title": "Demand with income feedback",
+    "page": "demand",
+    "version": "block3_income/13",
+    "after": [
+     "block2",
+     "block3",
+     "block4"
+    ],
+    "soft": [],
+    "inputs": [
+     "run.offer",
+     "run.bundles",
+     "run.pinned",
+     "run.households_surveyed",
+     "run.draws",
+     "run.seed",
+     "edits.block3",
+     "edit.public_facilities",
+     "edit.wealth_between",
+     "edit.fill_wealth",
+     "edit.wealth_tables",
+     "run.pins_public",
+     "country",
+     "edit.income_feedback",
+     "edit.income_design_year",
+     "edit.horizon_bundle"
+    ],
+    "axes": [
+     "bundle",
+     "draw"
+    ],
+    "key_upstream": [
+     "block2",
+     "block3",
+     "block4"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "one pass, first project year on baseline cash, fixed margins from stored cases",
+    "tables": [
+     "country-table"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block4_income",
+    "title": "Productive use with income feedback",
+    "page": "productive",
+    "version": "block4_income/10",
+    "after": [
+     "block2",
+     "block3_income"
+    ],
+    "soft": [],
+    "inputs": [
+     "run.offer",
+     "run.bundles",
+     "edits.block4",
+     "run.anchors",
+     "run.survey",
+     "run.financing",
+     "run.seed",
+     "run.pins_productive",
+     "run.productive_v2",
+     "edit.productive_tariff_ratio",
+     "country",
+     "productive_types"
+    ],
+    "axes": [
+     "bundle"
+    ],
+    "key_upstream": [
+     "block2",
+     "block3_income"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [
+     "block3_income/13"
+    ],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [
+     "country-table",
+     "productive-use-types"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block3_high",
+    "title": "Design horizon",
+    "page": "network",
+    "version": "block3/74",
+    "after": [
+     "block3_income"
+    ],
+    "soft": [],
+    "inputs": [
+     "run.offer",
+     "run.pinned",
+     "run.households_surveyed",
+     "run.draws",
+     "run.seed",
+     "edits.block3",
+     "edit.public_facilities",
+     "edit.wealth_between",
+     "edit.fill_wealth",
+     "edit.wealth_tables",
+     "run.pins_public",
+     "edit.horizon_bundle",
+     "country"
+    ],
+    "axes": [
+     "draw"
+    ],
+    "key_upstream": [
+     "block3_income"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [
+     "block3_income/13"
+    ],
+    "tolerant": false,
+    "background": false,
+    "note": "reuse the income pass's high bundle, no additional demand run",
+    "tables": [
+     "country-table"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block5",
+    "title": "Site and resource",
+    "page": "resource",
+    "version": "block5/33",
+    "after": [
+     "block2"
+    ],
+    "soft": [],
+    "inputs": [
+     "edits.block5",
+     "run.anchor_points",
+     "features.block5",
+     "run.plot_fit",
+     "data.wind",
+     "data.biomass",
+     "data.hydro"
+    ],
+    "axes": [],
+    "key_upstream": [
+     "block2"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block5_pick",
+    "title": "Power house plot",
+    "page": "resource",
+    "version": "block5_pick/1",
+    "after": [
+     "block5"
+    ],
+    "soft": [],
+    "inputs": [
+     "run.plot_rank",
+     "run.root_point",
+     "run.moved"
+    ],
+    "axes": [],
+    "key_upstream": [
+     "block5"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block7_route",
+    "title": "Routing",
+    "page": "network",
+    "version": "block7/55",
+    "after": [
+     "block2",
+     "block5",
+     "block5_pick"
+    ],
+    "soft": [],
+    "inputs": [
+     "edit.public_facilities",
+     "edits.block7",
+     "run.anchor_nodes",
+     "run.pin_nodes",
+     "run.tried",
+     "features.block7"
+    ],
+    "axes": [],
+    "key_upstream": [
+     "block2",
+     "block5",
+     "block5_pick"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [
+     "public_facilities/4"
+    ],
+    "tolerant": false,
+    "background": false,
+    "note": "the tree is routed once for full uptake and shared by both lenses",
+    "tables": [],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block7_connect",
+    "title": "Connection cost cap",
+    "page": "network",
+    "version": "block7/55",
+    "after": [
+     "block7_route",
+     "block3_income",
+     "block4_income"
+    ],
+    "soft": [],
+    "inputs": [
+     "edits.block7",
+     "edits.block4",
+     "run.anchors",
+     "run.pins",
+     "catalogue.block7",
+     "lens.operating_model",
+     "country"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block7_route",
+     "block3_income",
+     "block4_income"
+    ],
+    "key_soft": [],
+    "content_key": true,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [
+     "cost-catalogue",
+     "country-table"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block6_preview",
+    "title": "Supply preview",
+    "page": "supply",
+    "version": "block6/50",
+    "after": [
+     "block4_income",
+     "block5"
+    ],
+    "soft": [
+     "block7_connect"
+    ],
+    "inputs": [
+     "lens.rate",
+     "catalogue.block6",
+     "edits.block6",
+     "edits.ws05",
+     "run.supply",
+     "country",
+     "derived.engine"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block4_income",
+     "block5"
+    ],
+    "key_soft": [
+     "block7_connect"
+    ],
+    "content_key": false,
+    "uses": [
+     "finance/2"
+    ],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [
+     "country-table",
+     "cost-catalogue"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block7_search",
+    "title": "Network search",
+    "page": "network",
+    "version": "block7/55",
+    "after": [
+     "block7_route",
+     "block3_income",
+     "block4_income",
+     "block3_high"
+    ],
+    "soft": [
+     "block7_connect"
+    ],
+    "inputs": [
+     "edits.block7",
+     "edits.block4",
+     "run.anchors",
+     "run.pins",
+     "catalogue.block7",
+     "run.configuration",
+     "run.seed",
+     "lens.operating_model",
+     "country"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block7_route",
+     "block3_income",
+     "block4_income",
+     "block3_high"
+    ],
+    "key_soft": [
+     "block7_connect"
+    ],
+    "content_key": false,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "designs every feeder and transformer count on the loads alone, keyed without the rate: both lenses share it when their operating models and connected sets agree",
+    "tables": [
+     "cost-catalogue",
+     "country-table"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block7_chosen",
+    "title": "Kept design",
+    "page": "network",
+    "version": "block7/55",
+    "after": [
+     "block7_search",
+     "block7_route",
+     "block3_income",
+     "block4_income",
+     "block3_high"
+    ],
+    "soft": [
+     "block7_connect",
+     "block6_preview"
+    ],
+    "inputs": [
+     "derived.chosen_design"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block7_search"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [
+     "finance/2"
+    ],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block7",
+    "title": "Network",
+    "page": "network",
+    "version": "block7/55",
+    "after": [
+     "block7_chosen",
+     "block7_search",
+     "block7_route",
+     "block3_income",
+     "block4_income"
+    ],
+    "soft": [
+     "block7_connect",
+     "block6_preview"
+    ],
+    "inputs": [
+     "derived.loss_value",
+     "derived.supply_source_kw",
+     "lens.rate",
+     "edits.finance",
+     "edits.block7",
+     "country"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block7_chosen",
+     "block7_search"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [
+     "finance/2"
+    ],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [
+     "country-table"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block6",
+    "title": "Supply",
+    "page": "supply",
+    "version": "block6/50",
+    "after": [
+     "block4_income",
+     "block5"
+    ],
+    "soft": [
+     "block7_connect",
+     "block7",
+     "block5_pick"
+    ],
+    "inputs": [
+     "lens.rate",
+     "catalogue.block6",
+     "edits.block6",
+     "edits.ws05",
+     "run.supply",
+     "derived.loss_levels",
+     "country",
+     "run.hydro_bus",
+     "derived.engine"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block4_income",
+     "block5"
+    ],
+    "key_soft": [
+     "block7_connect"
+    ],
+    "content_key": false,
+    "uses": [
+     "finance/2"
+    ],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [
+     "country-table",
+     "cost-catalogue"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block8",
+    "title": "Costs",
+    "page": "costs",
+    "version": "block8/37",
+    "after": [
+     "block3_income",
+     "block4_income",
+     "block5",
+     "block5_pick",
+     "block6",
+     "block7"
+    ],
+    "soft": [],
+    "inputs": [
+     "edits.block8",
+     "edits.ws05",
+     "catalogue.all",
+     "lens.rate",
+     "run.supply",
+     "run.seed",
+     "lens.operating_model",
+     "country"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block3_income",
+     "block4_income",
+     "block5",
+     "block5_pick",
+     "block6",
+     "block7"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [
+     "finance/2"
+    ],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [
+     "cost-catalogue",
+     "country-table"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "grid_route",
+    "title": "Grid route",
+    "page": "context",
+    "version": "grid_route/4",
+    "after": [
+     "block1",
+     "block5_pick"
+    ],
+    "soft": [],
+    "inputs": [
+     "derived.grid_targets",
+     "edit.grid_offroad"
+    ],
+    "axes": [],
+    "key_upstream": [
+     "block5_pick"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "the MV route to the grid, shared by both lenses",
+    "tables": [],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block9",
+    "title": "Business model",
+    "page": "business",
+    "version": "block9/37",
+    "after": [
+     "block1",
+     "block3_income",
+     "block4_income",
+     "block6",
+     "block8"
+    ],
+    "soft": [
+     "block7_connect",
+     "grid_route"
+    ],
+    "inputs": [
+     "edits.block9",
+     "edits.ws07",
+     "catalogue.all",
+     "lens.rate",
+     "edits.block8",
+     "edits.ws05",
+     "lens.operating_model",
+     "lens",
+     "run.seed",
+     "country"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block1",
+     "block3_income",
+     "block4_income",
+     "block6",
+     "block8"
+    ],
+    "key_soft": [
+     "block7_connect",
+     "grid_route"
+    ],
+    "content_key": false,
+    "uses": [
+     "finance/2"
+    ],
+    "tolerant": false,
+    "background": false,
+    "note": "",
+    "tables": [
+     "cost-catalogue",
+     "country-table"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "affordability",
+    "title": "Affordability loop",
+    "page": "business",
+    "version": "affordability/37",
+    "after": [
+     "block3_income",
+     "block4_income",
+     "block5",
+     "block6",
+     "block7",
+     "block7_route",
+     "block8",
+     "block9"
+    ],
+    "soft": [
+     "block7_connect",
+     "grid_route"
+    ],
+    "inputs": [
+     "run.mode",
+     "edits.loop",
+     "lens",
+     "country",
+     "derived.engine"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block3_income",
+     "block4_income",
+     "block5",
+     "block6",
+     "block7",
+     "block7_route",
+     "block8",
+     "block9"
+    ],
+    "key_soft": [
+     "block7_connect",
+     "grid_route"
+    ],
+    "content_key": false,
+    "uses": [
+     "income_loop/1"
+    ],
+    "tolerant": true,
+    "background": false,
+    "note": "always ends in one of three outcomes: price and uptake meet, they never meet (with the least-gap tariff and why), or infeasible (the step and why)",
+    "tables": [
+     "country-table"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "row11_yield",
+    "title": "Solar yield record and P values",
+    "page": "supply",
+    "version": "row11_yield/1",
+    "after": [
+     "block5"
+    ],
+    "soft": [],
+    "inputs": [
+     "edits.row11_yield"
+    ],
+    "axes": [],
+    "key_upstream": [
+     "block5"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [
+     "quantiles/1"
+    ],
+    "tolerant": false,
+    "background": false,
+    "note": "reads block 5's stored solar years; nothing reads it back",
+    "tables": [],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block9_rates",
+    "title": "Discount-rate scenarios (block 9)",
+    "page": "business",
+    "version": "block9_rates/6",
+    "after": [
+     "affordability"
+    ],
+    "soft": [],
+    "inputs": [
+     "edits.ws10"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "affordability"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "finance-only rescoring of the headline's affordable-tariff design; no sizing",
+    "tables": [],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "row11_study",
+    "title": "User-chosen sensitivity, a rescore of the fixed design",
+    "page": "business",
+    "version": "row11_study/2",
+    "after": [
+     "affordability"
+    ],
+    "soft": [],
+    "inputs": [
+     "edits.row11_study"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "affordability"
+    ],
+    "key_soft": [],
+    "content_key": false,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "one-at-a-time and named scenarios on the affordable-tariff design's stored finance; finance only, never a redesign",
+    "tables": [],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "affordability_range",
+    "title": "The whole range's smallest subsidy",
+    "page": "business",
+    "version": "affordability/37",
+    "after": [
+     "affordability",
+     "block3_income",
+     "block4_income",
+     "block5",
+     "block6",
+     "block7",
+     "block7_route",
+     "block8",
+     "block9"
+    ],
+    "soft": [
+     "block7_connect",
+     "grid_route"
+    ],
+    "inputs": [
+     "run.mode",
+     "edits.loop",
+     "lens",
+     "country",
+     "derived.engine"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "affordability",
+     "block3_income",
+     "block4_income",
+     "block5",
+     "block6",
+     "block7",
+     "block7_route",
+     "block8",
+     "block9"
+    ],
+    "key_soft": [
+     "block7_connect",
+     "grid_route"
+    ],
+    "content_key": false,
+    "uses": [
+     "income_loop/1"
+    ],
+    "tolerant": true,
+    "background": true,
+    "note": "the verdict's second line where price and uptake never meet: the whole range's smallest subsidy, searched and sized on the full year after the headline, so the page reads as a finished verdict first",
+    "tables": [
+     "country-table"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block6_mgpy",
+    "title": "MicroGridsPy",
+    "page": "supply",
+    "version": "mgpy/54",
+    "after": [
+     "affordability",
+     "block3_income",
+     "block4_income",
+     "block5",
+     "block6",
+     "block7",
+     "block7_route",
+     "block8",
+     "block9"
+    ],
+    "soft": [
+     "block7_connect",
+     "grid_route"
+    ],
+    "inputs": [
+     "lens.rate",
+     "catalogue.block6",
+     "edits.block6",
+     "edits.ws05",
+     "edits.finance",
+     "edits.mgpy",
+     "run.supply",
+     "run.as_of_year",
+     "run.supply_engine",
+     "run.mode",
+     "edits.loop",
+     "lens",
+     "country"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "affordability",
+     "block3_income",
+     "block4_income",
+     "block5",
+     "block6",
+     "block7",
+     "block7_route",
+     "block8",
+     "block9"
+    ],
+    "key_soft": [
+     "block7_connect",
+     "grid_route"
+    ],
+    "content_key": false,
+    "uses": [
+     "finance/2"
+    ],
+    "tolerant": false,
+    "background": true,
+    "note": "MicroGridsPy 2.1 sizes the supply again at the verdict's tariff, year by year with capacity expansion, on a worker of its own, and the verdict's point is costed again on its sizing: its numbers replace the preview's there (the preview-first design)",
+    "tables": [
+     "country-table",
+     "cost-catalogue"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block6_wind_check",
+    "title": "Wind machines, every count, and the optimistic case",
+    "page": "supply",
+    "version": "block6/50",
+    "after": [
+     "block6",
+     "block4_income",
+     "block5"
+    ],
+    "soft": [
+     "block7_connect",
+     "block7"
+    ],
+    "inputs": [
+     "lens.rate",
+     "catalogue.block6",
+     "edits.block6",
+     "edits.ws05",
+     "run.supply",
+     "derived.loss_levels",
+     "country",
+     "derived.engine"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block6",
+     "block4_income",
+     "block5"
+    ],
+    "key_soft": [
+     "block7_connect"
+    ],
+    "content_key": false,
+    "uses": [
+     "finance/2"
+    ],
+    "tolerant": false,
+    "background": true,
+    "note": "the wind machine counts searched in full after the pages, every count solved on the replayed cost with whole generator units: where it chooses other machines than the pages' quick search, Supply says so and offers the re-run that searches every count (the numbers on the pages are the quick search's); and wind's two cases beside the run, the optimistic case on the windiest cell nearby and the low-price sensitivity, sized on the pages' run and never its sizing",
+    "tables": [
+     "country-table",
+     "cost-catalogue"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block6_biomass_check",
+    "title": "Biomass units, whole generator units",
+    "page": "supply",
+    "version": "block6/50",
+    "after": [
+     "block6",
+     "block4_income",
+     "block5"
+    ],
+    "soft": [
+     "block7_connect",
+     "block7"
+    ],
+    "inputs": [
+     "lens.rate",
+     "catalogue.block6",
+     "edits.block6",
+     "edits.ws05",
+     "run.supply",
+     "derived.loss_levels",
+     "country",
+     "derived.engine"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block6",
+     "block4_income",
+     "block5"
+    ],
+    "key_soft": [
+     "block7_connect"
+    ],
+    "content_key": false,
+    "uses": [
+     "finance/2"
+    ],
+    "tolerant": false,
+    "background": true,
+    "note": "the biomass units searched again after the pages, on the replayed cost with whole generator units: where it chooses other units than the pages' quick search, Supply says so and offers the re-run with whole units in the search (the numbers on the pages are the quick search's)",
+    "tables": [
+     "country-table",
+     "cost-catalogue"
+    ],
+    "starts_when_site_fixed": false
+   },
+   {
+    "id": "block7_plots",
+    "title": "Plot search",
+    "page": "network",
+    "version": "block7/55",
+    "after": [
+     "block7",
+     "block2",
+     "block3_income",
+     "block4_income",
+     "block3_high",
+     "block5",
+     "block5_pick",
+     "block7_route",
+     "affordability"
+    ],
+    "soft": [
+     "block7_connect",
+     "block6_preview"
+    ],
+    "inputs": [
+     "edits.block7",
+     "edits.block4",
+     "catalogue.block7",
+     "catalogue.access",
+     "run.configuration",
+     "run.anchor_nodes",
+     "run.pin_nodes",
+     "run.seed",
+     "lens.operating_model",
+     "run.placed",
+     "run.tried",
+     "run.batch",
+     "country"
+    ],
+    "axes": [
+     "lens"
+    ],
+    "key_upstream": [
+     "block7",
+     "block2",
+     "block3_income",
+     "block4_income",
+     "block3_high",
+     "block5",
+     "block5_pick",
+     "block7_route"
+    ],
+    "key_soft": [
+     "block7_connect",
+     "block6_preview"
+    ],
+    "content_key": false,
+    "uses": [],
+    "tolerant": false,
+    "background": false,
+    "note": "block 5's other plots, weighed after the verdict and only when the kept design's LV run from the power house passes the reach",
+    "tables": [
+     "cost-catalogue",
+     "country-table"
+    ],
+    "starts_when_site_fixed": false
+   }
+  ],
+  "inputs": [
+   {
+    "id": "run.as_of_year",
+    "label": "the as-of year of a back-cast",
+    "params": [
+     "as_of_year"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block1",
+     "block2",
+     "block6_mgpy"
+    ]
+   },
+   {
+    "id": "run.overrides",
+    "label": "the user's building reclassifications",
+    "params": [
+     "overrides"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block2"
+    ]
+   },
+   {
+    "id": "features.block2",
+    "label": "drawn and removed buildings",
+    "params": [
+     "features"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block2"
+    ]
+   },
+   {
+    "id": "features.block5",
+    "label": "PV exclusions and required areas",
+    "params": [
+     "features"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block5"
+    ]
+   },
+   {
+    "id": "features.block7",
+    "label": "drawn roads and grid exclusions",
+    "params": [
+     "features"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block7_route"
+    ]
+   },
+   {
+    "id": "run.offer",
+    "label": "the offer (tariff, fee, blocks, wiring)",
+    "params": [
+     "offer"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block4",
+     "block3_income",
+     "block4_income",
+     "block3_high"
+    ]
+   },
+   {
+    "id": "run.bundles",
+    "label": "the scenario bundles the run asks for",
+    "params": [
+     "bundles"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block4",
+     "block3_income",
+     "block4_income"
+    ]
+   },
+   {
+    "id": "run.pinned",
+    "label": "the households the user pins as connected",
+    "params": [
+     "pinned"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block3_income",
+     "block3_high"
+    ]
+   },
+   {
+    "id": "run.households_surveyed",
+    "label": "block 3's surveyed households, from block 11's return path (measured)",
+    "params": [
+     "households_surveyed"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block3_income",
+     "block3_high"
+    ]
+   },
+   {
+    "id": "run.draws",
+    "label": "the number of Monte Carlo draws",
+    "params": [
+     "draws"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block3_income",
+     "block3_high"
+    ]
+   },
+   {
+    "id": "run.seed",
+    "label": "the run's seed",
+    "params": [
+     "seed"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block4",
+     "block3_income",
+     "block4_income",
+     "block3_high",
+     "block7_search",
+     "block8",
+     "block9",
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "run.anchors",
+    "label": "the anchor loads",
+    "params": [
+     "anchors"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block4",
+     "block4_income",
+     "block7_connect",
+     "block7_search"
+    ]
+   },
+   {
+    "id": "run.anchor_points",
+    "label": "the anchor loads' points",
+    "params": [
+     "anchors"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block5"
+    ]
+   },
+   {
+    "id": "run.anchor_nodes",
+    "label": "the anchor loads' buildings and points",
+    "params": [
+     "anchors"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block7_route",
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "run.survey",
+    "label": "block 4's surveyed businesses (measured)",
+    "params": [
+     "survey"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block4",
+     "block4_income"
+    ]
+   },
+   {
+    "id": "run.financing",
+    "label": "appliance financing on or off",
+    "params": [
+     "appliance_financing"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block4",
+     "block4_income"
+    ]
+   },
+   {
+    "id": "run.pins",
+    "label": "the facilities the user pins",
+    "params": [
+     "pins"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block7_connect",
+     "block7_search"
+    ]
+   },
+   {
+    "id": "run.pins_public",
+    "label": "the public facilities the user pins",
+    "params": [
+     "pins"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block3_income",
+     "block3_high"
+    ]
+   },
+   {
+    "id": "run.pins_productive",
+    "label": "the productive loads the user pins",
+    "params": [
+     "pins"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block4",
+     "block4_income"
+    ]
+   },
+   {
+    "id": "run.productive_v2",
+    "label": "productive use v2 sized into the run, and its datasets' versions",
+    "params": [
+     "productive_v2"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block4",
+     "block4_income"
+    ]
+   },
+   {
+    "id": "edit.productive_tariff_ratio",
+    "label": "the productive tariff's ratio to the verdict tariff, which v2 prices at",
+    "params": [],
+    "edits": [
+     "block9.productive_tariff_ratio"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block4",
+     "block4_income"
+    ]
+   },
+   {
+    "id": "run.pin_nodes",
+    "label": "the pinned facilities' buildings and points",
+    "params": [
+     "pins"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block7_route",
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "run.plot_rank",
+    "label": "a lower-ranked plot the user picks",
+    "params": [
+     "plot_rank"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block5_pick"
+    ]
+   },
+   {
+    "id": "run.root_point",
+    "label": "the power house dragged on the map",
+    "params": [
+     "root_point"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block5_pick"
+    ]
+   },
+   {
+    "id": "run.plot_fit",
+    "label": "the plot-PV loop's pass: block 6's PV the plot is sized for",
+    "params": [
+     "plot_fit"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block5"
+    ]
+   },
+   {
+    "id": "run.moved",
+    "label": "block 7's recommended move of the power house",
+    "params": [
+     "power_house_move"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block5_pick"
+    ]
+   },
+   {
+    "id": "run.tried",
+    "label": "the plots a move already tried",
+    "params": [
+     "power_house_tried"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block7_route",
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "run.hydro_bus",
+    "label": "where a hydro scheme's tie runs to: the run's power house pins, keyed only with a scheme",
+    "params": [
+     "plot_rank",
+     "root_point",
+     "power_house_move"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block6"
+    ]
+   },
+   {
+    "id": "run.placed",
+    "label": "whether the user placed or pinned the power house",
+    "params": [
+     "root_point",
+     "plot_rank"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "run.supply",
+    "label": "the supply settings",
+    "params": [
+     "supply"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block6_preview",
+     "block6",
+     "block8",
+     "block6_mgpy",
+     "block6_wind_check",
+     "block6_biomass_check"
+    ]
+   },
+   {
+    "id": "run.configuration",
+    "label": "the supply configuration",
+    "params": [
+     "supply"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block7_search",
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "run.mode",
+    "label": "cost-reflective or fixed offer",
+    "params": [
+     "mode"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "affordability",
+     "affordability_range",
+     "block6_mgpy"
+    ]
+   },
+   {
+    "id": "run.batch",
+    "label": "batch mode (block 13)",
+    "params": [
+     "batch"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "run.supply_engine",
+    "label": "the engine that sizes the supply: block 6's LP with MicroGridsPy after the verdict (single sites and a batch's shortlist), block 6's LP alone, or MicroGridsPy everywhere (the loop re-run on it)",
+    "params": [
+     "supply_engine"
+    ],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block6_mgpy"
+    ]
+   },
+   {
+    "id": "derived.engine",
+    "label": "the engine a sizing step uses: the preview's LP alone, or MicroGridsPy with its settings and calendar (the loop re-run on MicroGridsPy)",
+    "params": [
+     "supply_engine",
+     "as_of_year"
+    ],
+    "edits": [
+     "mgpy.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block6_preview",
+     "block6",
+     "affordability",
+     "affordability_range",
+     "block6_wind_check",
+     "block6_biomass_check"
+    ]
+   },
+   {
+    "id": "edits.block1",
+    "label": "block 1's parameters",
+    "params": [],
+    "edits": [
+     "block1.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block1"
+    ]
+   },
+   {
+    "id": "edit.household_rule",
+    "label": "block 2's household rule, which block 1's population and consumption count by",
+    "params": [],
+    "edits": [
+     "block2.household_rule",
+     "block2.households_fill_census",
+     "block2.homestead_caps_by_size",
+     "block2.homestead_override_rule2",
+     "block2.household_min_area_m2",
+     "block2.household_area_m2",
+     "block2.max_households"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block1"
+    ]
+   },
+   {
+    "id": "edits.block2",
+    "label": "block 2's parameters, with block 1's served threshold, drop and MV ceiling",
+    "params": [],
+    "edits": [
+     "block2.*",
+     "block1.hrea_threshold",
+     "block1.drop_distance_m",
+     "block1.mv_max_kv"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block2"
+    ]
+   },
+   {
+    "id": "edit.persons_per_household",
+    "label": "the country table's persons per household",
+    "params": [],
+    "edits": [
+     "country.persons_per_household"
+    ],
+    "upstream": [],
+    "tables": [
+     "country-table"
+    ],
+    "lens": false,
+    "read_by": [
+     "block2"
+    ]
+   },
+   {
+    "id": "edits.block3",
+    "label": "block 3's parameters",
+    "params": [],
+    "edits": [
+     "block3.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block3_income",
+     "block3_high"
+    ]
+   },
+   {
+    "id": "edit.public_facilities",
+    "label": "all public facility loads",
+    "params": [],
+    "edits": [
+     "block3.all_public_facilities"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block3_income",
+     "block3_high",
+     "block7_route"
+    ]
+   },
+   {
+    "id": "edit.wealth_between",
+    "label": "block 1's share of wealth variance between the relative wealth index's cells, which block 3's wealth score reads too",
+    "params": [],
+    "edits": [
+     "block1.wealth_between_share"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block3_income",
+     "block3_high"
+    ]
+   },
+   {
+    "id": "edit.fill_wealth",
+    "label": "block 1's switch for the wealth of the households the census fill adds, which block 3's scores and consumption read too",
+    "params": [],
+    "edits": [
+     "block1.fill_wealth_from_site"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block3_income",
+     "block3_high"
+    ]
+   },
+   {
+    "id": "edit.wealth_tables",
+    "label": "block 1's switch for the homestead tables a homestead's wealth is ranked in, which block 3's scores and consumption read too",
+    "params": [],
+    "edits": [
+     "block1.wealth_rank_run_tables"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block3_income",
+     "block3_high"
+    ]
+   },
+   {
+    "id": "edit.horizon_bundle",
+    "label": "the design horizon's bundle (a named sensitivity)",
+    "params": [],
+    "edits": [
+     "block7.horizon_bundle"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block3_income",
+     "block3_high"
+    ]
+   },
+   {
+    "id": "edit.income_feedback",
+    "label": "one-pass productive income sensitivity",
+    "params": [],
+    "edits": [
+     "ws03.productive_income_feedback"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3",
+     "block3_income"
+    ]
+   },
+   {
+    "id": "edit.income_design_year",
+    "label": "the baseline design year for the income residual",
+    "params": [],
+    "edits": [
+     "block6.design_year"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block3_income"
+    ]
+   },
+   {
+    "id": "edits.block4",
+    "label": "block 4's parameters",
+    "params": [],
+    "edits": [
+     "block4.*",
+     "ws03.appliance_finance"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block4",
+     "block4_income",
+     "block7_connect",
+     "block7_search",
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "edits.block5",
+    "label": "block 5's parameters",
+    "params": [],
+    "edits": [
+     "block5.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block5"
+    ]
+   },
+   {
+    "id": "data.wind",
+    "label": "the Global Wind Atlas 10 m layer, with the wind reading on",
+    "params": [],
+    "edits": [
+     "block5.wind_option"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block5"
+    ]
+   },
+   {
+    "id": "data.biomass",
+    "label": "MapSPAM 2020 and GLW4, with the biomass reading on",
+    "params": [],
+    "edits": [
+     "block5.biomass_option"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block5"
+    ]
+   },
+   {
+    "id": "data.hydro",
+    "label": "HydroRIVERS and RiverATLAS, with the hydro reading on",
+    "params": [
+     "batch"
+    ],
+    "edits": [
+     "block5.hydro_option"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block5"
+    ]
+   },
+   {
+    "id": "edits.block6",
+    "label": "block 6's parameters",
+    "params": [],
+    "edits": [
+     "block6.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block6_preview",
+     "block6",
+     "block6_mgpy",
+     "block6_wind_check",
+     "block6_biomass_check"
+    ]
+   },
+   {
+    "id": "edits.ws05",
+    "label": "asset ageing",
+    "params": [],
+    "edits": [
+     "ws05.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block6_preview",
+     "block6",
+     "block8",
+     "block9",
+     "block6_mgpy",
+     "block6_wind_check",
+     "block6_biomass_check"
+    ]
+   },
+   {
+    "id": "edits.block7",
+    "label": "block 7's parameters",
+    "params": [],
+    "edits": [
+     "block7.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block7_route",
+     "block7_connect",
+     "block7_search",
+     "block7",
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "edits.block8",
+    "label": "block 8's parameters",
+    "params": [],
+    "edits": [
+     "block8.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block8",
+     "block9"
+    ]
+   },
+   {
+    "id": "edits.block9",
+    "label": "block 9's parameters",
+    "params": [],
+    "edits": [
+     "block9.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block9"
+    ]
+   },
+   {
+    "id": "edits.ws07",
+    "label": "dated grant and loan terms",
+    "params": [],
+    "edits": [
+     "ws07.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block9"
+    ]
+   },
+   {
+    "id": "edits.ws10",
+    "label": "discount-rate scenarios",
+    "params": [],
+    "edits": [
+     "ws10.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block9_rates"
+    ]
+   },
+   {
+    "id": "edits.row11_yield",
+    "label": "the solar yield record",
+    "params": [],
+    "edits": [
+     "row11.yield_record",
+     "row11.combined_satellite_share",
+     "row11.combined_model_share",
+     "row11.combined_loss_share",
+     "row11.combined_correlation",
+     "row11.horizon_years",
+     "row11.interannual_lag1_correlation"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "row11_yield"
+    ]
+   },
+   {
+    "id": "edits.row11_study",
+    "label": "the user-chosen sensitivity study",
+    "params": [],
+    "edits": [
+     "row11.sensitivity",
+     "row11.factors",
+     "row11.scenarios",
+     "row11.range_capex",
+     "row11.range_opex",
+     "row11.range_demand_kwh",
+     "row11.range_connections",
+     "row11.range_payment_rate",
+     "row11.range_wacc",
+     "row11.range_cost_of_debt",
+     "row11.range_inflation_differential",
+     "row11.range_tax_rate",
+     "row11.range_tariff",
+     "row11.morris",
+     "row11.morris_trajectories",
+     "row11.morris_levels",
+     "row11.morris_seed",
+     "row11.morris_resamples",
+     "row11.morris_max_points"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "row11_study"
+    ]
+   },
+   {
+    "id": "edits.finance",
+    "label": "the cost of capital's parameters",
+    "params": [],
+    "edits": [
+     "finance.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block7",
+     "block6_mgpy"
+    ]
+   },
+   {
+    "id": "edits.loop",
+    "label": "the affordability loop's parameters",
+    "params": [],
+    "edits": [
+     "loop.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "affordability",
+     "affordability_range",
+     "block6_mgpy"
+    ]
+   },
+   {
+    "id": "edits.mgpy",
+    "label": "MicroGridsPy's settings: the expansion step, the MILP sensitivity, the resolution",
+    "params": [],
+    "edits": [
+     "mgpy.*"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "block6_mgpy"
+    ]
+   },
+   {
+    "id": "edit.grid_offroad",
+    "label": "the grid route's off-road multiplier",
+    "params": [],
+    "edits": [
+     "block9.grid_offroad_multiplier"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "grid_route"
+    ]
+   },
+   {
+    "id": "catalogue.all",
+    "label": "every unit cost of the catalogue",
+    "params": [],
+    "edits": [
+     "catalogue.*"
+    ],
+    "upstream": [],
+    "tables": [
+     "cost-catalogue"
+    ],
+    "lens": false,
+    "read_by": [
+     "block8",
+     "block9"
+    ]
+   },
+   {
+    "id": "catalogue.block6",
+    "label": "the unit costs block 6 prices (the power house)",
+    "params": [],
+    "edits": [
+     "catalogue.mode",
+     "catalogue.lv_*",
+     "catalogue.pv_module",
+     "catalogue.pv_mounting",
+     "catalogue.pv_dc_bos",
+     "catalogue.inverter_pv",
+     "catalogue.battery_lfp",
+     "catalogue.battery_leadacid",
+     "catalogue.battery_bms_enclosure",
+     "catalogue.battery_inverter",
+     "catalogue.genset",
+     "catalogue.installation_labour",
+     "catalogue.design_engineering",
+     "catalogue.project_development",
+     "catalogue.contingency",
+     "catalogue.om_pv",
+     "catalogue.om_battery",
+     "catalogue.om_genset",
+     "catalogue.life_pv",
+     "catalogue.life_inverter",
+     "catalogue.life_battery_lfp",
+     "catalogue.life_battery_leadacid",
+     "catalogue.life_genset",
+     "catalogue.wind_small",
+     "catalogue.life_cable",
+     "catalogue.om_network",
+     "catalogue.breaker_feeder",
+     "catalogue.pole_wood_9m",
+     "catalogue.pole_hardware",
+     "catalogue.drop_cable",
+     "catalogue.drop_fittings",
+     "catalogue.trenching",
+     "catalogue.minigrid_mv_line_33kv",
+     "catalogue.minigrid_mv_line_11kv",
+     "catalogue.minigrid_swer_line",
+     "catalogue.minigrid_mv_line_single_phase",
+     "catalogue.mv_conductor_acsr_25",
+     "catalogue.mv_conductor_acsr_50",
+     "catalogue.mv_conductor_acsr_100",
+     "catalogue.transformer",
+     "catalogue.transformer_fixed",
+     "catalogue.transformer_1ph_5kva",
+     "catalogue.transformer_1ph_10kva",
+     "catalogue.transformer_1ph_16kva",
+     "catalogue.transformer_3ph_10kva",
+     "catalogue.transformer_3ph_16kva",
+     "catalogue.step_up_transformer",
+     "catalogue.mv_recloser"
+    ],
+    "upstream": [],
+    "tables": [
+     "cost-catalogue"
+    ],
+    "lens": false,
+    "read_by": [
+     "block6_preview",
+     "block6",
+     "block6_mgpy",
+     "block6_wind_check",
+     "block6_biomass_check"
+    ]
+   },
+   {
+    "id": "catalogue.block7",
+    "label": "the unit costs block 7 prices (cables, poles, transformers, MV)",
+    "params": [],
+    "edits": [
+     "catalogue.mode",
+     "catalogue.regional",
+     "catalogue.lv_*",
+     "catalogue.breaker_feeder",
+     "catalogue.pole_wood_9m",
+     "catalogue.pole_hardware",
+     "catalogue.drop_cable",
+     "catalogue.drop_fittings",
+     "catalogue.trenching",
+     "catalogue.minigrid_mv_line_33kv",
+     "catalogue.minigrid_mv_line_11kv",
+     "catalogue.minigrid_swer_line",
+     "catalogue.minigrid_mv_line_single_phase",
+     "catalogue.mv_conductor_acsr_25",
+     "catalogue.mv_conductor_acsr_50",
+     "catalogue.mv_conductor_acsr_100",
+     "catalogue.transformer",
+     "catalogue.transformer_fixed",
+     "catalogue.transformer_1ph_5kva",
+     "catalogue.transformer_1ph_10kva",
+     "catalogue.transformer_1ph_16kva",
+     "catalogue.transformer_3ph_10kva",
+     "catalogue.transformer_3ph_16kva",
+     "catalogue.step_up_transformer",
+     "catalogue.mv_recloser"
+    ],
+    "upstream": [],
+    "tables": [
+     "cost-catalogue"
+    ],
+    "lens": false,
+    "read_by": [
+     "block7_connect",
+     "block7_search",
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "catalogue.access",
+    "label": "the access track's unit cost, which the plot ranking adds to each plot",
+    "params": [],
+    "edits": [
+     "catalogue.mode",
+     "catalogue.regional",
+     "catalogue.access_track"
+    ],
+    "upstream": [],
+    "tables": [
+     "cost-catalogue"
+    ],
+    "lens": false,
+    "read_by": [
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "country",
+    "label": "the user's edits of the country table's row",
+    "params": [],
+    "edits": [
+     "country.*"
+    ],
+    "upstream": [],
+    "tables": [
+     "country-table"
+    ],
+    "lens": false,
+    "read_by": [
+     "block1",
+     "block3",
+     "block4",
+     "block3_income",
+     "block4_income",
+     "block3_high",
+     "block7_connect",
+     "block6_preview",
+     "block7_search",
+     "block7",
+     "block6",
+     "block8",
+     "block9",
+     "affordability",
+     "affordability_range",
+     "block6_mgpy",
+     "block6_wind_check",
+     "block6_biomass_check",
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "productive_types",
+    "label": "the productive-use types table",
+    "params": [],
+    "edits": [],
+    "upstream": [],
+    "tables": [
+     "productive-use-types"
+    ],
+    "lens": false,
+    "read_by": [
+     "block4",
+     "block4_income"
+    ]
+   },
+   {
+    "id": "lens",
+    "label": "the lens's name, which the output records",
+    "params": [],
+    "edits": [],
+    "upstream": [],
+    "tables": [],
+    "lens": true,
+    "read_by": [
+     "block9",
+     "affordability",
+     "affordability_range",
+     "block6_mgpy"
+    ]
+   },
+   {
+    "id": "lens.rate",
+    "label": "the lens's discount rate, with the lens it belongs to: the social rate for the planner, the country's cost of capital for the investor",
+    "params": [],
+    "edits": [
+     "finance.*"
+    ],
+    "upstream": [],
+    "tables": [
+     "country-table"
+    ],
+    "lens": true,
+    "read_by": [
+     "block6_preview",
+     "block7",
+     "block6",
+     "block8",
+     "block9",
+     "block6_mgpy",
+     "block6_wind_check",
+     "block6_biomass_check"
+    ]
+   },
+   {
+    "id": "lens.operating_model",
+    "label": "the operating model that leads under the lens: public for the planner, private local for the investor, unless the user sets one",
+    "params": [],
+    "edits": [
+     "block9.operating_model"
+    ],
+    "upstream": [],
+    "tables": [],
+    "lens": true,
+    "read_by": [
+     "block7_connect",
+     "block7_search",
+     "block8",
+     "block9",
+     "block7_plots"
+    ]
+   },
+   {
+    "id": "derived.loss_value",
+    "label": "the supply preview's generation cost, the value block 7 puts on lost energy",
+    "params": [],
+    "edits": [],
+    "upstream": [
+     "block6_preview"
+    ],
+    "tables": [],
+    "lens": true,
+    "read_by": [
+     "block7"
+    ]
+   },
+   {
+    "id": "derived.supply_source_kw",
+    "label": "the supply preview's battery inverter and generator, what carries a motor's start",
+    "params": [],
+    "edits": [],
+    "upstream": [
+     "block6_preview"
+    ],
+    "tables": [],
+    "lens": true,
+    "read_by": [
+     "block7"
+    ]
+   },
+   {
+    "id": "derived.loss_levels",
+    "label": "block 7's losses as block 6 reads them",
+    "params": [],
+    "edits": [],
+    "upstream": [
+     "block7"
+    ],
+    "tables": [],
+    "lens": true,
+    "read_by": [
+     "block6",
+     "block6_wind_check",
+     "block6_biomass_check"
+    ]
+   },
+   {
+    "id": "derived.chosen_design",
+    "label": "which design the lens keeps on lifetime cost, and the year its reported losses are read on, the plant's where it is set before the load (13 Dec 2026)",
+    "params": [],
+    "edits": [
+     "finance.*",
+     "ws05.asset_ageing_enabled",
+     "ws05.asset_ageing_design",
+     "block6.design_year"
+    ],
+    "upstream": [
+     "block7_search",
+     "block6_preview"
+    ],
+    "tables": [],
+    "lens": true,
+    "read_by": [
+     "block7_chosen"
+    ]
+   },
+   {
+    "id": "derived.grid_targets",
+    "label": "block 1's grid connection points",
+    "params": [],
+    "edits": [],
+    "upstream": [
+     "block1"
+    ],
+    "tables": [],
+    "lens": false,
+    "read_by": [
+     "grid_route"
+    ]
+   }
+  ],
+  "axes": [
+   {
+    "id": "bundle",
+    "label": "scenario bundle",
+    "values": [
+     "low",
+     "central",
+     "high"
+    ],
+    "note": "block 3 computes every bundle the run asks for; blocks 4 to 12 read the run's own bundle, central or else the first one asked for"
+   },
+   {
+    "id": "lens",
+    "label": "lens",
+    "values": [
+     "planner",
+     "investor"
+    ],
+    "note": "the planner discounts at the country's social rate, the public operating model leads and the connection cost cap is off; the investor discounts at the country's cost of capital, the private operating model leads and the cap is on. Blocks 0 to 5 are shared, blocks 6 to 12 run once per lens in the same run, and the page switches between them with no recompute"
+   },
+   {
+    "id": "draw",
+    "label": "Monte Carlo draw",
+    "values": [],
+    "note": "the draws of willingness to pay, take-up and unit costs live inside blocks 3, 8 and 9's outputs as bands; no step runs once per draw"
+   }
+  ],
+  "lenses": [
+   "planner",
+   "investor"
+  ],
+  "default_lens": "planner",
+  "pages": {
+   "site": "Site",
+   "context": "Context",
+   "community": "Community",
+   "demand": "Demand",
+   "productive": "Productive use",
+   "resource": "Site and resource",
+   "supply": "Supply",
+   "network": "Network",
+   "costs": "Costs",
+   "business": "Business model"
+  },
+  "branch_separator": "@"
+ },
+ "income_reruns": [
+  "block3",
+  "block4",
+  "block3_income",
+  "block4_income",
+  "block3_high",
+  "block7_connect",
+  "block6_preview",
+  "block7_search",
+  "block7_chosen",
+  "block7",
+  "block6",
+  "block8",
+  "block9",
+  "affordability",
+  "block9_rates",
+  "row11_study",
+  "affordability_range",
+  "block6_mgpy",
+  "block6_wind_check",
+  "block6_biomass_check",
+  "block7_plots"
+ ],
+ "reruns": {
+  "block9.shs_eligibility": [
+   "block9",
+   "affordability",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy"
+  ],
+  "ws07.instrument_scenario": [
+   "block9",
+   "affordability",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy"
+  ],
+  "ws10.rate_scenarios_enabled": [
+   "block9_rates"
+  ],
+  "run.productive_v2": [
+   "block4",
+   "block7_connect",
+   "block6_preview",
+   "block7_search",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "block9",
+   "affordability",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "block4.population_productive": [
+   "block4",
+   "block7_connect",
+   "block6_preview",
+   "block7_search",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "block9",
+   "affordability",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "block4.household_entrepreneurs": [
+   "block4",
+   "block7_connect",
+   "block6_preview",
+   "block7_search",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "block9",
+   "affordability",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "block4.productive_seasonality": [
+   "block4",
+   "block7_connect",
+   "block6_preview",
+   "block7_search",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "block9",
+   "affordability",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "ws03.appliance_finance": [
+   "block4",
+   "block7_connect",
+   "block6_preview",
+   "block7_search",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "block9",
+   "affordability",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "block4.elasticity": [
+   "block4",
+   "block7_connect",
+   "block6_preview",
+   "block7_search",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "block9",
+   "affordability",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "run.bundles": [
+   "block3",
+   "block4",
+   "block7_connect",
+   "block6_preview",
+   "block7_search",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "block9",
+   "affordability",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "block2.whole_community_unelectrified": [
+   "block2",
+   "block3",
+   "block3_high",
+   "block4",
+   "block5",
+   "block5_pick",
+   "block7_route",
+   "block7_connect",
+   "block6_preview",
+   "block7_search",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "grid_route",
+   "block9",
+   "affordability",
+   "row11_yield",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "block2.household_size_source": [
+   "block2",
+   "block3",
+   "block3_high",
+   "block4",
+   "block5",
+   "block5_pick",
+   "block7_route",
+   "block7_connect",
+   "block6_preview",
+   "block7_search",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "grid_route",
+   "block9",
+   "affordability",
+   "row11_yield",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "block3.wealth_link_rho": [
+   "block3",
+   "block3_high",
+   "block4",
+   "block7_connect",
+   "block6_preview",
+   "block7_search",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "block9",
+   "affordability",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "block3.everyone_connects_from_year": [
+   "block3",
+   "block3_high",
+   "block4",
+   "block7_connect",
+   "block6_preview",
+   "block7_search",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "block9",
+   "affordability",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "block3.connection_share_override": [
+   "block3",
+   "block3_high",
+   "block4",
+   "block7_connect",
+   "block6_preview",
+   "block7_search",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "block9",
+   "affordability",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "run.supply_engine": [
+   "block6_preview",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "block9",
+   "affordability",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "block5.solar_fallback_nasa": [
+   "block5",
+   "block5_pick",
+   "block7_route",
+   "block7_connect",
+   "block6_preview",
+   "block7_search",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "grid_route",
+   "block9",
+   "affordability",
+   "row11_yield",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "block5.solar_uncertainty": [
+   "block5",
+   "block5_pick",
+   "block7_route",
+   "block7_connect",
+   "block6_preview",
+   "block7_search",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "grid_route",
+   "block9",
+   "affordability",
+   "row11_yield",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "block5.plot_fit_loop": [
+   "block5",
+   "block5_pick",
+   "block7_route",
+   "block7_connect",
+   "block6_preview",
+   "block7_search",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "grid_route",
+   "block9",
+   "affordability",
+   "row11_yield",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "block5.wind_option": [
+   "block5",
+   "block5_pick",
+   "block7_route",
+   "block7_connect",
+   "block6_preview",
+   "block7_search",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "grid_route",
+   "block9",
+   "affordability",
+   "row11_yield",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "block5.biomass_option": [
+   "block5",
+   "block5_pick",
+   "block7_route",
+   "block7_connect",
+   "block6_preview",
+   "block7_search",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "grid_route",
+   "block9",
+   "affordability",
+   "row11_yield",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "block6.serve_safety_margin": [
+   "block6_preview",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "block9",
+   "affordability",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "block6.power_floor": [
+   "block6_preview",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "block9",
+   "affordability",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "ws05.asset_ageing_enabled": [
+   "block6_preview",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "block9",
+   "affordability",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "block6.max_unserved_share": [
+   "block6_preview",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "block9",
+   "affordability",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "block7.mv_option": [
+   "block7_route",
+   "block7_connect",
+   "block6_preview",
+   "block7_search",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "block9",
+   "affordability",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "block7.connection_cost_cap_on": [
+   "block7_route",
+   "block7_connect",
+   "block6_preview",
+   "block7_search",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "block9",
+   "affordability",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "block7.connection_cost_cap_usd": [
+   "block7_route",
+   "block7_connect",
+   "block6_preview",
+   "block7_search",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "block9",
+   "affordability",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ],
+  "block7.reuse_existing_lv": [
+   "block7_route",
+   "block7_connect",
+   "block6_preview",
+   "block7_search",
+   "block7_chosen",
+   "block7",
+   "block6",
+   "block8",
+   "block9",
+   "affordability",
+   "block9_rates",
+   "row11_study",
+   "affordability_range",
+   "block6_mgpy",
+   "block6_wind_check",
+   "block6_biomass_check",
+   "block7_plots"
+  ]
+ },
+ "scenarios": {
+  "block4.elasticity": -0.5
+ }
+}

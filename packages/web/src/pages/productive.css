@@ -1,0 +1,44 @@
+.productive-page .productive-select {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0;
+}
+.productive-page select { width: 100%; min-width: 0; }
+.productive-page .productive-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 18px;
+  margin: 12px 0;
+}
+.productive-page .productive-facts > div { border-bottom: 1px solid var(--line); padding: 6px 0; }
+.productive-page dt { color: var(--ink-3); font-size: 12px; }
+.productive-page dd { margin: 3px 0 0; overflow-wrap: anywhere; }
+.productive-page .planned { margin: 12px 0; }
+.productive-page .planned p { margin: 5px 0 0; }
+.productive-page .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.productive-page .note { overflow-wrap: anywhere; }
+.productive-page .productive-links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 12px; }
+.productive-suitability-ramp { height: 8px; margin-top: 6px; border-radius: 3px; }
+.productive-suitability-scale { display: flex; justify-content: space-between; gap: 12px; }
+.productive-page .productive-placement-review { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 6px; }
+.productive-page .productive-placement-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.productive-page .productive-placement-actions button { min-height: 36px; padding-inline: 16px; }
+.productive-page .productive-placement-actions button[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); }
+@media (min-width: 901px) {
+  .productive-page .productive-view-map { display: none; }
+}
+@media (max-width: 640px) {
+  .productive-page .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .productive-page .productive-select { grid-template-columns: minmax(0, 1fr); }
+}
+/* the day by type: the key above the chart, found in full, placed hatched */
+.productive-page .productive-day-key { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 6px 0 2px; font-size: 12px; }
+.productive-page .productive-day-key-item { display: inline-flex; align-items: center; gap: 5px; }
+.productive-page .productive-day-key-item.note { gap: 4px; color: var(--ink-3); }
+.productive-page .swatch.hatch-swatch { opacity: 0.55; background-image: repeating-linear-gradient(135deg, transparent 0 2px, var(--panel) 2px 3.5px) !important; }
+.productive-page .swatch.inline-swatch { display: inline-block; vertical-align: -1px; }
+.productive-page .productive-types td:first-child { white-space: nowrap; }
+.productive-page [data-testid="productive-year"] .note { grid-column: 1 / -1; margin: 0; }
+.productive-page .swatch.edge-swatch { box-shadow: inset 0 0 0 1.5px var(--ink); }

@@ -1,0 +1,15 @@
+iso3,survey,source,level,label,mean,share_1,share_2,share_3,share_4,share_5,share_6,share_7,share_8,share_9plus
+MOZ,Mozambique DHS 2022-23 (MZ2022DHS),"DHS Program API, indicators HC_MEMB_H_MNM and HC_MEMB_H_1MM to _9MM",national,Total,4.6,9.2,10.9,14,17.3,16.7,12.2,8.4,5.1,6.2
+MOZ,Mozambique DHS 2022-23 (MZ2022DHS),"DHS Program API, indicators HC_MEMB_H_MNM and HC_MEMB_H_1MM to _9MM",residence,Rural,4.6,8.9,11.2,14.2,17.8,16.8,12.2,8.1,5.2,5.6
+MOZ,Mozambique DHS 2022-23 (MZ2022DHS),"DHS Program API, indicators HC_MEMB_H_MNM and HC_MEMB_H_1MM to _9MM",residence,Urban,4.7,9.8,10.3,13.7,16.3,16.5,12.2,8.8,5,7.3
+MOZ,Mozambique DHS 2022-23 (MZ2022DHS),"DHS Program API, indicators HC_MEMB_H_MNM and HC_MEMB_H_1MM to _9MM",region,Cabo Delgado,5,6.2,10.8,13,17.9,14.7,14,8.8,4.9,9.7
+MOZ,Mozambique DHS 2022-23 (MZ2022DHS),"DHS Program API, indicators HC_MEMB_H_MNM and HC_MEMB_H_1MM to _9MM",region,Gaza,4.5,16.4,10.8,13.7,15.6,13.7,9.8,8.1,4.8,7.2
+MOZ,Mozambique DHS 2022-23 (MZ2022DHS),"DHS Program API, indicators HC_MEMB_H_MNM and HC_MEMB_H_1MM to _9MM",region,Inhambane,4,19,13,14,14.3,16.3,9.4,5.5,3.8,4.8
+MOZ,Mozambique DHS 2022-23 (MZ2022DHS),"DHS Program API, indicators HC_MEMB_H_MNM and HC_MEMB_H_1MM to _9MM",region,Manica,5.2,7.9,7.7,13.4,14.3,15.5,15.2,8.8,6.5,10.6
+MOZ,Mozambique DHS 2022-23 (MZ2022DHS),"DHS Program API, indicators HC_MEMB_H_MNM and HC_MEMB_H_1MM to _9MM",region,Maputo Cidade,4.3,15.3,12.8,14.6,18,13.6,8.1,7.1,4.5,6.1
+MOZ,Mozambique DHS 2022-23 (MZ2022DHS),"DHS Program API, indicators HC_MEMB_H_MNM and HC_MEMB_H_1MM to _9MM",region,Maputo Provincia,4,12.6,13.2,16,20.3,15.9,10.7,6.1,2.4,2.8
+MOZ,Mozambique DHS 2022-23 (MZ2022DHS),"DHS Program API, indicators HC_MEMB_H_MNM and HC_MEMB_H_1MM to _9MM",region,Nampula,4.7,7.1,10.8,13.9,16.6,17.8,12.2,9.8,6.5,5.4
+MOZ,Mozambique DHS 2022-23 (MZ2022DHS),"DHS Program API, indicators HC_MEMB_H_MNM and HC_MEMB_H_1MM to _9MM",region,Niassa,5.1,5.5,9.3,13.3,16.7,15.5,13.7,10.4,5.9,9.7
+MOZ,Mozambique DHS 2022-23 (MZ2022DHS),"DHS Program API, indicators HC_MEMB_H_MNM and HC_MEMB_H_1MM to _9MM",region,Sofala,4.9,9.9,9.4,12.3,17.6,15.6,12.5,8.8,5,8.8
+MOZ,Mozambique DHS 2022-23 (MZ2022DHS),"DHS Program API, indicators HC_MEMB_H_MNM and HC_MEMB_H_1MM to _9MM",region,Tete,4.5,8.2,9.3,17.2,18.1,18,11.8,8.9,4.1,4.5
+MOZ,Mozambique DHS 2022-23 (MZ2022DHS),"DHS Program API, indicators HC_MEMB_H_MNM and HC_MEMB_H_1MM to _9MM",region,Zambézia,4.6,7.3,12.1,12.8,18.3,18.4,13.2,7.4,5.1,5.3

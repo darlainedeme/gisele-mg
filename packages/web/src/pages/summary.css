@@ -1,0 +1,90 @@
+/* One grid for Summary's blocks: the four answers on four columns, two or one as the card narrows;
+   the two cards below on the same column edges and as tall as each other; "How sure is this?" on
+   the grid's edges with its text on the cards' text line; and one 8 px gutter between every block,
+   across and down, so the page keeps to one screen at 1440. */
+.summary-page {
+  display: grid;
+  gap: 8px;
+  container-type: inline-size;
+}
+.summary-page p { margin: 4px 0; }
+.summary-page h2 { margin: 4px 0 8px; font: 600 23px/1.25 var(--display); }
+.summary-page h3 { margin: 0 0 6px; font: 600 14px/1.25 var(--body); }
+.summary-context { color: var(--muted); font-size: 12px; }
+/* the verdict's basis, a label on its figure, small so the verdict keeps one line at 1440 */
+.summary-basis { font: 600 14px/1 var(--body); color: var(--ink-2); white-space: nowrap; }
+.summary-verdict > p:last-child { max-width: 110ch; }
+.summary-answers { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.summary-answers article, .summary-card { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; min-width: 0; }
+.summary-answers h3 { min-height: 35px; margin-bottom: 2px; }
+.summary-number { font-size: 25px; font-weight: 600; margin: 6px 0; font-variant-numeric: tabular-nums; }
+.summary-number a { color: var(--ink); text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.summary-number small { font-size: 13px; font-weight: 400; }
+.summary-answers p, .summary-card p, .summary-page .planned { font-size: 12px; line-height: 1.4; }
+/* the four answers keep one screen at 1440 with a study's grant lines: its support and system
+   cards ran Summary 6 px past the panel, a study with biomass 21. The system card's title is one
+   line, and its view names already take two, so it keeps no second line for the title and its
+   figures sit level with the others'; the answers' text sits closer. Every figure and line stays
+   on the card. */
+.summary-answers article { padding-top: 8px; padding-bottom: 8px; }
+.summary-answers .summary-system h3 { min-height: 0; }
+.summary-answers p { line-height: 1.3; }
+/* each answer on the planner's and the investor's view side by side, each view's name over its
+   figure */
+.summary-views { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 8px; margin: 2px 0; }
+.summary-views > div { min-width: 0; }
+.summary-view { display: block; color: var(--muted); font-size: 12px; line-height: 1.25; }
+.summary-answers .summary-views .summary-number { display: block; margin: 0; font-size: 20px; line-height: 1.2; }
+.summary-answers .summary-views p, .summary-answers .summary-view { line-height: 1.15; }
+.summary-answers .summary-views p { margin: 1px 0 0; }
+/* the one chart comparing them: the support per connection on each view, on one scale, each bar
+   labelled with its view's rate */
+.summary-chart { display: grid; grid-template-columns: auto minmax(24px, 1fr) auto; align-items: center; gap: 2px 8px; margin: 4px 0; }
+.summary-chart > div { display: contents; }
+.summary-chart .summary-view { white-space: nowrap; }
+.summary-chart .summary-number { margin: 0; font-size: 20px; line-height: 1.2; text-align: right; white-space: nowrap; }
+.summary-track { height: 10px; border-radius: 2px; background: var(--line); }
+.summary-track > span { display: block; height: 100%; border-radius: 2px; background: var(--accent); }
+.summary-page .planned { margin: 0; padding: 8px 13px; }
+.summary-page .planned .h { display: inline; margin-right: 6px; }
+.summary-pending { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+/* a lone notice spans the row, one line at 1440 */
+.summary-pending > :only-child { grid-column: 1 / -1; }
+.summary-details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; align-items: stretch; }
+/* the alternatives on each view side by side: each view and its rate head its column on the
+   card's title line, both columns the same width so the heads stand over their figures */
+.summary-card-head { display: flex; align-items: baseline; gap: 10px; }
+.summary-card-head h3 { flex: 1; }
+.summary-card-head > span { width: 88px; color: var(--muted); font-size: 12px; text-align: right; white-space: nowrap; }
+.summary-comparison { width: 100%; margin: 2px 0 4px; border-collapse: collapse; font-size: 13px; line-height: 1.3; }
+.summary-comparison th, .summary-comparison td { padding: 3px 0; border-top: 1px solid var(--line); text-align: left; font-weight: 400; vertical-align: baseline; }
+.summary-comparison tbody th small { display: inline; margin-left: 6px; color: var(--muted); font-size: 12px; }
+.summary-comparison td { width: 98px; padding-left: 10px; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.summary-risk-list { margin: 6px 0; padding-left: 20px; }
+.summary-risk-list li { padding: 3px 0; }
+/* its rule on the grid's left edge, its text on the cards' text line (13 px in: 1 + 12, 3 + 10) */
+.summary-confidence { border-left: 3px solid var(--line); padding-left: 10px; }
+.summary-confidence p { font-size: 13px; }
+.summary-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.summary-actions button { min-height: 44px; }
+.summary-actions [role="alert"] { width: 100%; }
+@media (max-width: 900px) {
+  /* Summary has no map; the phone frame must not reserve a map above its verdict. */
+  main.canvas:has(.panel[data-page="summary"]) > .mapwrap:not(.full) { display: none; }
+}
+@container (max-width: 760px) {
+  .summary-answers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .summary-details, .summary-pending { grid-template-columns: 1fr; }
+}
+@container (max-width: 430px) {
+  .summary-answers { grid-template-columns: 1fr; }
+  .summary-answers h3 { min-height: 0; }
+  .summary-page h2 { font-size: 20px; }
+  .summary-comparison > div { flex-wrap: wrap; gap: 4px; }
+}
+/* C8: after a site change waiting for Run, the run's figures stay greyed under one line saying so,
+   and the panel's Next gives up its fill, so Run, filled while a change waits, is the strongest
+   button */
+.summary-page.stale :is(.summary-verdict h2, .summary-answers, .summary-pending, .summary-details, .summary-confidence) { opacity: 0.45; filter: grayscale(1); }
+.summary-stale { font-weight: 600; color: var(--warn-ink); }
+.floatpanel:has(.summary-page.stale) > .subnav button.next { background: transparent; border-color: var(--line); color: var(--ink); font-weight: 400; }

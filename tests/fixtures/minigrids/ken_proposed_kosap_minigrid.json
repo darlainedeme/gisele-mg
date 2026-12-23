@@ -1,0 +1,53 @@
+{
+ "type": "FeatureCollection",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:32737"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     102811.038,
+     10227683.978
+    ]
+   },
+   "properties": {
+    "FID": 0,
+    "Name": "Chepropoi",
+    "DataSource": "NRECA",
+    "Status": "Potential",
+    "County": "Turkana",
+    "Remarks": "Final Selection",
+    "Comments": " ",
+    "Pot_Cust": 172
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 1,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -44118.135,
+     10471487.848
+    ]
+   },
+   "properties": {
+    "FID": 1,
+    "Name": "Lokituang",
+    "DataSource": "NRECA",
+    "Status": "Existing",
+    "County": "Turkana",
+    "Remarks": "Final Selection",
+    "Comments": " ",
+    "Pot_Cust": 450
+   }
+  }
+ ]
+}

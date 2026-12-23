@@ -1,0 +1,38 @@
+.network-page p { margin: 0 0 10px; }
+.network-page .answer { margin-bottom: 12px; }
+.network-page .block { margin-top: 12px; }
+.network-page .block p:last-child { margin-bottom: 0; }
+.network-page .planned { margin-top: 12px; }
+.network-page table { width: 100%; }
+.network-page caption { text-align: left; font-size: 12px; padding: 6px 0; color: var(--muted); }
+.network-table th, .network-table td { white-space: normal; overflow-wrap: anywhere; vertical-align: top; }
+.network-table th:first-child { width: auto; }
+.network-table small { display: block; font-size: 11px; line-height: 1.4; font-weight: normal; margin-top: 3px; }
+.network-table .bad { color: #924000; background: #fff2df; }
+.network-bill th { text-align: left; font-weight: normal; white-space: normal; }
+.network-bill td { white-space: nowrap; }
+.network-page .network-bill td, .network-page .network-bill th { padding: 4px 6px; }
+.network-page .network-bill .num { font-size: inherit; }
+.network-page .opt { flex-wrap: wrap; }
+/* the page is as tall as its table: it took what the card had left, and a longer table ran on
+   under the line that follows it */
+.panel > .network-page:has(> .scrollbox) { display: flex; flex: 1 0 auto; flex-direction: column; }
+.network-page:has(> .scrollbox) > :not(.scrollbox) { flex-shrink: 0; }
+.network-page > .scrollbox { flex: 1 0 auto; min-height: 150px; }
+.mapcredit summary { cursor: pointer; text-decoration: underline; min-height: 24px; }
+@media (max-width: 600px) {
+  .panel > .network-page:has(> .scrollbox) { display: block; }
+  .network-page > .scrollbox { overflow: visible; border: 0; }
+  .network-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .network-table tbody, .network-table tr, .network-table th, .network-table td { display: block; width: auto; }
+  .network-table tr { border: 1px solid var(--line); border-radius: 5px; margin: 10px 0; padding: 8px; }
+  .network-table td::before { content: attr(data-label); display: block; font-size: 11px; font-weight: 600; }
+  .network-table th, .network-table td { border: 0; padding: 4px; }
+  .network-page .tiles { grid-template-columns: 1fr; }
+  .network-bill { font-size: 12px; }
+}
+.panel[data-page="network"]:has(> .network-page) > .narrative .shows { display: block; }
+
+/* LV or MV: the option picker on one line, its select only as wide as its names */
+.network-page .network-option-pick { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 0 0 10px; }
+.network-page .network-option-pick select { width: auto; max-width: 100%; }

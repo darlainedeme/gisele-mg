@@ -1,0 +1,9 @@
+
+.model-overlays { position: absolute; top: 12px; right: 12px; width: 225px; max-height: calc(100% - 65px); overflow: auto; pointer-events: auto; display: grid; gap: 8px; }
+.model-donut, .model-verdict { background: rgba(255,255,253,.94); padding: 10px; font-size: 12px; border: 1px solid #d8d8d2; }
+.model-donut svg { width: 110px; height: 110px; display: block; margin: auto; }
+.model-donut details { max-height: 120px; overflow: auto; }
+.model-tag-list { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 2px 8px; font-size: 12px; }
+.model-tag-list > div { display: flex; align-items: center; gap: 6px; padding: 2px 0; min-width: 0; height: 20px; }
+
+.model-tag-list span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

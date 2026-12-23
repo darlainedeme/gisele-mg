@@ -1,0 +1,53 @@
+{
+ "type": "FeatureCollection",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:32737"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": 0,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -44419.151,
+     10471489.76
+    ]
+   },
+   "properties": {
+    "FID": 0,
+    "LocationNa": "Lokituang",
+    "County": "Turkana",
+    "Constituen": "NAKALALE",
+    "DataSource": "KPLC",
+    "Status": "Existing",
+    "Name": "Lokituang",
+    "Pot_Cust": 437
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 1,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38772.627,
+     10412262.752
+    ]
+   },
+   "properties": {
+    "FID": 1,
+    "LocationNa": "Kakuma",
+    "County": "Turkana",
+    "Constituen": "TURKANA WEST",
+    "DataSource": "KPLC",
+    "Status": "Existing",
+    "Name": "Kakuma",
+    "Pot_Cust": 600
+   }
+  }
+ ]
+}

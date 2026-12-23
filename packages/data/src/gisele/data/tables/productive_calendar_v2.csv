@@ -1,0 +1,10 @@
+zone,provinces,stage,start_month,end_month,source,quality
+southern,Maputo City;Maputo;Gaza;Inhambane,planting,10,12,"Famine Early Warning Systems Network, Mozambique Seasonal Calendar (October 2024), southern areas, https://fews.net/southern-africa/mozambique; planting mid-October to December, read off the chart. Reuse under the FEWS NET data and information use and attribution policy (https://help.fews.net/fdp/data-and-information-use-and-attribution-policy): credit FEWS NET and pass the same attribution requirement on",reported industry
+southern,Maputo City;Maputo;Gaza;Inhambane,green_harvest,2,2,"FEWS NET, Mozambique Seasonal Calendar (October 2024), southern areas",reported industry
+southern,Maputo City;Maputo;Gaza;Inhambane,main_harvest,3,5,"FEWS NET, Mozambique Seasonal Calendar (October 2024), southern areas: main harvest mid-March to May",reported industry
+central,Sofala;Manica;Tete;Zambezia,planting,11,12,"FEWS NET, Mozambique Seasonal Calendar (October 2024), central areas",reported industry
+central,Sofala;Manica;Tete;Zambezia,green_harvest,3,3,"FEWS NET, Mozambique Seasonal Calendar (October 2024), central areas",reported industry
+central,Sofala;Manica;Tete;Zambezia,main_harvest,4,6,"FEWS NET, Mozambique Seasonal Calendar (October 2024), central areas: main harvest April to mid-June",reported industry
+northern,Nampula;Niassa;Cabo Delgado,planting,12,1,"FEWS NET, Mozambique Seasonal Calendar (October 2024), northern areas",reported industry
+northern,Nampula;Niassa;Cabo Delgado,green_harvest,4,4,"FEWS NET, Mozambique Seasonal Calendar (October 2024), northern areas",reported industry
+northern,Nampula;Niassa;Cabo Delgado,main_harvest,5,7,"FEWS NET, Mozambique Seasonal Calendar (October 2024), northern areas: main harvest May to mid-July",reported industry

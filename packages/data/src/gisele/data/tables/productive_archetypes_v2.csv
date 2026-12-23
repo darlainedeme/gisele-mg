@@ -1,0 +1,19 @@
+archetype_id,name,clause,feature,op,low,central,high,members,source,quality
+fishing,Fishing landing site with cold chain,1,fishable_water_km,max,0.5,1,2,ice_maker;cold_room;chest_freezer;fish_dryer;phone_charging,"polygon edge within 0.5 / 1 / 2 km of the sea, a lake or a large river; PRODUSE p.98, values ASSUMPTION",ASSUMPTION
+fishing,Fishing landing site with cold chain,2,tt_50k_h,max,4,6,8,ice_maker;cold_room;chest_freezer;fish_dryer;phone_charging,PRODUSE Kiyindi and Ssenyi must pass,measured SSA
+agro_hub,Agro-processing hub,1,staple_processed_t,min,60,60,60,hammer_mill;oil_expeller;grain_dryer;feed_mill;thresher_sheller,the milling staple gate at its high setting,measured SSA
+agro_hub,Agro-processing hub,2,cropland_share_5km,min,0.2,0.3,0.4,hammer_mill;oil_expeller;grain_dryer;feed_mill;thresher_sheller,ASSUMPTION,ASSUMPTION
+agro_hub,Agro-processing hub,3,households,min,300,450,600,hammer_mill;oil_expeller;grain_dryer;feed_mill;thresher_sheller,CrossBoundary 2024: enough for more than one mill,measured SSA
+agro_hub,Agro-processing hub,4,tt_20k_h,max,1.5,2,3,hammer_mill;oil_expeller;grain_dryer;feed_mill;thresher_sheller,Dorosh (direction); ASSUMPTION,other region / indirect
+trading_centre,Trading centre,1,marketplace,true,,,,shop;bar_restaurant;phone_charging;hair_salon;tailoring;guest_house;mobile_money,a marketplace tag,ASSUMPTION
+trading_centre,Trading centre,1,commercial_buildings,min,5,10,20,shop;bar_restaurant;phone_charging;hair_salon;tailoring;guest_house;mobile_money,or commercial buildings from block 2; counts ASSUMPTION,ASSUMPTION
+trading_centre,Trading centre,2,road_class_score,min,0.3,0.3,0.3,shop;bar_restaurant;phone_charging;hair_salon;tailoring;guest_house;mobile_money,"on a primary, secondary or tertiary road; PRODUSE pp.129-130; Nagler and Naude",ASSUMPTION
+dairy,Agro-pastoral and dairy,1,cattle_per_km2_5km,min,8,12,20,milk_chiller;feed_mill;water_kiosk;vaccine_fridge,"derived from cattle density, ASSUMPTION",modelling convention
+dairy,Agro-pastoral and dairy,2,tt_50k_h,max,3,4,5,milk_chiller;feed_mill;water_kiosk;vaccine_fridge,Draaijer 2002; ASSUMPTION,ASSUMPTION
+irrigation,Irrigation cluster,1,cropland_share_near_water,min,0.1,0.1,0.1,irrigation_pump;cold_room,cropland at least 10% within 1 km of perennial surface water (Schmitter et al. 2018),modelling convention
+irrigation,Irrigation cluster,1,groundwater_ok,true,,,,irrigation_pump;cold_room,or groundwater within 25 m at 0.1 L/s or more,modelling convention
+irrigation,Irrigation cluster,2,slope_pct,max,5,8,12,irrigation_pump;cold_room,Schmitter et al. 2018 Table 5,modelling convention
+irrigation,Irrigation cluster,3,tt_50k_h,max,2,3,5,irrigation_pump;cold_room,Wamalwa et al. 2022; ASSUMPTION,other region / indirect
+peri_urban,Peri-urban services,1,tt_10k_h,max,0.333,0.5,0.75,welding;carpentry;mobile_money;phone_charging;bakery,20 / 30 / 45 minutes; Weiss et al. 2018 says an hour is too common to tell places apart,ASSUMPTION
+peri_urban,Peri-urban services,2,building_density_pctile,min,0.75,0.75,0.75,welding;carpentry;mobile_money;phone_charging;bakery,above the national 75th percentile of rural settlements (DRE Atlas),ASSUMPTION
+mining,Mining-adjacent,1,industrial_mine_km,max,10,20,50,welding;bar_restaurant;guest_house;mine_anchor,"Kotsadam and Tolonen 2016: effects gone at 50 km; industrial mines only, user-confirmed; quarries and artisanal sites a prompt",measured SSA

@@ -1,0 +1,905 @@
+{
+ "_source": "The field plan's ranked checks and their swings, as GET /api/runs/{id}/fieldplan gives them for the invented village, both lenses, in the release view.",
+ "planner": {
+  "items": [
+   {
+    "id": "land_tenure",
+    "rank": 1,
+    "swing_usd": null,
+    "score": null,
+    "prerequisite": true
+   },
+   {
+    "id": "community_acceptance",
+    "rank": 2,
+    "swing_usd": null,
+    "score": null,
+    "prerequisite": true
+   },
+   {
+    "id": "regulatory",
+    "rank": 3,
+    "swing_usd": null,
+    "score": null,
+    "prerequisite": true
+   },
+   {
+    "id": "household_survey",
+    "rank": 4,
+    "swing_usd": 650.08,
+    "score": 650.08,
+    "prerequisite": false
+   },
+   {
+    "id": "prices",
+    "rank": 5,
+    "swing_usd": 610.39,
+    "score": 610.39,
+    "prerequisite": false
+   },
+   {
+    "id": "staff_rates",
+    "rank": 6,
+    "swing_usd": 293.33,
+    "score": 293.33,
+    "prerequisite": false
+   },
+   {
+    "id": "network_walk",
+    "rank": 7,
+    "swing_usd": 224.0,
+    "score": 224.0,
+    "prerequisite": false
+   },
+   {
+    "id": "consumption",
+    "rank": 8,
+    "swing_usd": 119.86,
+    "score": 119.86,
+    "prerequisite": false
+   },
+   {
+    "id": "tariff_acceptance",
+    "rank": 9,
+    "swing_usd": 111.34,
+    "score": 111.34,
+    "prerequisite": false
+   },
+   {
+    "id": "business_survey",
+    "rank": 10,
+    "swing_usd": 77.07,
+    "score": 77.07,
+    "prerequisite": false
+   },
+   {
+    "id": "collection",
+    "rank": 11,
+    "swing_usd": 34.08,
+    "score": 34.08,
+    "prerequisite": false
+   }
+  ],
+  "desk_only": [
+   {
+    "parameter": "wacc",
+    "range": "-3 to +3 points",
+    "swing_usd": 0.0,
+    "why": "a finance or tax parameter: checked at the desk, not in the field"
+   },
+   {
+    "parameter": "cost_of_debt",
+    "range": "-2 to +2 points",
+    "swing_usd": 0.0,
+    "why": "a finance or tax parameter: checked at the desk, not in the field"
+   },
+   {
+    "parameter": "inflation_differential",
+    "range": "none to +3 points",
+    "swing_usd": 0.0,
+    "why": "a finance or tax parameter: checked at the desk, not in the field"
+   },
+   {
+    "parameter": "tax_rate",
+    "range": "-10 to +10 points",
+    "swing_usd": 0.0,
+    "why": "a finance or tax parameter: checked at the desk, not in the field"
+   }
+  ],
+  "swing_bases": {
+   "desk_only": {
+    "cost_of_debt": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "each sensitivity case's connections in year five or its last modeled year if shorter",
+        "source": "block9.cashflow.gap_split",
+        "unit": "connections",
+        "value": null
+       },
+       "outcome": "capital gap",
+       "source": [
+        "block9.tornado.capital_gap_low_usd",
+        "block9.tornado.capital_gap_high_usd"
+       ],
+       "time_basis": "the capital grant as spent across the modeled horizon, in undiscounted real USD"
+      },
+      {
+       "denominator": {
+        "basis": "the central or first recorded demand bundle's connected households plus recorded productive loads",
+        "source": [
+         "block3.bundles.*.connected_households",
+         "block4.loads"
+        ],
+        "unit": "connections",
+        "value": 194.0
+       },
+       "outcome": "net present value",
+       "source": [
+        "block9.tornado.npv_low_usd",
+        "block9.tornado.npv_high_usd"
+       ],
+       "time_basis": "discounted over the modeled horizon under the selected lens"
+      }
+     ],
+     "multiplier": null,
+     "status": "identified",
+     "unit": "USD/connection"
+    },
+    "inflation_differential": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "each sensitivity case's connections in year five or its last modeled year if shorter",
+        "source": "block9.cashflow.gap_split",
+        "unit": "connections",
+        "value": null
+       },
+       "outcome": "capital gap",
+       "source": [
+        "block9.tornado.capital_gap_low_usd",
+        "block9.tornado.capital_gap_high_usd"
+       ],
+       "time_basis": "the capital grant as spent across the modeled horizon, in undiscounted real USD"
+      },
+      {
+       "denominator": {
+        "basis": "the central or first recorded demand bundle's connected households plus recorded productive loads",
+        "source": [
+         "block3.bundles.*.connected_households",
+         "block4.loads"
+        ],
+        "unit": "connections",
+        "value": 194.0
+       },
+       "outcome": "net present value",
+       "source": [
+        "block9.tornado.npv_low_usd",
+        "block9.tornado.npv_high_usd"
+       ],
+       "time_basis": "discounted over the modeled horizon under the selected lens"
+      }
+     ],
+     "multiplier": null,
+     "status": "identified",
+     "unit": "USD/connection"
+    },
+    "tax_rate": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "each sensitivity case's connections in year five or its last modeled year if shorter",
+        "source": "block9.cashflow.gap_split",
+        "unit": "connections",
+        "value": null
+       },
+       "outcome": "capital gap",
+       "source": [
+        "block9.tornado.capital_gap_low_usd",
+        "block9.tornado.capital_gap_high_usd"
+       ],
+       "time_basis": "the capital grant as spent across the modeled horizon, in undiscounted real USD"
+      },
+      {
+       "denominator": {
+        "basis": "the central or first recorded demand bundle's connected households plus recorded productive loads",
+        "source": [
+         "block3.bundles.*.connected_households",
+         "block4.loads"
+        ],
+        "unit": "connections",
+        "value": 194.0
+       },
+       "outcome": "net present value",
+       "source": [
+        "block9.tornado.npv_low_usd",
+        "block9.tornado.npv_high_usd"
+       ],
+       "time_basis": "discounted over the modeled horizon under the selected lens"
+      }
+     ],
+     "multiplier": null,
+     "status": "identified",
+     "unit": "USD/connection"
+    },
+    "wacc": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "each sensitivity case's connections in year five or its last modeled year if shorter",
+        "source": "block9.cashflow.gap_split",
+        "unit": "connections",
+        "value": null
+       },
+       "outcome": "capital gap",
+       "source": [
+        "block9.tornado.capital_gap_low_usd",
+        "block9.tornado.capital_gap_high_usd"
+       ],
+       "time_basis": "the capital grant as spent across the modeled horizon, in undiscounted real USD"
+      },
+      {
+       "denominator": {
+        "basis": "the central or first recorded demand bundle's connected households plus recorded productive loads",
+        "source": [
+         "block3.bundles.*.connected_households",
+         "block4.loads"
+        ],
+        "unit": "connections",
+        "value": 194.0
+       },
+       "outcome": "net present value",
+       "source": [
+        "block9.tornado.npv_low_usd",
+        "block9.tornado.npv_high_usd"
+       ],
+       "time_basis": "discounted over the modeled horizon under the selected lens"
+      }
+     ],
+     "multiplier": null,
+     "status": "identified",
+     "unit": "USD/connection"
+    }
+   },
+   "engine": "preview",
+   "items": {
+    "business_survey": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "the central or first recorded demand bundle's connected households plus recorded productive loads",
+        "source": [
+         "block3.bundles.*.connected_households",
+         "block4.loads"
+        ],
+        "unit": "connections",
+        "value": 194.0
+       },
+       "outcome": "net present value",
+       "source": [
+        "block9.tornado.npv_low_usd",
+        "block9.tornado.npv_high_usd"
+       ],
+       "time_basis": "discounted over the modeled horizon under the selected lens"
+      }
+     ],
+     "multiplier": {
+      "source": "block4.kwh_year and block3 residential annualized demand",
+      "unit": "share",
+      "value": 0.642982146
+     },
+     "status": "identified",
+     "unit": "USD/connection"
+    },
+    "collection": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "the central or first recorded demand bundle's connected households plus recorded productive loads",
+        "source": [
+         "block3.bundles.*.connected_households",
+         "block4.loads"
+        ],
+        "unit": "connections",
+        "value": 194.0
+       },
+       "outcome": "net present value",
+       "source": [
+        "block9.tornado.npv_low_usd",
+        "block9.tornado.npv_high_usd"
+       ],
+       "time_basis": "discounted over the modeled horizon under the selected lens"
+      }
+     ],
+     "multiplier": null,
+     "status": "identified",
+     "unit": "USD/connection"
+    },
+    "consumption": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "the central or first recorded demand bundle's connected households plus recorded productive loads",
+        "source": [
+         "block3.bundles.*.connected_households",
+         "block4.loads"
+        ],
+        "unit": "connections",
+        "value": 194.0
+       },
+       "outcome": "net present value",
+       "source": [
+        "block9.tornado.npv_low_usd",
+        "block9.tornado.npv_high_usd"
+       ],
+       "time_basis": "discounted over the modeled horizon under the selected lens"
+      }
+     ],
+     "multiplier": null,
+     "status": "identified",
+     "unit": "USD/connection"
+    },
+    "household_survey": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "each sensitivity case's connections in year five or its last modeled year if shorter",
+        "source": "block9.cashflow.gap_split",
+        "unit": "connections",
+        "value": null
+       },
+       "outcome": "capital gap",
+       "source": [
+        "block9.tornado.capital_gap_low_usd",
+        "block9.tornado.capital_gap_high_usd"
+       ],
+       "time_basis": "the capital grant as spent across the modeled horizon, in undiscounted real USD"
+      }
+     ],
+     "multiplier": null,
+     "status": "identified",
+     "unit": "USD/connection"
+    },
+    "network_walk": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "each sensitivity case's connections in year five or its last modeled year if shorter",
+        "source": "block9.cashflow.gap_split",
+        "unit": "connections",
+        "value": null
+       },
+       "outcome": "capital gap",
+       "source": [
+        "block9.tornado.capital_gap_low_usd",
+        "block9.tornado.capital_gap_high_usd"
+       ],
+       "time_basis": "the capital grant as spent across the modeled horizon, in undiscounted real USD"
+      }
+     ],
+     "multiplier": {
+      "source": "block8.capex_lines, network and connections share of all CAPEX",
+      "unit": "share",
+      "value": 0.366977673
+     },
+     "status": "identified",
+     "unit": "USD/connection"
+    },
+    "prices": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "each sensitivity case's connections in year five or its last modeled year if shorter",
+        "source": "block9.cashflow.gap_split",
+        "unit": "connections",
+        "value": null
+       },
+       "outcome": "capital gap",
+       "source": [
+        "block9.tornado.capital_gap_low_usd",
+        "block9.tornado.capital_gap_high_usd"
+       ],
+       "time_basis": "the capital grant as spent across the modeled horizon, in undiscounted real USD"
+      }
+     ],
+     "multiplier": null,
+     "status": "identified",
+     "unit": "USD/connection"
+    },
+    "staff_rates": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "the central or first recorded demand bundle's connected households plus recorded productive loads",
+        "source": [
+         "block3.bundles.*.connected_households",
+         "block4.loads"
+        ],
+        "unit": "connections",
+        "value": 194.0
+       },
+       "outcome": "net present value",
+       "source": [
+        "block9.tornado.npv_low_usd",
+        "block9.tornado.npv_high_usd"
+       ],
+       "time_basis": "discounted over the modeled horizon under the selected lens"
+      }
+     ],
+     "multiplier": null,
+     "status": "identified",
+     "unit": "USD/connection"
+    },
+    "tariff_acceptance": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "the central or first recorded demand bundle's connected households plus recorded productive loads",
+        "source": [
+         "block3.bundles.*.connected_households",
+         "block4.loads"
+        ],
+        "unit": "connections",
+        "value": 194.0
+       },
+       "outcome": "net present value",
+       "source": [
+        "block9.tornado.npv_low_usd",
+        "block9.tornado.npv_high_usd"
+       ],
+       "time_basis": "discounted over the modeled horizon under the selected lens"
+      }
+     ],
+     "multiplier": null,
+     "status": "identified",
+     "unit": "USD/connection"
+    }
+   },
+   "lens": "planner"
+  }
+ },
+ "investor": {
+  "items": [
+   {
+    "id": "land_tenure",
+    "rank": 1,
+    "swing_usd": null,
+    "score": null,
+    "prerequisite": true
+   },
+   {
+    "id": "community_acceptance",
+    "rank": 2,
+    "swing_usd": null,
+    "score": null,
+    "prerequisite": true
+   },
+   {
+    "id": "regulatory",
+    "rank": 3,
+    "swing_usd": null,
+    "score": null,
+    "prerequisite": true
+   },
+   {
+    "id": "household_survey",
+    "rank": 4,
+    "swing_usd": 710.7,
+    "score": 710.7,
+    "prerequisite": false
+   },
+   {
+    "id": "prices",
+    "rank": 5,
+    "swing_usd": 647.62,
+    "score": 647.62,
+    "prerequisite": false
+   },
+   {
+    "id": "network_walk",
+    "rank": 6,
+    "swing_usd": 205.73,
+    "score": 205.73,
+    "prerequisite": false
+   },
+   {
+    "id": "staff_rates",
+    "rank": 7,
+    "swing_usd": 171.22,
+    "score": 171.22,
+    "prerequisite": false
+   },
+   {
+    "id": "consumption",
+    "rank": 8,
+    "swing_usd": 62.29,
+    "score": 62.29,
+    "prerequisite": false
+   },
+   {
+    "id": "tariff_acceptance",
+    "rank": 9,
+    "swing_usd": 56.76,
+    "score": 56.76,
+    "prerequisite": false
+   },
+   {
+    "id": "business_survey",
+    "rank": 10,
+    "swing_usd": 40.05,
+    "score": 40.05,
+    "prerequisite": false
+   },
+   {
+    "id": "collection",
+    "rank": 11,
+    "swing_usd": 17.38,
+    "score": 17.38,
+    "prerequisite": false
+   }
+  ],
+  "desk_only": [
+   {
+    "parameter": "wacc",
+    "range": "-3 to +3 points",
+    "swing_usd": 156.37,
+    "why": "a finance or tax parameter: checked at the desk, not in the field"
+   },
+   {
+    "parameter": "cost_of_debt",
+    "range": "-2 to +2 points",
+    "swing_usd": 0.0,
+    "why": "a finance or tax parameter: checked at the desk, not in the field"
+   },
+   {
+    "parameter": "inflation_differential",
+    "range": "none to +3 points",
+    "swing_usd": 0.0,
+    "why": "a finance or tax parameter: checked at the desk, not in the field"
+   },
+   {
+    "parameter": "tax_rate",
+    "range": "-10 to +10 points",
+    "swing_usd": 0.0,
+    "why": "a finance or tax parameter: checked at the desk, not in the field"
+   }
+  ],
+  "swing_bases": {
+   "desk_only": {
+    "cost_of_debt": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "each sensitivity case's connections in year five or its last modeled year if shorter",
+        "source": "block9.cashflow.gap_split",
+        "unit": "connections",
+        "value": null
+       },
+       "outcome": "capital gap",
+       "source": [
+        "block9.tornado.capital_gap_low_usd",
+        "block9.tornado.capital_gap_high_usd"
+       ],
+       "time_basis": "the capital grant as spent across the modeled horizon, in undiscounted real USD"
+      },
+      {
+       "denominator": {
+        "basis": "the central or first recorded demand bundle's connected households plus recorded productive loads",
+        "source": [
+         "block3.bundles.*.connected_households",
+         "block4.loads"
+        ],
+        "unit": "connections",
+        "value": 194.0
+       },
+       "outcome": "net present value",
+       "source": [
+        "block9.tornado.npv_low_usd",
+        "block9.tornado.npv_high_usd"
+       ],
+       "time_basis": "discounted over the modeled horizon under the selected lens"
+      }
+     ],
+     "multiplier": null,
+     "status": "identified",
+     "unit": "USD/connection"
+    },
+    "inflation_differential": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "each sensitivity case's connections in year five or its last modeled year if shorter",
+        "source": "block9.cashflow.gap_split",
+        "unit": "connections",
+        "value": null
+       },
+       "outcome": "capital gap",
+       "source": [
+        "block9.tornado.capital_gap_low_usd",
+        "block9.tornado.capital_gap_high_usd"
+       ],
+       "time_basis": "the capital grant as spent across the modeled horizon, in undiscounted real USD"
+      },
+      {
+       "denominator": {
+        "basis": "the central or first recorded demand bundle's connected households plus recorded productive loads",
+        "source": [
+         "block3.bundles.*.connected_households",
+         "block4.loads"
+        ],
+        "unit": "connections",
+        "value": 194.0
+       },
+       "outcome": "net present value",
+       "source": [
+        "block9.tornado.npv_low_usd",
+        "block9.tornado.npv_high_usd"
+       ],
+       "time_basis": "discounted over the modeled horizon under the selected lens"
+      }
+     ],
+     "multiplier": null,
+     "status": "identified",
+     "unit": "USD/connection"
+    },
+    "tax_rate": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "each sensitivity case's connections in year five or its last modeled year if shorter",
+        "source": "block9.cashflow.gap_split",
+        "unit": "connections",
+        "value": null
+       },
+       "outcome": "capital gap",
+       "source": [
+        "block9.tornado.capital_gap_low_usd",
+        "block9.tornado.capital_gap_high_usd"
+       ],
+       "time_basis": "the capital grant as spent across the modeled horizon, in undiscounted real USD"
+      },
+      {
+       "denominator": {
+        "basis": "the central or first recorded demand bundle's connected households plus recorded productive loads",
+        "source": [
+         "block3.bundles.*.connected_households",
+         "block4.loads"
+        ],
+        "unit": "connections",
+        "value": 194.0
+       },
+       "outcome": "net present value",
+       "source": [
+        "block9.tornado.npv_low_usd",
+        "block9.tornado.npv_high_usd"
+       ],
+       "time_basis": "discounted over the modeled horizon under the selected lens"
+      }
+     ],
+     "multiplier": null,
+     "status": "identified",
+     "unit": "USD/connection"
+    },
+    "wacc": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "the central or first recorded demand bundle's connected households plus recorded productive loads",
+        "source": [
+         "block3.bundles.*.connected_households",
+         "block4.loads"
+        ],
+        "unit": "connections",
+        "value": 194.0
+       },
+       "outcome": "net present value",
+       "source": [
+        "block9.tornado.npv_low_usd",
+        "block9.tornado.npv_high_usd"
+       ],
+       "time_basis": "discounted over the modeled horizon under the selected lens"
+      }
+     ],
+     "multiplier": null,
+     "status": "identified",
+     "unit": "USD/connection"
+    }
+   },
+   "engine": "preview",
+   "items": {
+    "business_survey": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "the central or first recorded demand bundle's connected households plus recorded productive loads",
+        "source": [
+         "block3.bundles.*.connected_households",
+         "block4.loads"
+        ],
+        "unit": "connections",
+        "value": 194.0
+       },
+       "outcome": "net present value",
+       "source": [
+        "block9.tornado.npv_low_usd",
+        "block9.tornado.npv_high_usd"
+       ],
+       "time_basis": "discounted over the modeled horizon under the selected lens"
+      }
+     ],
+     "multiplier": {
+      "source": "block4.kwh_year and block3 residential annualized demand",
+      "unit": "share",
+      "value": 0.642982146
+     },
+     "status": "identified",
+     "unit": "USD/connection"
+    },
+    "collection": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "the central or first recorded demand bundle's connected households plus recorded productive loads",
+        "source": [
+         "block3.bundles.*.connected_households",
+         "block4.loads"
+        ],
+        "unit": "connections",
+        "value": 194.0
+       },
+       "outcome": "net present value",
+       "source": [
+        "block9.tornado.npv_low_usd",
+        "block9.tornado.npv_high_usd"
+       ],
+       "time_basis": "discounted over the modeled horizon under the selected lens"
+      }
+     ],
+     "multiplier": null,
+     "status": "identified",
+     "unit": "USD/connection"
+    },
+    "consumption": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "the central or first recorded demand bundle's connected households plus recorded productive loads",
+        "source": [
+         "block3.bundles.*.connected_households",
+         "block4.loads"
+        ],
+        "unit": "connections",
+        "value": 194.0
+       },
+       "outcome": "net present value",
+       "source": [
+        "block9.tornado.npv_low_usd",
+        "block9.tornado.npv_high_usd"
+       ],
+       "time_basis": "discounted over the modeled horizon under the selected lens"
+      }
+     ],
+     "multiplier": null,
+     "status": "identified",
+     "unit": "USD/connection"
+    },
+    "household_survey": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "each sensitivity case's connections in year five or its last modeled year if shorter",
+        "source": "block9.cashflow.gap_split",
+        "unit": "connections",
+        "value": null
+       },
+       "outcome": "capital gap",
+       "source": [
+        "block9.tornado.capital_gap_low_usd",
+        "block9.tornado.capital_gap_high_usd"
+       ],
+       "time_basis": "the capital grant as spent across the modeled horizon, in undiscounted real USD"
+      }
+     ],
+     "multiplier": null,
+     "status": "identified",
+     "unit": "USD/connection"
+    },
+    "network_walk": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "each sensitivity case's connections in year five or its last modeled year if shorter",
+        "source": "block9.cashflow.gap_split",
+        "unit": "connections",
+        "value": null
+       },
+       "outcome": "capital gap",
+       "source": [
+        "block9.tornado.capital_gap_low_usd",
+        "block9.tornado.capital_gap_high_usd"
+       ],
+       "time_basis": "the capital grant as spent across the modeled horizon, in undiscounted real USD"
+      }
+     ],
+     "multiplier": {
+      "source": "block8.capex_lines, network and connections share of all CAPEX",
+      "unit": "share",
+      "value": 0.317664482
+     },
+     "status": "identified",
+     "unit": "USD/connection"
+    },
+    "prices": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "each sensitivity case's connections in year five or its last modeled year if shorter",
+        "source": "block9.cashflow.gap_split",
+        "unit": "connections",
+        "value": null
+       },
+       "outcome": "capital gap",
+       "source": [
+        "block9.tornado.capital_gap_low_usd",
+        "block9.tornado.capital_gap_high_usd"
+       ],
+       "time_basis": "the capital grant as spent across the modeled horizon, in undiscounted real USD"
+      }
+     ],
+     "multiplier": null,
+     "status": "identified",
+     "unit": "USD/connection"
+    },
+    "staff_rates": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "the central or first recorded demand bundle's connected households plus recorded productive loads",
+        "source": [
+         "block3.bundles.*.connected_households",
+         "block4.loads"
+        ],
+        "unit": "connections",
+        "value": 194.0
+       },
+       "outcome": "net present value",
+       "source": [
+        "block9.tornado.npv_low_usd",
+        "block9.tornado.npv_high_usd"
+       ],
+       "time_basis": "discounted over the modeled horizon under the selected lens"
+      }
+     ],
+     "multiplier": null,
+     "status": "identified",
+     "unit": "USD/connection"
+    },
+    "tariff_acceptance": {
+     "measures": [
+      {
+       "denominator": {
+        "basis": "the central or first recorded demand bundle's connected households plus recorded productive loads",
+        "source": [
+         "block3.bundles.*.connected_households",
+         "block4.loads"
+        ],
+        "unit": "connections",
+        "value": 194.0
+       },
+       "outcome": "net present value",
+       "source": [
+        "block9.tornado.npv_low_usd",
+        "block9.tornado.npv_high_usd"
+       ],
+       "time_basis": "discounted over the modeled horizon under the selected lens"
+      }
+     ],
+     "multiplier": null,
+     "status": "identified",
+     "unit": "USD/connection"
+    }
+   },
+   "lens": "investor"
+  }
+ }
+}

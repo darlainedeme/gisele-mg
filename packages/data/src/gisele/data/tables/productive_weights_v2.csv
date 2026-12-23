@@ -1,0 +1,13 @@
+group,set,w_resource,w_market,w_demand,source,quality
+village,central,0.3,0.1,0.6,ASSUMPTION: the product is eaten locally; one mill per 200 to 300 households,ASSUMPTION
+village,high_market,0.3,0.2,0.5,0.10 shifted from demand to market,ASSUMPTION
+village,low_market,0.3,0.0,0.7,0.10 shifted from market to demand,ASSUMPTION
+surplus,central,0.45,0.35,0.2,"ASSUMPTION: volume from the resource, value from the route to market",ASSUMPTION
+surplus,high_market,0.45,0.45,0.1,0.10 shifted from demand to market,ASSUMPTION
+surplus,low_market,0.45,0.25,0.3,0.10 shifted from market to demand,ASSUMPTION
+local,central,0.1,0.2,0.7,ASSUMPTION: serves the local economy (Nagler and Naude),ASSUMPTION
+local,high_market,0.1,0.3,0.6,0.10 shifted from demand to market,ASSUMPTION
+local,low_market,0.1,0.1,0.8,0.10 shifted from market to demand,ASSUMPTION
+hospitality,central,0.2,0.5,0.3,ASSUMPTION: through traffic dominates,ASSUMPTION
+hospitality,high_market,0.2,0.6,0.2,0.10 shifted from demand to market,ASSUMPTION
+hospitality,low_market,0.2,0.4,0.4,0.10 shifted from market to demand,ASSUMPTION

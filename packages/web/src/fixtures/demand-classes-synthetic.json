@@ -1,0 +1,1830 @@
+{
+ "year": 5,
+ "days_held_for": [
+  1,
+  5
+ ],
+ "households": {
+  "held": true,
+  "levels": [
+   {
+    "level": "25 W",
+    "share_of_households": 0.4918,
+    "appliances": [
+     {
+      "appliance": "light bulb",
+      "units": 2,
+      "rated_w": 20.0,
+      "end_use": "lighting",
+      "hours_day": 2.0,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "phone charger",
+      "units": 2,
+      "rated_w": 7.0,
+      "end_use": "appliances",
+      "hours_day": 4.0,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     }
+    ],
+    "day_kw": [
+     0.1004,
+     0.1009,
+     0.1004,
+     0.109,
+     0.1956,
+     0.5257,
+     0.8028,
+     0.5307,
+     0.1955,
+     0.1084,
+     0.1006,
+     0.1004,
+     0.1004,
+     0.1012,
+     0.1063,
+     0.1387,
+     0.2853,
+     0.694,
+     1.4028,
+     2.0114,
+     2.0202,
+     1.4003,
+     0.6952,
+     0.2848
+    ],
+    "day_note": null,
+    "shape": "HH_OM_F4_T1"
+   },
+   {
+    "level": "50 W",
+    "share_of_households": 0.3115,
+    "appliances": [
+     {
+      "appliance": "light bulb",
+      "units": 3,
+      "rated_w": 20.0,
+      "end_use": "lighting",
+      "hours_day": 2.0,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "radio",
+      "units": 1,
+      "rated_w": 10.0,
+      "end_use": "appliances",
+      "hours_day": 1.0,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "phone charger",
+      "units": 2,
+      "rated_w": 7.0,
+      "end_use": "appliances",
+      "hours_day": 4.0,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     }
+    ],
+    "day_kw": [
+     0.1279,
+     0.1275,
+     0.1277,
+     0.1376,
+     0.248,
+     0.6699,
+     1.0174,
+     0.6659,
+     0.2473,
+     0.1378,
+     0.1278,
+     0.1278,
+     0.1272,
+     0.128,
+     0.1344,
+     0.175,
+     0.3603,
+     0.8727,
+     1.7752,
+     2.5643,
+     2.5588,
+     1.7727,
+     0.8772,
+     0.3584
+    ],
+    "day_note": null,
+    "shape": "HH_OM_F4_T2"
+   },
+   {
+    "level": "100 W",
+    "share_of_households": 0.1421,
+    "appliances": [
+     {
+      "appliance": "light bulb",
+      "units": 3,
+      "rated_w": 20.0,
+      "end_use": "lighting",
+      "hours_day": 2.0,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "radio",
+      "units": 1,
+      "rated_w": 10.0,
+      "end_use": "appliances",
+      "hours_day": 1.0,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "TV",
+      "units": 1,
+      "rated_w": 70.0,
+      "end_use": "appliances",
+      "hours_day": 1.5,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "phone charger",
+      "units": 2,
+      "rated_w": 7.0,
+      "end_use": "appliances",
+      "hours_day": 4.0,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "fan",
+      "units": 1,
+      "rated_w": 50.0,
+      "end_use": "cooling",
+      "hours_day": {
+       "1": 3.75,
+       "2": 2.5,
+       "3": 1.25,
+       "10": 1.25,
+       "11": 2.5,
+       "12": 3.75
+      },
+      "months": [
+       1,
+       2,
+       3,
+       10,
+       11,
+       12
+      ],
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     }
+    ],
+    "day_kw": [
+     0.1031,
+     0.1031,
+     0.1035,
+     0.1114,
+     0.2012,
+     0.5437,
+     0.8296,
+     0.5506,
+     0.2245,
+     0.4785,
+     0.5276,
+     0.6163,
+     0.7172,
+     0.7993,
+     0.8413,
+     0.841,
+     0.9026,
+     0.9162,
+     1.5509,
+     2.1248,
+     2.0975,
+     1.4452,
+     0.7155,
+     0.2932
+    ],
+    "day_note": null,
+    "shape": "HH_OM_F4_T3"
+   },
+   {
+    "level": "200 W",
+    "share_of_households": 0.0492,
+    "appliances": [
+     {
+      "appliance": "light bulb",
+      "units": 4,
+      "rated_w": 20.0,
+      "end_use": "lighting",
+      "hours_day": 2.0,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "radio",
+      "units": 1,
+      "rated_w": 10.0,
+      "end_use": "appliances",
+      "hours_day": 1.0,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "stereo",
+      "units": 1,
+      "rated_w": 50.0,
+      "end_use": "appliances",
+      "hours_day": 0.25,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "TV",
+      "units": 1,
+      "rated_w": 70.0,
+      "end_use": "appliances",
+      "hours_day": 1.5,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "DVD",
+      "units": 1,
+      "rated_w": 20.0,
+      "end_use": "appliances",
+      "hours_day": 0.33,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "decoder",
+      "units": 1,
+      "rated_w": 15.0,
+      "end_use": "appliances",
+      "hours_day": 0.495,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "fridge",
+      "units": 1,
+      "rated_w": 140.0,
+      "end_use": "refrigeration",
+      "hours_day": 12.3266,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "phone charger",
+      "units": 3,
+      "rated_w": 7.0,
+      "end_use": "appliances",
+      "hours_day": 4.0,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "fan",
+      "units": 2,
+      "rated_w": 50.0,
+      "end_use": "cooling",
+      "hours_day": {
+       "1": 5.0,
+       "2": 3.3,
+       "3": 1.65,
+       "10": 1.65,
+       "11": 3.3,
+       "12": 5.0
+      },
+      "months": [
+       1,
+       2,
+       3,
+       10,
+       11,
+       12
+      ],
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     }
+    ],
+    "day_kw": [
+     0.0718,
+     0.0717,
+     0.0714,
+     0.0773,
+     0.1393,
+     0.3756,
+     0.5744,
+     0.3792,
+     0.1555,
+     0.3304,
+     0.3675,
+     0.4287,
+     0.4957,
+     0.5548,
+     0.5825,
+     0.5817,
+     0.6296,
+     0.6354,
+     1.0725,
+     1.4748,
+     1.4475,
+     0.9958,
+     0.4949,
+     0.203
+    ],
+    "day_note": null,
+    "shape": "HH_OM_F4_T4"
+   },
+   {
+    "level": "500 W",
+    "share_of_households": 0.0055,
+    "appliances": [
+     {
+      "appliance": "light bulb",
+      "units": 6,
+      "rated_w": 20.0,
+      "end_use": "lighting",
+      "hours_day": 2.0,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "radio",
+      "units": 1,
+      "rated_w": 10.0,
+      "end_use": "appliances",
+      "hours_day": 1.0,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "stereo",
+      "units": 1,
+      "rated_w": 50.0,
+      "end_use": "appliances",
+      "hours_day": 0.5,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "TV",
+      "units": 2,
+      "rated_w": 70.0,
+      "end_use": "appliances",
+      "hours_day": 1.5,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "DVD",
+      "units": 1,
+      "rated_w": 20.0,
+      "end_use": "appliances",
+      "hours_day": 1.0,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "decoder",
+      "units": 1,
+      "rated_w": 15.0,
+      "end_use": "appliances",
+      "hours_day": 1.5,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "toaster",
+      "units": 1,
+      "rated_w": 1000.0,
+      "end_use": "appliances",
+      "hours_day": 0.0275,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "fridge",
+      "units": 1,
+      "rated_w": 140.0,
+      "end_use": "refrigeration",
+      "hours_day": 12.3266,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "phone charger",
+      "units": 3,
+      "rated_w": 7.0,
+      "end_use": "appliances",
+      "hours_day": 4.0,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "PC",
+      "units": 1,
+      "rated_w": 65.0,
+      "end_use": "appliances",
+      "hours_day": 3.0,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "iron",
+      "units": 1,
+      "rated_w": 1000.0,
+      "end_use": "appliances",
+      "hours_day": 0.1429,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "oven",
+      "units": 1,
+      "rated_w": 1500.0,
+      "end_use": "appliances",
+      "hours_day": 0.2,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "water heater",
+      "units": 1,
+      "rated_w": 500.0,
+      "end_use": "water heating",
+      "hours_day": 1.0,
+      "months": "all",
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "fan",
+      "units": 2,
+      "rated_w": 50.0,
+      "end_use": "cooling",
+      "hours_day": {
+       "1": 5.0,
+       "2": 3.75,
+       "3": 2.5,
+       "10": 2.5,
+       "11": 3.75,
+       "12": 5.0
+      },
+      "months": [
+       1,
+       2,
+       3,
+       10,
+       11,
+       12
+      ],
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     },
+     {
+      "appliance": "air conditioner",
+      "units": 1,
+      "rated_w": 1000.0,
+      "end_use": "cooling",
+      "hours_day": {
+       "1": 0.6,
+       "2": 0.4,
+       "3": 0.2,
+       "10": 0.2,
+       "11": 0.4,
+       "12": 0.6
+      },
+      "months": [
+       1,
+       2,
+       3,
+       10,
+       11,
+       12
+      ],
+      "time_of_day": null,
+      "time_of_day_note": "not held: the run keeps each appliance's hours a day, not the hours it runs; the service level's hourly day beside it shows when the level uses its energy"
+     }
+    ],
+    "day_kw": [
+     0.0159,
+     0.0159,
+     0.0159,
+     0.0172,
+     0.031,
+     0.0833,
+     0.1276,
+     0.0846,
+     0.0346,
+     0.0734,
+     0.0819,
+     0.0947,
+     0.1109,
+     0.1231,
+     0.1288,
+     0.1292,
+     0.1394,
+     0.1412,
+     0.2385,
+     0.3274,
+     0.3209,
+     0.2225,
+     0.1104,
+     0.0453
+    ],
+    "day_note": null,
+    "shape": "HH_OM_F4_T5"
+   }
+  ],
+  "day_basis": "each level's average day, all its connected households together (P50 draw), kW by hour; the levels' days add up to the households' day",
+  "source": "RAMP household archetypes 1.0.0, household_tiers.csv (Stevanato 2026, Zenodo doi 10.5281/zenodo.22832973, CC BY 4.0)",
+  "method": "Each service level's hourly load is split by the appliances of its RAMP tier, each weighed by units times rated power times its typical hours of use a day, cooling only in the months its regime cools; electric cooking keeps its own modelled load, and the public buildings and productive use keep their whole loads.",
+  "tag": "proxy",
+  "shape_source": {
+   "measured": false,
+   "tag": "proxy",
+   "words": "a published archetype's hourly profile, borrowed, not measured at the site",
+   "source": "ramp-archetypes@1.0.0-zenodo-22832973",
+   "licence": "CC-BY-4.0"
+  }
+ },
+ "public": {
+  "held": true,
+  "line": "Public loads are estimated per facility kind in kWh a day, not from an appliance list.",
+  "count": 2,
+  "kinds": [
+   {
+    "kind": "religious",
+    "kwh_day": 2.0,
+    "day_kw": [
+     0.0183,
+     0.0183,
+     0.0183,
+     0.0183,
+     0.0183,
+     0.1101,
+     0.1101,
+     0.0367,
+     0.0367,
+     0.0367,
+     0.0367,
+     0.0367,
+     0.0367,
+     0.0367,
+     0.0367,
+     0.0367,
+     0.0734,
+     0.2202,
+     0.367,
+     0.367,
+     0.2202,
+     0.0734,
+     0.0183,
+     0.0183
+    ],
+    "day_note": null,
+    "shapes": [
+     {
+      "name": "religious/large",
+      "shape_source": {
+       "measured": false,
+       "tag": "default",
+       "words": "assumed, not yet sourced: block 3's own placeholder day, with no published source, not measured at the site",
+       "profile": "placeholder:religious",
+       "source": "not yet sourced: block 3's placeholder day",
+       "url": null
+      }
+     }
+    ]
+   },
+   {
+    "kind": "school",
+    "kwh_day": 8.0,
+    "day_kw": [
+     0.1652,
+     0.1642,
+     0.1647,
+     0.1646,
+     0.1648,
+     0.1651,
+     0.1659,
+     0.1652,
+     0.5701,
+     0.5699,
+     0.5692,
+     0.5685,
+     0.5701,
+     0.5713,
+     0.5691,
+     0.5672,
+     0.5689,
+     0.568,
+     0.1649,
+     0.1647,
+     0.1654,
+     0.1647,
+     0.1642,
+     0.1641
+    ],
+    "day_note": null,
+    "shapes": [
+     {
+      "name": "school/large",
+      "shape_source": {
+       "measured": false,
+       "tag": "proxy",
+       "words": "a published archetype's hourly profile, borrowed, not measured at the site",
+       "profile": "SCH_T1",
+       "source": "ramp-archetypes@1.0.0-zenodo-22832973",
+       "url": null
+      }
+     }
+    ]
+   }
+  ],
+  "facilities": [],
+  "facilities_note": "0 of the 2 public buildings are listed with their own energy; the others are counted in their kind's day",
+  "energy_note": "placeholder facility energies; shapes from RAMP",
+  "note": null
+ },
+ "productive": {
+  "held": true,
+  "activities": [
+   {
+    "activity": "agro_input_shop",
+    "kind": "candidate",
+    "count": 1,
+    "name": "Agro-input shop",
+    "appliances": "not held as a list: the catalogue sizes the agro-input shop as one machine or set, by its rated power and its hours",
+    "parameters": {
+     "rated_kw": {
+      "low": 0.05,
+      "central": 0.15,
+      "high": 0.3,
+      "unit": "kW peak",
+      "source": "ASSUMPTION: as a shop (no source found)",
+      "quality": "ASSUMPTION"
+     },
+     "hours_day": {
+      "central": null,
+      "note": "not held in the catalogue for this activity"
+     },
+     "window": {
+      "low": null,
+      "central": "07-18",
+      "high": null,
+      "unit": "local time",
+      "source": "ASSUMPTION: daytime trade",
+      "quality": "ASSUMPTION"
+     },
+     "duty_cycle": {
+      "central": null,
+      "note": "not held in the catalogue for this activity"
+     },
+     "daily_kwh": {
+      "low": 0.1,
+      "central": 0.5,
+      "high": 1.5,
+      "unit": "kWh/day",
+      "source": "ASSUMPTION: lights, a phone and sometimes a fridge",
+      "quality": "ASSUMPTION"
+     },
+     "days_year": {
+      "central": null,
+      "note": "not held in the catalogue for this activity"
+     }
+    },
+    "time_of_day": "07-18",
+    "time_of_day_note": null,
+    "day_shape": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0777,
+     0.0925,
+     0.0937,
+     0.0939,
+     0.095,
+     0.094,
+     0.0944,
+     0.095,
+     0.0934,
+     0.091,
+     0.0794,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "day_shape_note": "a RAMP profile generated for this activity (productive use v2's shape table), not measured at a site"
+   },
+   {
+    "activity": "barber",
+    "kind": "candidate",
+    "count": 0,
+    "name": "Barber",
+    "appliances": "not held as a list: the catalogue sizes the barber as one machine or set, by its rated power and its hours",
+    "parameters": {
+     "rated_kw": {
+      "low": 0.06,
+      "central": 0.15,
+      "high": 0.3,
+      "unit": "kW",
+      "source": "2 clippers at 11 W (LUK21 Table 1), 2 LED lights, TV or radio, phone charging: the set is ASSUMPTION",
+      "quality": "ASSUMPTION"
+     },
+     "hours_day": {
+      "low": 6.0,
+      "central": 9.0,
+      "high": 12.0,
+      "unit": "h/day",
+      "source": "ASSUMPTION",
+      "quality": "ASSUMPTION"
+     },
+     "window": {
+      "low": null,
+      "central": "10-21",
+      "high": null,
+      "unit": "local time",
+      "source": "ASSUMPTION; PRO13 (service firms work after sunset)",
+      "quality": "ASSUMPTION"
+     },
+     "duty_cycle": {
+      "low": 0.3,
+      "central": 0.5,
+      "high": 0.7,
+      "unit": "fraction",
+      "source": "ASSUMPTION",
+      "quality": "ASSUMPTION"
+     },
+     "daily_kwh": {
+      "central": null,
+      "note": "not held in the catalogue for this activity"
+     },
+     "days_year": {
+      "central": null,
+      "note": "not held in the catalogue for this activity"
+     }
+    },
+    "time_of_day": "10-21",
+    "time_of_day_note": null,
+    "day_shape": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0662,
+     0.091,
+     0.0941,
+     0.097,
+     0.0976,
+     0.098,
+     0.0968,
+     0.0969,
+     0.0964,
+     0.0934,
+     0.0726,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "day_shape_note": "a RAMP profile generated for this activity (productive use v2's shape table), not measured at a site"
+   },
+   {
+    "activity": "brick_press",
+    "kind": "candidate",
+    "count": 1,
+    "name": "Brick press (electric)",
+    "appliances": "not held as a list: the catalogue sizes the brick press (electric) as one machine or set, by its rated power and its hours",
+    "parameters": {
+     "rated_kw": {
+      "low": null,
+      "central": 9.0,
+      "high": null,
+      "unit": "kW",
+      "source": "HB22 Table 3.4 (C-brick maker)",
+      "quality": "reported industry"
+     },
+     "hours_day": {
+      "low": 4.0,
+      "central": 6.0,
+      "high": 8.0,
+      "unit": "h/day",
+      "source": "ASSUMPTION",
+      "quality": "ASSUMPTION"
+     },
+     "window": {
+      "low": null,
+      "central": "08-16",
+      "high": null,
+      "unit": "local time",
+      "source": "ASSUMPTION",
+      "quality": "ASSUMPTION"
+     },
+     "duty_cycle": {
+      "low": 0.5,
+      "central": 0.7,
+      "high": 0.9,
+      "unit": "fraction",
+      "source": "ASSUMPTION",
+      "quality": "ASSUMPTION"
+     },
+     "daily_kwh": {
+      "central": null,
+      "note": "not held in the catalogue for this activity"
+     },
+     "days_year": {
+      "central": null,
+      "note": "not held in the catalogue for this activity"
+     }
+    },
+    "time_of_day": "08-16",
+    "time_of_day_note": null,
+    "day_shape": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0916,
+     0.1305,
+     0.1388,
+     0.1397,
+     0.1372,
+     0.1366,
+     0.126,
+     0.0995,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "day_shape_note": "a RAMP profile generated for this activity (productive use v2's shape table), not measured at a site"
+   },
+   {
+    "activity": "carpentry",
+    "kind": "candidate",
+    "count": 5,
+    "name": "Carpentry workshop",
+    "appliances": "not held as a list: the catalogue sizes the carpentry workshop as one machine or set, by its rated power and its hours",
+    "parameters": {
+     "rated_kw": {
+      "low": 1.0,
+      "central": 2.5,
+      "high": 3.0,
+      "unit": "kW",
+      "source": "NREL18 Tables 4 and 11; HB22 Table 3.4",
+      "quality": "reported industry"
+     },
+     "hours_day": {
+      "low": 4.0,
+      "central": 6.0,
+      "high": 10.0,
+      "unit": "h/day",
+      "source": "NREL18 Table 11",
+      "quality": "reported industry"
+     },
+     "window": {
+      "low": null,
+      "central": "08-17",
+      "high": null,
+      "unit": "local time",
+      "source": "ASSUMPTION",
+      "quality": "ASSUMPTION"
+     },
+     "duty_cycle": {
+      "low": 0.3,
+      "central": 0.5,
+      "high": 1.0,
+      "unit": "fraction",
+      "source": "ASSUMPTION",
+      "quality": "ASSUMPTION"
+     },
+     "daily_kwh": {
+      "central": null,
+      "note": "not held in the catalogue for this activity"
+     },
+     "days_year": {
+      "central": null,
+      "note": "not held in the catalogue for this activity"
+     }
+    },
+    "time_of_day": "08-17",
+    "time_of_day_note": null,
+    "day_shape": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0631,
+     0.1165,
+     0.1287,
+     0.1292,
+     0.1252,
+     0.1258,
+     0.1201,
+     0.1162,
+     0.0751,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "day_shape_note": "a RAMP profile generated for this activity (productive use v2's shape table), not measured at a site"
+   },
+   {
+    "activity": "cassava_grater",
+    "kind": "candidate",
+    "count": 1,
+    "name": "Cassava grater",
+    "appliances": "not held as a list: the catalogue sizes the cassava grater as one machine or set, by its rated power and its hours",
+    "parameters": {
+     "rated_kw": {
+      "low": 3.7,
+      "central": 5.0,
+      "high": 7.5,
+      "unit": "kW",
+      "source": "RMI20 appendix",
+      "quality": "reported industry"
+     },
+     "hours_day": {
+      "low": 1.0,
+      "central": 2.5,
+      "high": 4.0,
+      "unit": "h/day",
+      "source": "RMI20 (2,500 kg/day at 1,000 kg/h); range ASSUMPTION",
+      "quality": "reported industry"
+     },
+     "window": {
+      "low": null,
+      "central": "08-16",
+      "high": null,
+      "unit": "local time",
+      "source": "ASSUMPTION: daytime batch",
+      "quality": "ASSUMPTION"
+     },
+     "duty_cycle": {
+      "low": 0.5,
+      "central": 0.7,
+      "high": 0.9,
+      "unit": "fraction",
+      "source": "ASSUMPTION",
+      "quality": "ASSUMPTION"
+     },
+     "daily_kwh": {
+      "central": null,
+      "note": "not held in the catalogue for this activity"
+     },
+     "days_year": {
+      "low": 250.0,
+      "central": 300.0,
+      "high": 312.0,
+      "unit": "days/yr",
+      "source": "ASSUMPTION, as the mill",
+      "quality": "ASSUMPTION"
+     }
+    },
+    "time_of_day": "08-16",
+    "time_of_day_note": null,
+    "day_shape": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0695,
+     0.1314,
+     0.1435,
+     0.1378,
+     0.1411,
+     0.1381,
+     0.1347,
+     0.1039,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "day_shape_note": "a RAMP profile generated for this activity (productive use v2's shape table), not measured at a site"
+   },
+   {
+    "activity": "egg_incubator",
+    "kind": "candidate",
+    "count": 1,
+    "name": "Egg incubator",
+    "appliances": "not held as a list: the catalogue sizes the egg incubator as one machine or set, by its rated power and its hours",
+    "parameters": {
+     "rated_kw": {
+      "low": 0.06,
+      "central": 0.1,
+      "high": 0.16,
+      "unit": "kW",
+      "source": "LUK21 Table 1; NREL18 Table 12; HB22 Table 3.4 read as 80 to 160 W",
+      "quality": "measured SSA"
+     },
+     "hours_day": {
+      "central": null,
+      "note": "not held in the catalogue for this activity"
+     },
+     "window": {
+      "low": null,
+      "central": "00-24",
+      "high": null,
+      "unit": "local time",
+      "source": "NREL18 Table 12; FAR23 Fig.2",
+      "quality": "reported industry"
+     },
+     "duty_cycle": {
+      "low": 0.4,
+      "central": 0.6,
+      "high": 1.0,
+      "unit": "fraction",
+      "source": "ASSUMPTION",
+      "quality": "ASSUMPTION"
+     },
+     "daily_kwh": {
+      "low": null,
+      "central": 2.4,
+      "high": null,
+      "unit": "kWh/day per 100 eggs",
+      "source": "NREL18 Table 12",
+      "quality": "reported industry"
+     },
+     "days_year": {
+      "central": null,
+      "note": "not held in the catalogue for this activity"
+     }
+    },
+    "time_of_day": "00-24",
+    "time_of_day_note": null,
+    "day_shape": [
+     0.0352,
+     0.0408,
+     0.0415,
+     0.0418,
+     0.0425,
+     0.0425,
+     0.0425,
+     0.043,
+     0.0427,
+     0.0427,
+     0.0429,
+     0.0429,
+     0.0428,
+     0.0429,
+     0.0429,
+     0.0423,
+     0.0423,
+     0.0424,
+     0.0421,
+     0.0417,
+     0.042,
+     0.0416,
+     0.0403,
+     0.0355
+    ],
+    "day_shape_note": "a RAMP profile generated for this activity (productive use v2's shape table), not measured at a site"
+   },
+   {
+    "activity": "grain_dryer",
+    "kind": "candidate",
+    "count": 1,
+    "name": "Grain or crop dryer",
+    "appliances": "not held as a list: the catalogue sizes the grain or crop dryer as one machine or set, by its rated power and its hours",
+    "parameters": {
+     "rated_kw": {
+      "low": 0.5,
+      "central": 1.0,
+      "high": 6.0,
+      "unit": "kW",
+      "source": "A2EI20; NREL18 Table 5; HB22 Table 3.4 read as 1 to 6 kW",
+      "quality": "reported industry"
+     },
+     "hours_day": {
+      "low": 6.0,
+      "central": 10.0,
+      "high": 16.0,
+      "unit": "h/day",
+      "source": "ASSUMPTION",
+      "quality": "ASSUMPTION"
+     },
+     "window": {
+      "low": null,
+      "central": "07-19",
+      "high": null,
+      "unit": "local time",
+      "source": "ASSUMPTION: daylight drying, heater assisted",
+      "quality": "ASSUMPTION"
+     },
+     "duty_cycle": {
+      "low": null,
+      "central": 0.5,
+      "high": null,
+      "unit": "fraction",
+      "source": "A2EI20 (heater duty)",
+      "quality": "reported industry"
+     },
+     "daily_kwh": {
+      "central": null,
+      "note": "not held in the catalogue for this activity"
+     },
+     "days_year": {
+      "low": 30.0,
+      "central": 60.0,
+      "high": 90.0,
+      "unit": "days/yr",
+      "source": "ASSUMPTION: harvest weeks only",
+      "quality": "ASSUMPTION"
+     }
+    },
+    "time_of_day": "07-19",
+    "time_of_day_note": null,
+    "day_shape": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0617,
+     0.084,
+     0.0882,
+     0.0873,
+     0.0888,
+     0.0884,
+     0.0911,
+     0.0898,
+     0.0879,
+     0.086,
+     0.0807,
+     0.0661,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "day_shape_note": "a RAMP profile generated for this activity (productive use v2's shape table), not measured at a site"
+   },
+   {
+    "activity": "hair_salon",
+    "kind": "candidate",
+    "count": 0,
+    "name": "Hair salon",
+    "appliances": "not held as a list: the catalogue sizes the hair salon as one machine or set, by its rated power and its hours",
+    "parameters": {
+     "rated_kw": {
+      "low": 0.5,
+      "central": 1.5,
+      "high": 2.5,
+      "unit": "kW per dryer",
+      "source": "NREL18 Table 3; HB22 Table 3.4",
+      "quality": "reported industry"
+     },
+     "hours_day": {
+      "low": 1.0,
+      "central": 2.0,
+      "high": 4.0,
+      "unit": "h/day dryer on",
+      "source": "ASSUMPTION",
+      "quality": "ASSUMPTION"
+     },
+     "window": {
+      "low": null,
+      "central": "09-20",
+      "high": null,
+      "unit": "local time",
+      "source": "ASSUMPTION",
+      "quality": "ASSUMPTION"
+     },
+     "duty_cycle": {
+      "low": 0.3,
+      "central": 0.5,
+      "high": 0.8,
+      "unit": "fraction",
+      "source": "ASSUMPTION",
+      "quality": "ASSUMPTION"
+     },
+     "daily_kwh": {
+      "central": null,
+      "note": "not held in the catalogue for this activity"
+     },
+     "days_year": {
+      "central": null,
+      "note": "not held in the catalogue for this activity"
+     }
+    },
+    "time_of_day": "09-20",
+    "time_of_day_note": null,
+    "day_shape": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0474,
+     0.0916,
+     0.0981,
+     0.1035,
+     0.0903,
+     0.0976,
+     0.095,
+     0.0989,
+     0.1074,
+     0.0976,
+     0.0726,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "day_shape_note": "a RAMP profile generated for this activity (productive use v2's shape table), not measured at a site"
+   },
+   {
+    "activity": "hammer_mill",
+    "kind": "candidate",
+    "count": 1,
+    "name": "Hammer mill (maize, sorghum)",
+    "appliances": "not held as a list: the catalogue sizes the hammer mill (maize, sorghum) as one machine or set, by its rated power and its hours",
+    "parameters": {
+     "rated_kw": {
+      "low": 5.0,
+      "central": 7.5,
+      "high": 10.0,
+      "unit": "kW",
+      "source": "HB22 Table 3.4 p.121",
+      "quality": "reported industry"
+     },
+     "hours_day": {
+      "low": 2.0,
+      "central": 4.3,
+      "high": 8.0,
+      "unit": "h/day",
+      "source": "E4I20 Annex 2",
+      "quality": "reported industry"
+     },
+     "window": {
+      "low": null,
+      "central": "07-13;15-19",
+      "high": null,
+      "unit": "local time",
+      "source": "E4I20 (demand peaks before meals); RMI24 (measured peak at 17:00)",
+      "quality": "measured SSA"
+     },
+     "duty_cycle": {
+      "low": 0.6,
+      "central": 0.75,
+      "high": 0.9,
+      "unit": "fraction of rated",
+      "source": "ASSUMPTION: grain fed in batches",
+      "quality": "ASSUMPTION"
+     },
+     "daily_kwh": {
+      "central": null,
+      "note": "not held in the catalogue for this activity"
+     },
+     "days_year": {
+      "low": 250.0,
+      "central": 300.0,
+      "high": 312.0,
+      "unit": "days/yr",
+      "source": "ASSUMPTION; NREL/E4I 24 to 26 days/month p.25",
+      "quality": "ASSUMPTION"
+     }
+    },
+    "time_of_day": "07-13;15-19",
+    "time_of_day_note": null,
+    "day_shape": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0591,
+     0.1132,
+     0.1312,
+     0.1322,
+     0.1148,
+     0.0869,
+     0.0,
+     0.0,
+     0.0606,
+     0.1086,
+     0.114,
+     0.0794,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "day_shape_note": "a RAMP profile generated for this activity (productive use v2's shape table), not measured at a site"
+   },
+   {
+    "activity": "shop",
+    "kind": "candidate",
+    "count": 0,
+    "name": "Shop (fridge, lighting)",
+    "appliances": "not held as a list: the catalogue sizes the shop (fridge, lighting) as one machine or set, by its rated power and its hours",
+    "parameters": {
+     "rated_kw": {
+      "low": 0.05,
+      "central": 0.15,
+      "high": 0.3,
+      "unit": "kW peak",
+      "source": "derived",
+      "quality": "ASSUMPTION"
+     },
+     "hours_day": {
+      "central": null,
+      "note": "not held in the catalogue for this activity"
+     },
+     "window": {
+      "low": null,
+      "central": "00-24;07-21;18-21",
+      "high": null,
+      "unit": "local time",
+      "source": "fridge 24 h, open 07:00 to 21:00, lights 18:00 to 21:00, ASSUMPTION",
+      "quality": "ASSUMPTION"
+     },
+     "duty_cycle": {
+      "central": null,
+      "note": "not held in the catalogue for this activity"
+     },
+     "daily_kwh": {
+      "low": 0.2,
+      "central": 1.2,
+      "high": 3.0,
+      "unit": "kWh/day",
+      "source": "ASSUMPTION: lights only to lights plus fridge; GIS24's 3 kW for 8 h is not credible for a village shop",
+      "quality": "ASSUMPTION"
+     },
+     "days_year": {
+      "central": null,
+      "note": "not held in the catalogue for this activity"
+     }
+    },
+    "time_of_day": "00-24;07-21;18-21",
+    "time_of_day_note": null,
+    "day_shape": [
+     0.0211,
+     0.0243,
+     0.0253,
+     0.0252,
+     0.0255,
+     0.0257,
+     0.0258,
+     0.0382,
+     0.0482,
+     0.0523,
+     0.0549,
+     0.0549,
+     0.0577,
+     0.0584,
+     0.0579,
+     0.0574,
+     0.0561,
+     0.0532,
+     0.0564,
+     0.0584,
+     0.0524,
+     0.0249,
+     0.0245,
+     0.0212
+    ],
+    "day_shape_note": "a RAMP profile generated for this activity (productive use v2's shape table), not measured at a site"
+   },
+   {
+    "activity": "thresher_sheller",
+    "kind": "candidate",
+    "count": 1,
+    "name": "Thresher or sheller",
+    "appliances": "not held as a list: the catalogue sizes the thresher or sheller as one machine or set, by its rated power and its hours",
+    "parameters": {
+     "rated_kw": {
+      "low": 0.5,
+      "central": 1.8,
+      "high": 14.0,
+      "unit": "kW",
+      "source": "A2EI20; RMI20; HB22 Table 3.4",
+      "quality": "reported industry"
+     },
+     "hours_day": {
+      "low": 1.0,
+      "central": 3.0,
+      "high": 8.0,
+      "unit": "h/day",
+      "source": "ASSUMPTION",
+      "quality": "ASSUMPTION"
+     },
+     "window": {
+      "low": null,
+      "central": "08-17",
+      "high": null,
+      "unit": "local time",
+      "source": "ASSUMPTION",
+      "quality": "ASSUMPTION"
+     },
+     "duty_cycle": {
+      "low": 0.6,
+      "central": 0.75,
+      "high": 0.9,
+      "unit": "fraction",
+      "source": "ASSUMPTION, as the mill",
+      "quality": "ASSUMPTION"
+     },
+     "daily_kwh": {
+      "central": null,
+      "note": "not held in the catalogue for this activity"
+     },
+     "days_year": {
+      "low": 30.0,
+      "central": 50.0,
+      "high": 70.0,
+      "unit": "days/yr",
+      "source": "ASSUMPTION: 4 to 10 harvest weeks per season",
+      "quality": "ASSUMPTION"
+     }
+    },
+    "time_of_day": "08-17",
+    "time_of_day_note": null,
+    "day_shape": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0527,
+     0.0989,
+     0.1289,
+     0.1356,
+     0.1344,
+     0.1346,
+     0.1158,
+     0.1134,
+     0.0857,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "day_shape_note": "a RAMP profile generated for this activity (productive use v2's shape table), not measured at a site"
+   },
+   {
+    "activity": "shop",
+    "kind": "found",
+    "count": 4,
+    "name": "Retail shop",
+    "types": [
+     {
+      "type": "retail_shop",
+      "name": "Retail shop",
+      "appliances": "chest freezer 150 W, 4 lamps 10 W, phone charging, radio",
+      "rated_kw": 0.35,
+      "daily_kwh": 2.2,
+      "daily_kwh_in_run": 0.379003,
+      "daily_kwh_note": "the type table's placeholder, scaled by block 4's calibration to AMDA's commercial consumption per user",
+      "time_of_day": "07-21",
+      "time_of_day_note": null,
+      "day_shape": [
+       0.0146,
+       0.0146,
+       0.0146,
+       0.0146,
+       0.0146,
+       0.0146,
+       0.0146,
+       0.0528,
+       0.0528,
+       0.0528,
+       0.0528,
+       0.0528,
+       0.0528,
+       0.0528,
+       0.0528,
+       0.0528,
+       0.0528,
+       0.0528,
+       0.0911,
+       0.0911,
+       0.0911,
+       0.0146,
+       0.0146,
+       0.0146
+      ],
+      "day_shape_note": null,
+      "source": "Efficiency for Access appliance data; RAMP productive-use archetypes",
+      "quality": "placeholder"
+     }
+    ],
+    "types_note": null,
+    "catalogue": {
+     "name": "Shop (fridge, lighting)",
+     "appliances": "not held as a list: the catalogue sizes the shop (fridge, lighting) as one machine or set, by its rated power and its hours",
+     "parameters": {
+      "rated_kw": {
+       "low": 0.05,
+       "central": 0.15,
+       "high": 0.3,
+       "unit": "kW peak",
+       "source": "derived",
+       "quality": "ASSUMPTION"
+      },
+      "hours_day": {
+       "central": null,
+       "note": "not held in the catalogue for this activity"
+      },
+      "window": {
+       "low": null,
+       "central": "00-24;07-21;18-21",
+       "high": null,
+       "unit": "local time",
+       "source": "fridge 24 h, open 07:00 to 21:00, lights 18:00 to 21:00, ASSUMPTION",
+       "quality": "ASSUMPTION"
+      },
+      "duty_cycle": {
+       "central": null,
+       "note": "not held in the catalogue for this activity"
+      },
+      "daily_kwh": {
+       "low": 0.2,
+       "central": 1.2,
+       "high": 3.0,
+       "unit": "kWh/day",
+       "source": "ASSUMPTION: lights only to lights plus fridge; GIS24's 3 kW for 8 h is not credible for a village shop",
+       "quality": "ASSUMPTION"
+      },
+      "days_year": {
+       "central": null,
+       "note": "not held in the catalogue for this activity"
+      }
+     },
+     "time_of_day": "00-24;07-21;18-21",
+     "time_of_day_note": null,
+     "day_shape_note": "a RAMP profile generated for this activity (productive use v2's shape table), not measured at a site"
+    },
+    "day_shape": null
+   },
+   {
+    "activity": "new_entrepreneurs",
+    "kind": "entrepreneurs",
+    "count": 13,
+    "name": "Household businesses run from home",
+    "appliances": "not held per business: each one draws the mean day of the small business types below, weighted by their shares",
+    "small_types": [
+     {
+      "share": 0.45,
+      "type": "retail_shop",
+      "name": "Retail shop",
+      "appliances": "chest freezer 150 W, 4 lamps 10 W, phone charging, radio",
+      "rated_kw": 0.35,
+      "daily_kwh": 2.2,
+      "daily_kwh_in_run": 0.379003,
+      "daily_kwh_note": "the type table's placeholder, scaled by block 4's calibration to AMDA's commercial consumption per user",
+      "time_of_day": "07-21",
+      "time_of_day_note": null,
+      "day_shape": [
+       0.0146,
+       0.0146,
+       0.0146,
+       0.0146,
+       0.0146,
+       0.0146,
+       0.0146,
+       0.0528,
+       0.0528,
+       0.0528,
+       0.0528,
+       0.0528,
+       0.0528,
+       0.0528,
+       0.0528,
+       0.0528,
+       0.0528,
+       0.0528,
+       0.0911,
+       0.0911,
+       0.0911,
+       0.0146,
+       0.0146,
+       0.0146
+      ],
+      "day_shape_note": null,
+      "source": "Efficiency for Access appliance data; RAMP productive-use archetypes",
+      "quality": "placeholder"
+     },
+     {
+      "share": 0.2,
+      "type": "phone_charging",
+      "name": "Phone charging and digital services",
+      "appliances": "20-port charging station, laptop, printer, router",
+      "rated_kw": 0.4,
+      "daily_kwh": 1.5,
+      "daily_kwh_in_run": 0.258411,
+      "daily_kwh_note": "the type table's placeholder, scaled by block 4's calibration to AMDA's commercial consumption per user",
+      "time_of_day": "07-20",
+      "time_of_day_note": null,
+      "day_shape": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0769,
+       0.0769,
+       0.0769,
+       0.0769,
+       0.0769,
+       0.0769,
+       0.0769,
+       0.0769,
+       0.0769,
+       0.0769,
+       0.0769,
+       0.0769,
+       0.0769,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "day_shape_note": null,
+      "source": "Efficiency for Access appliance data; Energy4Impact productive-use load studies",
+      "quality": "placeholder"
+     },
+     {
+      "share": 0.2,
+      "type": "tailoring",
+      "name": "Tailoring",
+      "appliances": "two electric sewing machines 100 W, iron 1 kW, lamps",
+      "rated_kw": 1.2,
+      "daily_kwh": 1.6,
+      "daily_kwh_in_run": 0.275638,
+      "daily_kwh_note": "the type table's placeholder, scaled by block 4's calibration to AMDA's commercial consumption per user",
+      "time_of_day": "08-18",
+      "time_of_day_note": null,
+      "day_shape": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.1,
+       0.1,
+       0.1,
+       0.1,
+       0.1,
+       0.1,
+       0.1,
+       0.1,
+       0.1,
+       0.1,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "day_shape_note": null,
+      "source": "Efficiency for Access appliance data; RAMP productive-use archetypes",
+      "quality": "placeholder"
+     },
+     {
+      "share": 0.15,
+      "type": "hair_salon",
+      "name": "Hair salon or barber",
+      "appliances": "clippers, hair dryer 1.2 kW, lamps, radio",
+      "rated_kw": 1.4,
+      "daily_kwh": 1.8,
+      "daily_kwh_in_run": 0.310093,
+      "daily_kwh_note": "the type table's placeholder, scaled by block 4's calibration to AMDA's commercial consumption per user",
+      "time_of_day": "08-19",
+      "time_of_day_note": null,
+      "day_shape": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0667,
+       0.0667,
+       0.0667,
+       0.0667,
+       0.0667,
+       0.0667,
+       0.0667,
+       0.1333,
+       0.1333,
+       0.1333,
+       0.1333,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "day_shape_note": null,
+      "source": "Efficiency for Access appliance data; RAMP productive-use archetypes",
+      "quality": "placeholder"
+     }
+    ],
+    "small_types_note": null,
+    "day_shape": null
+   }
+  ],
+  "note": null
+ }
+}

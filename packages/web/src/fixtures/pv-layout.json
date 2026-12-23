@@ -1,0 +1,1352 @@
+{
+ "status": "complete",
+ "code_version": "pv-siting/6",
+ "chosen": "Pexample1",
+ "candidates": [
+  {
+   "candidate_id": "Pexample1",
+   "fitted_kwp": 132.0,
+   "target_kwp": 125.0,
+   "fence_area_m2": 2040.0,
+   "fence_length_m": 188.0,
+   "flags": [],
+   "evidence": {
+    "minimum_hand_m": 6.5,
+    "wet_season_evidence_missing": false
+   },
+   "cost": {
+    "total_usd": 18425.0,
+    "site_works_usd": {
+     "access_track": 1200.0,
+     "canopy_area": 0.0,
+     "cropland_lease_pv": 25.0,
+     "earthworks": 3500.0,
+     "fence": 4700.0,
+     "flood_margin_penalty": 0.0,
+     "seasonal_water_allowance": 0,
+     "tree_crowns": 0
+    },
+    "breakdown_usd": {},
+    "connection": {
+     "voltage": "LV 0.4 kV",
+     "length_m": 420.0,
+     "route": "straight",
+     "target": {
+      "kind": "load_centre",
+      "point": {
+       "type": "Point",
+       "coordinates": [
+        34.73,
+        -23.06
+       ]
+      }
+     },
+     "water": {
+      "crosses": false
+     }
+    }
+   },
+   "polygon": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       34.732929,
+       -23.0577391
+      ],
+      [
+       34.7336124,
+       -23.0577391
+      ],
+      [
+       34.7336124,
+       -23.0573411
+      ],
+      [
+       34.732929,
+       -23.0573411
+      ],
+      [
+       34.732929,
+       -23.0577391
+      ]
+     ]
+    ]
+   },
+   "power_house": {
+    "type": "Point",
+    "coordinates": [
+     34.7330168,
+     -23.0574271
+    ]
+   },
+   "layout": {
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7329778,
+          -23.0576939
+         ],
+         [
+          34.7335636,
+          -23.0576939
+         ],
+         [
+          34.7335636,
+          -23.0573864
+         ],
+         [
+          34.7329778,
+          -23.0573864
+         ],
+         [
+          34.7329778,
+          -23.0576939
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "enclosure"
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7329973,
+          -23.0574497
+         ],
+         [
+          34.7330364,
+          -23.0574497
+         ],
+         [
+          34.7330364,
+          -23.0574045
+         ],
+         [
+          34.7329973,
+          -23.0574045
+         ],
+         [
+          34.7329973,
+          -23.0574497
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "power_house"
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7330071,
+          -23.0573864
+         ],
+         [
+          34.7330364,
+          -23.0573864
+         ],
+         [
+          34.7330364,
+          -23.0568347
+         ],
+         [
+          34.7330071,
+          -23.0568347
+         ],
+         [
+          34.7330071,
+          -23.0573864
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "access_track"
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7330657,
+          -23.0576758
+         ],
+         [
+          34.7332908,
+          -23.0576758
+         ],
+         [
+          34.7332908,
+          -23.0576354
+         ],
+         [
+          34.7330657,
+          -23.0576354
+         ],
+         [
+          34.7330657,
+          -23.0576758
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "pv_table",
+       "module_count": 40,
+       "power_kwp": 22.0,
+       "columns": 20,
+       "portrait_rows": 2,
+       "width_m": 23.06,
+       "depth_m": 4.459
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7333097,
+          -23.0576758
+         ],
+         [
+          34.7335349,
+          -23.0576758
+         ],
+         [
+          34.7335349,
+          -23.0576354
+         ],
+         [
+          34.7333097,
+          -23.0576354
+         ],
+         [
+          34.7333097,
+          -23.0576758
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "pv_table",
+       "module_count": 40,
+       "power_kwp": 22.0,
+       "columns": 20,
+       "portrait_rows": 2,
+       "width_m": 23.06,
+       "depth_m": 4.459
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7330657,
+          -23.0575944
+         ],
+         [
+          34.7332908,
+          -23.0575944
+         ],
+         [
+          34.7332908,
+          -23.057554
+         ],
+         [
+          34.7330657,
+          -23.057554
+         ],
+         [
+          34.7330657,
+          -23.0575944
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "pv_table",
+       "module_count": 40,
+       "power_kwp": 22.0,
+       "columns": 20,
+       "portrait_rows": 2,
+       "width_m": 23.06,
+       "depth_m": 4.459
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7333097,
+          -23.0575944
+         ],
+         [
+          34.7335349,
+          -23.0575944
+         ],
+         [
+          34.7335349,
+          -23.057554
+         ],
+         [
+          34.7333097,
+          -23.057554
+         ],
+         [
+          34.7333097,
+          -23.0575944
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "pv_table",
+       "module_count": 40,
+       "power_kwp": 22.0,
+       "columns": 20,
+       "portrait_rows": 2,
+       "width_m": 23.06,
+       "depth_m": 4.459
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7330657,
+          -23.057513
+         ],
+         [
+          34.7332908,
+          -23.057513
+         ],
+         [
+          34.7332908,
+          -23.0574727
+         ],
+         [
+          34.7330657,
+          -23.0574727
+         ],
+         [
+          34.7330657,
+          -23.057513
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "pv_table",
+       "module_count": 40,
+       "power_kwp": 22.0,
+       "columns": 20,
+       "portrait_rows": 2,
+       "width_m": 23.06,
+       "depth_m": 4.459
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7333097,
+          -23.057513
+         ],
+         [
+          34.7335349,
+          -23.057513
+         ],
+         [
+          34.7335349,
+          -23.0574727
+         ],
+         [
+          34.7333097,
+          -23.0574727
+         ],
+         [
+          34.7333097,
+          -23.057513
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "pv_table",
+       "module_count": 40,
+       "power_kwp": 22.0,
+       "columns": 20,
+       "portrait_rows": 2,
+       "width_m": 23.06,
+       "depth_m": 4.459
+      }
+     }
+    ]
+   },
+   "layout_provenance": {
+    "parameters": {
+     "module.width_m": {
+      "value": 1.134,
+      "unit": "m",
+      "tag": "D",
+      "note": "Explicit planning input; no universal sourced default."
+     },
+     "module.length_m": {
+      "value": 2.278,
+      "unit": "m",
+      "tag": "D",
+      "note": "Explicit planning input; no universal sourced default."
+     },
+     "module.power_kwp": {
+      "value": 0.55,
+      "unit": "kWp",
+      "tag": "D",
+      "note": "Explicit planning input; no universal sourced default."
+     },
+     "spacing.module_gap_m": {
+      "value": 0.02,
+      "unit": "m",
+      "tag": "D",
+      "note": "Explicit planning input; no universal sourced default."
+     }
+    }
+   }
+  },
+  {
+   "candidate_id": "Pexample2",
+   "fitted_kwp": 132.0,
+   "target_kwp": 125.0,
+   "fence_area_m2": 2040.0,
+   "fence_length_m": 188.0,
+   "flags": [],
+   "evidence": {
+    "minimum_hand_m": 6.5,
+    "wet_season_evidence_missing": false
+   },
+   "cost": {
+    "total_usd": 34125.0,
+    "site_works_usd": {
+     "access_track": 1200.0,
+     "canopy_area": 0.0,
+     "cropland_lease_pv": 25.0,
+     "earthworks": 4200.0,
+     "fence": 4700.0,
+     "flood_margin_penalty": 0.0,
+     "seasonal_water_allowance": 0,
+     "tree_crowns": 0
+    },
+    "breakdown_usd": {},
+    "connection": {
+     "voltage": "MV 11 kV with two transformer endpoints",
+     "length_m": 873.6,
+     "route": "straight",
+     "target": {
+      "kind": "load_centre",
+      "point": {
+       "type": "Point",
+       "coordinates": [
+        34.73,
+        -23.06
+       ]
+      }
+     },
+     "water": {
+      "crosses": false
+     }
+    }
+   },
+   "polygon": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       34.7231657,
+       -23.0554781
+      ],
+      [
+       34.7238492,
+       -23.0554781
+      ],
+      [
+       34.7238492,
+       -23.0550802
+      ],
+      [
+       34.7231657,
+       -23.0550802
+      ],
+      [
+       34.7231657,
+       -23.0554781
+      ]
+     ]
+    ]
+   },
+   "power_house": {
+    "type": "Point",
+    "coordinates": [
+     34.7232536,
+     -23.0551661
+    ]
+   },
+   "layout": {
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7232145,
+          -23.0554329
+         ],
+         [
+          34.7238003,
+          -23.0554329
+         ],
+         [
+          34.7238003,
+          -23.0551254
+         ],
+         [
+          34.7232145,
+          -23.0551254
+         ],
+         [
+          34.7232145,
+          -23.0554329
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "enclosure"
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7232341,
+          -23.0551887
+         ],
+         [
+          34.7232731,
+          -23.0551887
+         ],
+         [
+          34.7232731,
+          -23.0551435
+         ],
+         [
+          34.7232341,
+          -23.0551435
+         ],
+         [
+          34.7232341,
+          -23.0551887
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "power_house"
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7232438,
+          -23.0551254
+         ],
+         [
+          34.7232731,
+          -23.0551254
+         ],
+         [
+          34.7232731,
+          -23.0545738
+         ],
+         [
+          34.7232438,
+          -23.0545738
+         ],
+         [
+          34.7232438,
+          -23.0551254
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "access_track"
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7233024,
+          -23.0554148
+         ],
+         [
+          34.7235276,
+          -23.0554148
+         ],
+         [
+          34.7235276,
+          -23.0553745
+         ],
+         [
+          34.7233024,
+          -23.0553745
+         ],
+         [
+          34.7233024,
+          -23.0554148
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "pv_table",
+       "module_count": 40,
+       "power_kwp": 22.0,
+       "columns": 20,
+       "portrait_rows": 2,
+       "width_m": 23.06,
+       "depth_m": 4.459
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7235465,
+          -23.0554148
+         ],
+         [
+          34.7237716,
+          -23.0554148
+         ],
+         [
+          34.7237716,
+          -23.0553745
+         ],
+         [
+          34.7235465,
+          -23.0553745
+         ],
+         [
+          34.7235465,
+          -23.0554148
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "pv_table",
+       "module_count": 40,
+       "power_kwp": 22.0,
+       "columns": 20,
+       "portrait_rows": 2,
+       "width_m": 23.06,
+       "depth_m": 4.459
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7233024,
+          -23.0553334
+         ],
+         [
+          34.7235276,
+          -23.0553334
+         ],
+         [
+          34.7235276,
+          -23.0552931
+         ],
+         [
+          34.7233024,
+          -23.0552931
+         ],
+         [
+          34.7233024,
+          -23.0553334
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "pv_table",
+       "module_count": 40,
+       "power_kwp": 22.0,
+       "columns": 20,
+       "portrait_rows": 2,
+       "width_m": 23.06,
+       "depth_m": 4.459
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7235465,
+          -23.0553334
+         ],
+         [
+          34.7237716,
+          -23.0553334
+         ],
+         [
+          34.7237716,
+          -23.0552931
+         ],
+         [
+          34.7235465,
+          -23.0552931
+         ],
+         [
+          34.7235465,
+          -23.0553334
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "pv_table",
+       "module_count": 40,
+       "power_kwp": 22.0,
+       "columns": 20,
+       "portrait_rows": 2,
+       "width_m": 23.06,
+       "depth_m": 4.459
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7233024,
+          -23.055252
+         ],
+         [
+          34.7235276,
+          -23.055252
+         ],
+         [
+          34.7235276,
+          -23.0552117
+         ],
+         [
+          34.7233024,
+          -23.0552117
+         ],
+         [
+          34.7233024,
+          -23.055252
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "pv_table",
+       "module_count": 40,
+       "power_kwp": 22.0,
+       "columns": 20,
+       "portrait_rows": 2,
+       "width_m": 23.06,
+       "depth_m": 4.459
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7235465,
+          -23.055252
+         ],
+         [
+          34.7237716,
+          -23.055252
+         ],
+         [
+          34.7237716,
+          -23.0552117
+         ],
+         [
+          34.7235465,
+          -23.0552117
+         ],
+         [
+          34.7235465,
+          -23.055252
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "pv_table",
+       "module_count": 40,
+       "power_kwp": 22.0,
+       "columns": 20,
+       "portrait_rows": 2,
+       "width_m": 23.06,
+       "depth_m": 4.459
+      }
+     }
+    ]
+   },
+   "layout_provenance": {
+    "parameters": {
+     "module.width_m": {
+      "value": 1.134,
+      "unit": "m",
+      "tag": "D",
+      "note": "Explicit planning input; no universal sourced default."
+     },
+     "module.length_m": {
+      "value": 2.278,
+      "unit": "m",
+      "tag": "D",
+      "note": "Explicit planning input; no universal sourced default."
+     },
+     "module.power_kwp": {
+      "value": 0.55,
+      "unit": "kWp",
+      "tag": "D",
+      "note": "Explicit planning input; no universal sourced default."
+     },
+     "spacing.module_gap_m": {
+      "value": 0.02,
+      "unit": "m",
+      "tag": "D",
+      "note": "Explicit planning input; no universal sourced default."
+     }
+    }
+   }
+  },
+  {
+   "candidate_id": "Pexample3",
+   "fitted_kwp": 132.0,
+   "target_kwp": 125.0,
+   "fence_area_m2": 2040.0,
+   "fence_length_m": 188.0,
+   "flags": [],
+   "evidence": {
+    "minimum_hand_m": 6.5,
+    "wet_season_evidence_missing": false
+   },
+   "cost": {
+    "total_usd": 40825.0,
+    "site_works_usd": {
+     "access_track": 1200.0,
+     "canopy_area": 0.0,
+     "cropland_lease_pv": 25.0,
+     "earthworks": 3900.0,
+     "fence": 4700.0,
+     "flood_margin_penalty": 0.0,
+     "seasonal_water_allowance": 0,
+     "tree_crowns": 0
+    },
+    "breakdown_usd": {},
+    "connection": {
+     "voltage": "MV 11 kV with two transformer endpoints",
+     "length_m": 1188.4,
+     "route": "straight",
+     "target": {
+      "kind": "load_centre",
+      "point": {
+       "type": "Point",
+       "coordinates": [
+        34.73,
+        -23.06
+       ]
+      }
+     },
+     "water": {
+      "crosses": false
+     }
+    }
+   },
+   "polygon": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       34.7387869,
+       -23.067235
+      ],
+      [
+       34.7394703,
+       -23.067235
+      ],
+      [
+       34.7394703,
+       -23.0668371
+      ],
+      [
+       34.7387869,
+       -23.0668371
+      ],
+      [
+       34.7387869,
+       -23.067235
+      ]
+     ]
+    ]
+   },
+   "power_house": {
+    "type": "Point",
+    "coordinates": [
+     34.7388748,
+     -23.066923
+    ]
+   },
+   "layout": {
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7388357,
+          -23.0671898
+         ],
+         [
+          34.7394215,
+          -23.0671898
+         ],
+         [
+          34.7394215,
+          -23.0668823
+         ],
+         [
+          34.7388357,
+          -23.0668823
+         ],
+         [
+          34.7388357,
+          -23.0671898
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "enclosure"
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7388553,
+          -23.0669456
+         ],
+         [
+          34.7388943,
+          -23.0669456
+         ],
+         [
+          34.7388943,
+          -23.0669004
+         ],
+         [
+          34.7388553,
+          -23.0669004
+         ],
+         [
+          34.7388553,
+          -23.0669456
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "power_house"
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.738865,
+          -23.0668823
+         ],
+         [
+          34.7388943,
+          -23.0668823
+         ],
+         [
+          34.7388943,
+          -23.0663306
+         ],
+         [
+          34.738865,
+          -23.0663306
+         ],
+         [
+          34.738865,
+          -23.0668823
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "access_track"
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7389236,
+          -23.0671717
+         ],
+         [
+          34.7391487,
+          -23.0671717
+         ],
+         [
+          34.7391487,
+          -23.0671313
+         ],
+         [
+          34.7389236,
+          -23.0671313
+         ],
+         [
+          34.7389236,
+          -23.0671717
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "pv_table",
+       "module_count": 40,
+       "power_kwp": 22.0,
+       "columns": 20,
+       "portrait_rows": 2,
+       "width_m": 23.06,
+       "depth_m": 4.459
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7391677,
+          -23.0671717
+         ],
+         [
+          34.7393928,
+          -23.0671717
+         ],
+         [
+          34.7393928,
+          -23.0671313
+         ],
+         [
+          34.7391677,
+          -23.0671313
+         ],
+         [
+          34.7391677,
+          -23.0671717
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "pv_table",
+       "module_count": 40,
+       "power_kwp": 22.0,
+       "columns": 20,
+       "portrait_rows": 2,
+       "width_m": 23.06,
+       "depth_m": 4.459
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7389236,
+          -23.0670903
+         ],
+         [
+          34.7391487,
+          -23.0670903
+         ],
+         [
+          34.7391487,
+          -23.0670499
+         ],
+         [
+          34.7389236,
+          -23.0670499
+         ],
+         [
+          34.7389236,
+          -23.0670903
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "pv_table",
+       "module_count": 40,
+       "power_kwp": 22.0,
+       "columns": 20,
+       "portrait_rows": 2,
+       "width_m": 23.06,
+       "depth_m": 4.459
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7391677,
+          -23.0670903
+         ],
+         [
+          34.7393928,
+          -23.0670903
+         ],
+         [
+          34.7393928,
+          -23.0670499
+         ],
+         [
+          34.7391677,
+          -23.0670499
+         ],
+         [
+          34.7391677,
+          -23.0670903
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "pv_table",
+       "module_count": 40,
+       "power_kwp": 22.0,
+       "columns": 20,
+       "portrait_rows": 2,
+       "width_m": 23.06,
+       "depth_m": 4.459
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7389236,
+          -23.0670089
+         ],
+         [
+          34.7391487,
+          -23.0670089
+         ],
+         [
+          34.7391487,
+          -23.0669686
+         ],
+         [
+          34.7389236,
+          -23.0669686
+         ],
+         [
+          34.7389236,
+          -23.0670089
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "pv_table",
+       "module_count": 40,
+       "power_kwp": 22.0,
+       "columns": 20,
+       "portrait_rows": 2,
+       "width_m": 23.06,
+       "depth_m": 4.459
+      }
+     },
+     {
+      "type": "Feature",
+      "geometry": {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          34.7391677,
+          -23.0670089
+         ],
+         [
+          34.7393928,
+          -23.0670089
+         ],
+         [
+          34.7393928,
+          -23.0669686
+         ],
+         [
+          34.7391677,
+          -23.0669686
+         ],
+         [
+          34.7391677,
+          -23.0670089
+         ]
+        ]
+       ]
+      },
+      "properties": {
+       "role": "pv_table",
+       "module_count": 40,
+       "power_kwp": 22.0,
+       "columns": 20,
+       "portrait_rows": 2,
+       "width_m": 23.06,
+       "depth_m": 4.459
+      }
+     }
+    ]
+   },
+   "layout_provenance": {
+    "parameters": {
+     "module.width_m": {
+      "value": 1.134,
+      "unit": "m",
+      "tag": "D",
+      "note": "Explicit planning input; no universal sourced default."
+     },
+     "module.length_m": {
+      "value": 2.278,
+      "unit": "m",
+      "tag": "D",
+      "note": "Explicit planning input; no universal sourced default."
+     },
+     "module.power_kwp": {
+      "value": 0.55,
+      "unit": "kWp",
+      "tag": "D",
+      "note": "Explicit planning input; no universal sourced default."
+     },
+     "spacing.module_gap_m": {
+      "value": 0.02,
+      "unit": "m",
+      "tag": "D",
+      "note": "Explicit planning input; no universal sourced default."
+     }
+    }
+   }
+  }
+ ],
+ "field_checks": [
+  {
+   "id": "pv_waterlogging",
+   "question": "Confirm the plot does not waterlog in the rains",
+   "reasons": [
+    "wet season not observed"
+   ],
+   "alternative": "Pexample2",
+   "effect_usd": 15700.0,
+   "basis": "Cost of moving to the next separated fitted plot; not a probability of flooding",
+   "tag": "D"
+  }
+ ]
+}

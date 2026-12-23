@@ -1,0 +1,30 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 7,
+    "Line_Name": "Hoima feeder",
+    "Voltage": "33 kV",
+    "Status": "Under construction",
+    "Source": "REA",
+    "Operator": "UEDCL",
+    "U_District": "Hoima"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      31.3,
+      1.4
+     ],
+     [
+      31.4,
+      1.4
+     ]
+    ]
+   }
+  }
+ ]
+}

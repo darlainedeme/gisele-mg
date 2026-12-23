@@ -1,0 +1,189 @@
+/* The chart kit: one look for every chart. Okabe-Ito through the palette's variables; text in the
+   ink tokens, so light and dark read the same. */
+
+.ck {
+  position: relative;
+  margin: 0 0 12px;
+  min-width: 0;
+}
+.ck-title {
+  font-weight: 600;
+  font-size: 14px;
+  margin: 0 0 6px;
+  color: var(--ink);
+}
+.ck-compact { margin: 0; }
+.ck-compact .ck-foot { margin-top: 0; }
+.ck-compact .stack-axis { display: flex; justify-content: space-between; font-size: 11px; }
+.ck-svg {
+  display: block;
+  overflow: visible;
+  font-family: var(--body);
+  /* a chart keeps its shape as the panel widens (Wide, Full, or Narrow dragged to 720 px), so its
+     height has a ceiling: past it the drawing stays centred at its height, and a sub-page that
+     fits one screen at one width fits at the others */
+  max-height: 220px;
+}
+.ck-svg text {
+  font-size: 10.5px;
+  fill: var(--ink-2);
+}
+.ck-svg .ck-tick {
+  font-family: var(--mono);
+  font-size: 9.5px;
+  fill: var(--ink-3);
+}
+.ck-svg .ck-label {
+  font-size: 11px;
+  fill: var(--ink);
+}
+.ck-svg .ck-value {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  fill: var(--ink);
+}
+.ck-svg .ck-axis {
+  font-size: 10px;
+  fill: var(--ink-2);
+}
+.ck-svg .ck-total {
+  font-family: var(--display);
+  font-size: 22px;
+  font-weight: 600;
+  fill: var(--ink);
+}
+.ck-svg .ck-in {
+  font-size: 11px;
+  fill: #fff;
+  font-weight: 600;
+  pointer-events: none;
+}
+.ck-svg .ck-in-v {
+  font-weight: 400;
+}
+.ck-grid {
+  stroke: var(--line);
+  stroke-width: 1;
+}
+.ck-mark,
+.ck-ribbon,
+.ck-hover {
+  cursor: pointer;
+}
+.ck-mark:hover {
+  opacity: 0.85;
+}
+.ck-ribbon {
+  opacity: 0.35;
+}
+.ck-ribbon:hover {
+  opacity: 0.6;
+}
+.ck-hover:hover {
+  fill: var(--ink);
+  fill-opacity: 0.05;
+}
+.ck-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  font-size: 12px;
+  color: var(--ink-2);
+  margin-top: 4px;
+}
+.ck-sw-line {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 4px;
+}
+.ck-sw {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  margin-right: 5px;
+  vertical-align: -1px;
+}
+/* a hatched area's stripes, in the panel's colour so they read in both themes */
+.ck-hatch line {
+  stroke: var(--panel);
+  stroke-width: 2;
+}
+/* a hatched bar: dark stripes, so the hatch reads on a light colour too */
+.ck-bhatch line {
+  stroke: color-mix(in srgb, var(--ink) 45%, transparent);
+  stroke-width: 1.4;
+}
+.ck-foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--ink-2);
+  margin-top: 4px;
+}
+.ck-csv {
+  margin-left: auto;
+  color: var(--accent-ink);
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+}
+.ck-tip {
+  position: absolute;
+  z-index: 10;
+  transform: translate(-50%, calc(-100% - 10px));
+  max-width: 260px;
+  background: var(--ink);
+  color: var(--panel);
+  font-size: 12px;
+  line-height: 1.35;
+  padding: 5px 8px;
+  border-radius: 6px;
+  pointer-events: none;
+  white-space: normal;
+}
+.ck-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.ck-tile {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 8px 10px;
+  background: var(--panel);
+}
+.ck-tile .ck {
+  margin: 0;
+}
+.ck-tile .ck-title {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--ink-2);
+}
+.ck-tile-l {
+  font-size: 12px;
+  color: var(--ink-2);
+}
+.ck-tile-v {
+  font-family: var(--display);
+  font-size: 22px;
+  font-weight: 600;
+}
+.ck-tile .ck-foot {
+  font-size: 11px;
+}
+
+/* a stacked bar's key is one short line at desktop widths: its CSV link sits at that line's end,
+   so the chart takes one row less (Demand's Uptake fits one screen at 1440 with the tiers' scale).
+   Below 900 px the key can wrap, so the link keeps its own line. */
+@media (min-width: 900px) {
+  .ck-compact:has(.stackkey) .ck-foot { margin-top: -20px; }
+}

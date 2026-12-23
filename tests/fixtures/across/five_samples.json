@@ -1,0 +1,1101 @@
+{
+ "note": "Invented samples of 19 sites in each of five countries, and one that failed. No real place and no country result.",
+ "tables": [
+  {
+   "batch_id": "b_example_moz",
+   "plan": {
+    "iso3": "MOZ"
+   },
+   "rows": [
+    {
+     "n": 1,
+     "name": "MOZ sample site 1",
+     "status": "done",
+     "run_id": "r_moz_01",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 2636.42,
+     "connections_at_affordable@planner": 258.0,
+     "subsidy_at_affordable_usd@investor": 3390.88,
+     "connections_at_affordable@investor": 257.5
+    },
+    {
+     "n": 2,
+     "name": "MOZ sample site 2",
+     "status": "done",
+     "run_id": "r_moz_02",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": -623.3,
+     "connections_at_affordable@planner": 40.0,
+     "subsidy_at_affordable_usd@investor": -463.82,
+     "connections_at_affordable@investor": 39.5
+    },
+    {
+     "n": 3,
+     "name": "MOZ sample site 3",
+     "status": "done",
+     "run_id": "r_moz_03",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 1526.43,
+     "connections_at_affordable@planner": 35.5,
+     "subsidy_at_affordable_usd@investor": 1921.53,
+     "connections_at_affordable@investor": 35.0
+    },
+    {
+     "n": 4,
+     "name": "MOZ sample site 4",
+     "status": "done",
+     "run_id": "r_moz_04",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 2247.47,
+     "connections_at_affordable@planner": 78.5,
+     "subsidy_at_affordable_usd@investor": 2973.54,
+     "connections_at_affordable@investor": 78.5
+    },
+    {
+     "n": 5,
+     "name": "MOZ sample site 5",
+     "status": "done",
+     "run_id": "r_moz_05",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 1945.86,
+     "connections_at_affordable@planner": 36.5,
+     "subsidy_at_affordable_usd@investor": 2599.03,
+     "connections_at_affordable@investor": 36.5
+    },
+    {
+     "n": 6,
+     "name": "MOZ sample site 6",
+     "status": "done",
+     "run_id": "r_moz_06",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 1946.85,
+     "connections_at_affordable@planner": 77.5,
+     "subsidy_at_affordable_usd@investor": 2444.04,
+     "connections_at_affordable@investor": 77.5
+    },
+    {
+     "n": 7,
+     "name": "MOZ sample site 7",
+     "status": "done",
+     "run_id": "r_moz_07",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 2633.57,
+     "connections_at_affordable@planner": 158.5,
+     "subsidy_at_affordable_usd@investor": 3373.66,
+     "connections_at_affordable@investor": 158.5
+    },
+    {
+     "n": 8,
+     "name": "MOZ sample site 8",
+     "status": "done",
+     "run_id": "r_moz_08",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 4411.97,
+     "connections_at_affordable@planner": 87.0,
+     "subsidy_at_affordable_usd@investor": 5360.83,
+     "connections_at_affordable@investor": 87.0
+    },
+    {
+     "n": 9,
+     "name": "MOZ sample site 9",
+     "status": "done",
+     "run_id": "r_moz_09",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 2500.46,
+     "connections_at_affordable@planner": 82.5,
+     "subsidy_at_affordable_usd@investor": 3187.43,
+     "connections_at_affordable@investor": 82.0
+    },
+    {
+     "n": 10,
+     "name": "MOZ sample site 10",
+     "status": "done",
+     "run_id": "r_moz_10",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 567.91,
+     "connections_at_affordable@planner": 97.5,
+     "subsidy_at_affordable_usd@investor": 930.68,
+     "connections_at_affordable@investor": 97.5
+    },
+    {
+     "n": 11,
+     "name": "MOZ sample site 11",
+     "status": "done",
+     "run_id": "r_moz_11",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 1225.46,
+     "connections_at_affordable@planner": 187.0,
+     "subsidy_at_affordable_usd@investor": 1562.28,
+     "connections_at_affordable@investor": 187.0
+    },
+    {
+     "n": 12,
+     "name": "MOZ sample site 12",
+     "status": "done",
+     "run_id": "r_moz_12",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 2017.56,
+     "connections_at_affordable@planner": 350.5,
+     "subsidy_at_affordable_usd@investor": 2554.27,
+     "connections_at_affordable@investor": 350.0
+    },
+    {
+     "n": 13,
+     "name": "MOZ sample site 13",
+     "status": "done",
+     "run_id": "r_moz_13",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 1769.16,
+     "connections_at_affordable@planner": 250.5,
+     "subsidy_at_affordable_usd@investor": 2156.08,
+     "connections_at_affordable@investor": 250.5
+    },
+    {
+     "n": 14,
+     "name": "MOZ sample site 14",
+     "status": "done",
+     "run_id": "r_moz_14",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 1829.65,
+     "connections_at_affordable@planner": 67.0,
+     "subsidy_at_affordable_usd@investor": 2445.04,
+     "connections_at_affordable@investor": 67.0
+    },
+    {
+     "n": 15,
+     "name": "MOZ sample site 15",
+     "status": "done",
+     "run_id": "r_moz_15",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 21.2,
+     "connections_at_affordable@planner": 96.5,
+     "subsidy_at_affordable_usd@investor": 75.69,
+     "connections_at_affordable@investor": 96.0
+    },
+    {
+     "n": 16,
+     "name": "MOZ sample site 16",
+     "status": "done",
+     "run_id": "r_moz_16",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 1606.03,
+     "connections_at_affordable@planner": 247.0,
+     "subsidy_at_affordable_usd@investor": 2030.08,
+     "connections_at_affordable@investor": 247.0
+    },
+    {
+     "n": 17,
+     "name": "MOZ sample site 17",
+     "status": "done",
+     "run_id": "r_moz_17",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 2772.8,
+     "connections_at_affordable@planner": 76.5,
+     "subsidy_at_affordable_usd@investor": 3606.14,
+     "connections_at_affordable@investor": 76.0
+    },
+    {
+     "n": 18,
+     "name": "MOZ sample site 18",
+     "status": "done",
+     "run_id": "r_moz_18",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 1406.42,
+     "connections_at_affordable@planner": 36.0,
+     "subsidy_at_affordable_usd@investor": 1883.21,
+     "connections_at_affordable@investor": 35.5
+    },
+    {
+     "n": 19,
+     "name": "MOZ sample site 19",
+     "status": "done",
+     "run_id": "r_moz_19",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 190.23,
+     "connections_at_affordable@planner": 113.5,
+     "subsidy_at_affordable_usd@investor": 375.86,
+     "connections_at_affordable@investor": 113.5
+    },
+    {
+     "n": 20,
+     "name": "MOZ sample site 20",
+     "status": "failed",
+     "run_id": "r_moz_20",
+     "deliberate_failure": true,
+     "subsidy_at_affordable_usd@planner": null,
+     "subsidy_at_affordable_usd@investor": null,
+     "connections_at_affordable@planner": null,
+     "connections_at_affordable@investor": null
+    }
+   ]
+  },
+  {
+   "batch_id": "b_example_uga",
+   "plan": {
+    "iso3": "UGA"
+   },
+   "rows": [
+    {
+     "n": 1,
+     "name": "UGA sample site 1",
+     "status": "done",
+     "run_id": "r_uga_01",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 31.3,
+     "connections_at_affordable@planner": 349.5,
+     "subsidy_at_affordable_usd@investor": 151.13,
+     "connections_at_affordable@investor": 349.5
+    },
+    {
+     "n": 2,
+     "name": "UGA sample site 2",
+     "status": "done",
+     "run_id": "r_uga_02",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 265.47,
+     "connections_at_affordable@planner": 209.0,
+     "subsidy_at_affordable_usd@investor": 575.09,
+     "connections_at_affordable@investor": 209.0
+    },
+    {
+     "n": 3,
+     "name": "UGA sample site 3",
+     "status": "done",
+     "run_id": "r_uga_03",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 602.27,
+     "connections_at_affordable@planner": 164.0,
+     "subsidy_at_affordable_usd@investor": 888.94,
+     "connections_at_affordable@investor": 164.0
+    },
+    {
+     "n": 4,
+     "name": "UGA sample site 4",
+     "status": "done",
+     "run_id": "r_uga_04",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 423.7,
+     "connections_at_affordable@planner": 196.5,
+     "subsidy_at_affordable_usd@investor": 780.96,
+     "connections_at_affordable@investor": 196.5
+    },
+    {
+     "n": 5,
+     "name": "UGA sample site 5",
+     "status": "done",
+     "run_id": "r_uga_05",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 1001.36,
+     "connections_at_affordable@planner": 134.0,
+     "subsidy_at_affordable_usd@investor": 1246.59,
+     "connections_at_affordable@investor": 134.0
+    },
+    {
+     "n": 6,
+     "name": "UGA sample site 6",
+     "status": "done",
+     "run_id": "r_uga_06",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 337.54,
+     "connections_at_affordable@planner": 140.5,
+     "subsidy_at_affordable_usd@investor": 647.69,
+     "connections_at_affordable@investor": 140.5
+    },
+    {
+     "n": 7,
+     "name": "UGA sample site 7",
+     "status": "done",
+     "run_id": "r_uga_07",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 497.12,
+     "connections_at_affordable@planner": 297.5,
+     "subsidy_at_affordable_usd@investor": 829.24,
+     "connections_at_affordable@investor": 297.5
+    },
+    {
+     "n": 8,
+     "name": "UGA sample site 8",
+     "status": "done",
+     "run_id": "r_uga_08",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 680.14,
+     "connections_at_affordable@planner": 171.5,
+     "subsidy_at_affordable_usd@investor": 1110.84,
+     "connections_at_affordable@investor": 171.0
+    },
+    {
+     "n": 9,
+     "name": "UGA sample site 9",
+     "status": "done",
+     "run_id": "r_uga_09",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 196.41,
+     "connections_at_affordable@planner": 219.0,
+     "subsidy_at_affordable_usd@investor": 258.93,
+     "connections_at_affordable@investor": 218.5
+    },
+    {
+     "n": 10,
+     "name": "UGA sample site 10",
+     "status": "done",
+     "run_id": "r_uga_10",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 444.91,
+     "connections_at_affordable@planner": 234.5,
+     "subsidy_at_affordable_usd@investor": 693.99,
+     "connections_at_affordable@investor": 234.0
+    },
+    {
+     "n": 11,
+     "name": "UGA sample site 11",
+     "status": "done",
+     "run_id": "r_uga_11",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 867.43,
+     "connections_at_affordable@planner": 251.0,
+     "subsidy_at_affordable_usd@investor": 1241.25,
+     "connections_at_affordable@investor": 250.5
+    },
+    {
+     "n": 12,
+     "name": "UGA sample site 12",
+     "status": "done",
+     "run_id": "r_uga_12",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 744.58,
+     "connections_at_affordable@planner": 370.5,
+     "subsidy_at_affordable_usd@investor": 1156.25,
+     "connections_at_affordable@investor": 370.5
+    },
+    {
+     "n": 13,
+     "name": "UGA sample site 13",
+     "status": "done",
+     "run_id": "r_uga_13",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 370.18,
+     "connections_at_affordable@planner": 141.5,
+     "subsidy_at_affordable_usd@investor": 510.74,
+     "connections_at_affordable@investor": 141.5
+    },
+    {
+     "n": 14,
+     "name": "UGA sample site 14",
+     "status": "done",
+     "run_id": "r_uga_14",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 241.78,
+     "connections_at_affordable@planner": 423.5,
+     "subsidy_at_affordable_usd@investor": 514.63,
+     "connections_at_affordable@investor": 423.5
+    },
+    {
+     "n": 15,
+     "name": "UGA sample site 15",
+     "status": "done",
+     "run_id": "r_uga_15",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": -169.64,
+     "connections_at_affordable@planner": 1657.5,
+     "subsidy_at_affordable_usd@investor": -38.96,
+     "connections_at_affordable@investor": 1657.5
+    },
+    {
+     "n": 16,
+     "name": "UGA sample site 16",
+     "status": "done",
+     "run_id": "r_uga_16",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 740.02,
+     "connections_at_affordable@planner": 73.0,
+     "subsidy_at_affordable_usd@investor": 1186.91,
+     "connections_at_affordable@investor": 73.0
+    },
+    {
+     "n": 17,
+     "name": "UGA sample site 17",
+     "status": "done",
+     "run_id": "r_uga_17",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 234.98,
+     "connections_at_affordable@planner": 58.5,
+     "subsidy_at_affordable_usd@investor": 484.01,
+     "connections_at_affordable@investor": 58.5
+    },
+    {
+     "n": 18,
+     "name": "UGA sample site 18",
+     "status": "done",
+     "run_id": "r_uga_18",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 240.13,
+     "connections_at_affordable@planner": 207.0,
+     "subsidy_at_affordable_usd@investor": 582.49,
+     "connections_at_affordable@investor": 207.0
+    },
+    {
+     "n": 19,
+     "name": "UGA sample site 19",
+     "status": "done",
+     "run_id": "r_uga_19",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": -794.24,
+     "connections_at_affordable@planner": 99.0,
+     "subsidy_at_affordable_usd@investor": -878.95,
+     "connections_at_affordable@investor": 99.0
+    }
+   ]
+  },
+  {
+   "batch_id": "b_example_ken",
+   "plan": {
+    "iso3": "KEN"
+   },
+   "rows": [
+    {
+     "n": 1,
+     "name": "KEN sample site 1",
+     "status": "done",
+     "run_id": "r_ken_01",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 409.33,
+     "connections_at_affordable@planner": 112.5,
+     "subsidy_at_affordable_usd@investor": 568.42,
+     "connections_at_affordable@investor": 112.0
+    },
+    {
+     "n": 2,
+     "name": "KEN sample site 2",
+     "status": "done",
+     "run_id": "r_ken_02",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 364.64,
+     "connections_at_affordable@planner": 112.0,
+     "subsidy_at_affordable_usd@investor": 572.38,
+     "connections_at_affordable@investor": 112.0
+    },
+    {
+     "n": 3,
+     "name": "KEN sample site 3",
+     "status": "done",
+     "run_id": "r_ken_03",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 911.23,
+     "connections_at_affordable@planner": 238.0,
+     "subsidy_at_affordable_usd@investor": 1197.86,
+     "connections_at_affordable@investor": 238.0
+    },
+    {
+     "n": 4,
+     "name": "KEN sample site 4",
+     "status": "done",
+     "run_id": "r_ken_04",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 381.82,
+     "connections_at_affordable@planner": 147.5,
+     "subsidy_at_affordable_usd@investor": 640.83,
+     "connections_at_affordable@investor": 147.5
+    },
+    {
+     "n": 5,
+     "name": "KEN sample site 5",
+     "status": "done",
+     "run_id": "r_ken_05",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 673.48,
+     "connections_at_affordable@planner": 285.0,
+     "subsidy_at_affordable_usd@investor": 931.62,
+     "connections_at_affordable@investor": 285.0
+    },
+    {
+     "n": 6,
+     "name": "KEN sample site 6",
+     "status": "done",
+     "run_id": "r_ken_06",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 16.93,
+     "connections_at_affordable@planner": 62.5,
+     "subsidy_at_affordable_usd@investor": 173.88,
+     "connections_at_affordable@investor": 62.5
+    },
+    {
+     "n": 7,
+     "name": "KEN sample site 7",
+     "status": "done",
+     "run_id": "r_ken_07",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 647.26,
+     "connections_at_affordable@planner": 19.5,
+     "subsidy_at_affordable_usd@investor": 955.14,
+     "connections_at_affordable@investor": 19.0
+    },
+    {
+     "n": 8,
+     "name": "KEN sample site 8",
+     "status": "done",
+     "run_id": "r_ken_08",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 481.0,
+     "connections_at_affordable@planner": 145.5,
+     "subsidy_at_affordable_usd@investor": 842.62,
+     "connections_at_affordable@investor": 145.0
+    },
+    {
+     "n": 9,
+     "name": "KEN sample site 9",
+     "status": "done",
+     "run_id": "r_ken_09",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 523.04,
+     "connections_at_affordable@planner": 99.5,
+     "subsidy_at_affordable_usd@investor": 919.94,
+     "connections_at_affordable@investor": 99.5
+    },
+    {
+     "n": 10,
+     "name": "KEN sample site 10",
+     "status": "done",
+     "run_id": "r_ken_10",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 767.36,
+     "connections_at_affordable@planner": 45.0,
+     "subsidy_at_affordable_usd@investor": 985.36,
+     "connections_at_affordable@investor": 44.5
+    },
+    {
+     "n": 11,
+     "name": "KEN sample site 11",
+     "status": "done",
+     "run_id": "r_ken_11",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 55.4,
+     "connections_at_affordable@planner": 133.0,
+     "subsidy_at_affordable_usd@investor": 224.17,
+     "connections_at_affordable@investor": 133.0
+    },
+    {
+     "n": 12,
+     "name": "KEN sample site 12",
+     "status": "done",
+     "run_id": "r_ken_12",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 1394.93,
+     "connections_at_affordable@planner": 59.0,
+     "subsidy_at_affordable_usd@investor": 1828.4,
+     "connections_at_affordable@investor": 58.5
+    },
+    {
+     "n": 13,
+     "name": "KEN sample site 13",
+     "status": "done",
+     "run_id": "r_ken_13",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 457.49,
+     "connections_at_affordable@planner": 224.5,
+     "subsidy_at_affordable_usd@investor": 845.86,
+     "connections_at_affordable@investor": 224.5
+    },
+    {
+     "n": 14,
+     "name": "KEN sample site 14",
+     "status": "done",
+     "run_id": "r_ken_14",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 681.71,
+     "connections_at_affordable@planner": 32.5,
+     "subsidy_at_affordable_usd@investor": 983.15,
+     "connections_at_affordable@investor": 32.0
+    },
+    {
+     "n": 15,
+     "name": "KEN sample site 15",
+     "status": "done",
+     "run_id": "r_ken_15",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 51.03,
+     "connections_at_affordable@planner": 48.5,
+     "subsidy_at_affordable_usd@investor": 88.69,
+     "connections_at_affordable@investor": 48.5
+    },
+    {
+     "n": 16,
+     "name": "KEN sample site 16",
+     "status": "done",
+     "run_id": "r_ken_16",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 108.6,
+     "connections_at_affordable@planner": 63.5,
+     "subsidy_at_affordable_usd@investor": 315.75,
+     "connections_at_affordable@investor": 63.5
+    },
+    {
+     "n": 17,
+     "name": "KEN sample site 17",
+     "status": "done",
+     "run_id": "r_ken_17",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 392.64,
+     "connections_at_affordable@planner": 178.5,
+     "subsidy_at_affordable_usd@investor": 611.48,
+     "connections_at_affordable@investor": 178.5
+    },
+    {
+     "n": 18,
+     "name": "KEN sample site 18",
+     "status": "done",
+     "run_id": "r_ken_18",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 269.4,
+     "connections_at_affordable@planner": 204.0,
+     "subsidy_at_affordable_usd@investor": 610.19,
+     "connections_at_affordable@investor": 203.5
+    },
+    {
+     "n": 19,
+     "name": "KEN sample site 19",
+     "status": "done",
+     "run_id": "r_ken_19",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 217.47,
+     "connections_at_affordable@planner": 101.5,
+     "subsidy_at_affordable_usd@investor": 519.5,
+     "connections_at_affordable@investor": 101.5
+    }
+   ]
+  },
+  {
+   "batch_id": "b_example_rwa",
+   "plan": {
+    "iso3": "RWA"
+   },
+   "rows": [
+    {
+     "n": 1,
+     "name": "RWA sample site 1",
+     "status": "done",
+     "run_id": "r_rwa_01",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 717.2,
+     "connections_at_affordable@planner": 373.5,
+     "subsidy_at_affordable_usd@investor": 1092.94,
+     "connections_at_affordable@investor": 373.5
+    },
+    {
+     "n": 2,
+     "name": "RWA sample site 2",
+     "status": "done",
+     "run_id": "r_rwa_02",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 295.2,
+     "connections_at_affordable@planner": 608.5,
+     "subsidy_at_affordable_usd@investor": 592.84,
+     "connections_at_affordable@investor": 608.5
+    },
+    {
+     "n": 3,
+     "name": "RWA sample site 3",
+     "status": "done",
+     "run_id": "r_rwa_03",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 620.96,
+     "connections_at_affordable@planner": 52.5,
+     "subsidy_at_affordable_usd@investor": 918.9,
+     "connections_at_affordable@investor": 52.5
+    },
+    {
+     "n": 4,
+     "name": "RWA sample site 4",
+     "status": "done",
+     "run_id": "r_rwa_04",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 185.63,
+     "connections_at_affordable@planner": 547.0,
+     "subsidy_at_affordable_usd@investor": 256.35,
+     "connections_at_affordable@investor": 546.5
+    },
+    {
+     "n": 5,
+     "name": "RWA sample site 5",
+     "status": "done",
+     "run_id": "r_rwa_05",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 688.89,
+     "connections_at_affordable@planner": 17.0,
+     "subsidy_at_affordable_usd@investor": 1068.36,
+     "connections_at_affordable@investor": 16.5
+    },
+    {
+     "n": 6,
+     "name": "RWA sample site 6",
+     "status": "done",
+     "run_id": "r_rwa_06",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 417.78,
+     "connections_at_affordable@planner": 333.5,
+     "subsidy_at_affordable_usd@investor": 634.81,
+     "connections_at_affordable@investor": 333.5
+    },
+    {
+     "n": 7,
+     "name": "RWA sample site 7",
+     "status": "done",
+     "run_id": "r_rwa_07",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 568.62,
+     "connections_at_affordable@planner": 45.5,
+     "subsidy_at_affordable_usd@investor": 968.97,
+     "connections_at_affordable@investor": 45.0
+    },
+    {
+     "n": 8,
+     "name": "RWA sample site 8",
+     "status": "done",
+     "run_id": "r_rwa_08",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 598.39,
+     "connections_at_affordable@planner": 222.0,
+     "subsidy_at_affordable_usd@investor": 962.64,
+     "connections_at_affordable@investor": 222.0
+    },
+    {
+     "n": 9,
+     "name": "RWA sample site 9",
+     "status": "done",
+     "run_id": "r_rwa_09",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 695.33,
+     "connections_at_affordable@planner": 160.0,
+     "subsidy_at_affordable_usd@investor": 884.7,
+     "connections_at_affordable@investor": 160.0
+    },
+    {
+     "n": 10,
+     "name": "RWA sample site 10",
+     "status": "done",
+     "run_id": "r_rwa_10",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 384.2,
+     "connections_at_affordable@planner": 214.5,
+     "subsidy_at_affordable_usd@investor": 592.63,
+     "connections_at_affordable@investor": 214.0
+    },
+    {
+     "n": 11,
+     "name": "RWA sample site 11",
+     "status": "done",
+     "run_id": "r_rwa_11",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 454.94,
+     "connections_at_affordable@planner": 55.5,
+     "subsidy_at_affordable_usd@investor": 654.01,
+     "connections_at_affordable@investor": 55.0
+    },
+    {
+     "n": 12,
+     "name": "RWA sample site 12",
+     "status": "done",
+     "run_id": "r_rwa_12",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 149.77,
+     "connections_at_affordable@planner": 131.5,
+     "subsidy_at_affordable_usd@investor": 238.43,
+     "connections_at_affordable@investor": 131.5
+    },
+    {
+     "n": 13,
+     "name": "RWA sample site 13",
+     "status": "done",
+     "run_id": "r_rwa_13",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": -33.37,
+     "connections_at_affordable@planner": 36.5,
+     "subsidy_at_affordable_usd@investor": 121.59,
+     "connections_at_affordable@investor": 36.0
+    },
+    {
+     "n": 14,
+     "name": "RWA sample site 14",
+     "status": "done",
+     "run_id": "r_rwa_14",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 722.82,
+     "connections_at_affordable@planner": 146.5,
+     "subsidy_at_affordable_usd@investor": 1120.51,
+     "connections_at_affordable@investor": 146.5
+    },
+    {
+     "n": 15,
+     "name": "RWA sample site 15",
+     "status": "done",
+     "run_id": "r_rwa_15",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 605.04,
+     "connections_at_affordable@planner": 138.0,
+     "subsidy_at_affordable_usd@investor": 811.69,
+     "connections_at_affordable@investor": 138.0
+    },
+    {
+     "n": 16,
+     "name": "RWA sample site 16",
+     "status": "done",
+     "run_id": "r_rwa_16",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 559.58,
+     "connections_at_affordable@planner": 121.0,
+     "subsidy_at_affordable_usd@investor": 787.15,
+     "connections_at_affordable@investor": 120.5
+    },
+    {
+     "n": 17,
+     "name": "RWA sample site 17",
+     "status": "done",
+     "run_id": "r_rwa_17",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 562.78,
+     "connections_at_affordable@planner": 173.0,
+     "subsidy_at_affordable_usd@investor": 730.28,
+     "connections_at_affordable@investor": 172.5
+    },
+    {
+     "n": 18,
+     "name": "RWA sample site 18",
+     "status": "done",
+     "run_id": "r_rwa_18",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": -230.14,
+     "connections_at_affordable@planner": 121.0,
+     "subsidy_at_affordable_usd@investor": -226.05,
+     "connections_at_affordable@investor": 120.5
+    },
+    {
+     "n": 19,
+     "name": "RWA sample site 19",
+     "status": "done",
+     "run_id": "r_rwa_19",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 699.42,
+     "connections_at_affordable@planner": 87.5,
+     "subsidy_at_affordable_usd@investor": 1131.66,
+     "connections_at_affordable@investor": 87.0
+    }
+   ]
+  },
+  {
+   "batch_id": "b_example_nga",
+   "plan": {
+    "iso3": "NGA"
+   },
+   "rows": [
+    {
+     "n": 1,
+     "name": "NGA sample site 1",
+     "status": "done",
+     "run_id": "r_nga_01",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": -295.7,
+     "connections_at_affordable@planner": 132.5,
+     "subsidy_at_affordable_usd@investor": -100.81,
+     "connections_at_affordable@investor": 132.5
+    },
+    {
+     "n": 2,
+     "name": "NGA sample site 2",
+     "status": "done",
+     "run_id": "r_nga_02",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": -613.11,
+     "connections_at_affordable@planner": 74.5,
+     "subsidy_at_affordable_usd@investor": -618.1,
+     "connections_at_affordable@investor": 74.5
+    },
+    {
+     "n": 3,
+     "name": "NGA sample site 3",
+     "status": "done",
+     "run_id": "r_nga_03",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": -413.54,
+     "connections_at_affordable@planner": 73.5,
+     "subsidy_at_affordable_usd@investor": -299.47,
+     "connections_at_affordable@investor": 73.5
+    },
+    {
+     "n": 4,
+     "name": "NGA sample site 4",
+     "status": "done",
+     "run_id": "r_nga_04",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 175.53,
+     "connections_at_affordable@planner": 142.5,
+     "subsidy_at_affordable_usd@investor": 391.15,
+     "connections_at_affordable@investor": 142.0
+    },
+    {
+     "n": 5,
+     "name": "NGA sample site 5",
+     "status": "done",
+     "run_id": "r_nga_05",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 529.01,
+     "connections_at_affordable@planner": 59.0,
+     "subsidy_at_affordable_usd@investor": 752.4,
+     "connections_at_affordable@investor": 59.0
+    },
+    {
+     "n": 6,
+     "name": "NGA sample site 6",
+     "status": "done",
+     "run_id": "r_nga_06",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": -433.17,
+     "connections_at_affordable@planner": 92.5,
+     "subsidy_at_affordable_usd@investor": -326.35,
+     "connections_at_affordable@investor": 92.5
+    },
+    {
+     "n": 7,
+     "name": "NGA sample site 7",
+     "status": "done",
+     "run_id": "r_nga_07",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 111.11,
+     "connections_at_affordable@planner": 85.5,
+     "subsidy_at_affordable_usd@investor": 173.27,
+     "connections_at_affordable@investor": 85.5
+    },
+    {
+     "n": 8,
+     "name": "NGA sample site 8",
+     "status": "done",
+     "run_id": "r_nga_08",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 529.38,
+     "connections_at_affordable@planner": 349.0,
+     "subsidy_at_affordable_usd@investor": 809.83,
+     "connections_at_affordable@investor": 349.0
+    },
+    {
+     "n": 9,
+     "name": "NGA sample site 9",
+     "status": "done",
+     "run_id": "r_nga_09",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": -234.47,
+     "connections_at_affordable@planner": 93.5,
+     "subsidy_at_affordable_usd@investor": -126.39,
+     "connections_at_affordable@investor": 93.5
+    },
+    {
+     "n": 10,
+     "name": "NGA sample site 10",
+     "status": "done",
+     "run_id": "r_nga_10",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 206.25,
+     "connections_at_affordable@planner": 56.5,
+     "subsidy_at_affordable_usd@investor": 356.0,
+     "connections_at_affordable@investor": 56.5
+    },
+    {
+     "n": 11,
+     "name": "NGA sample site 11",
+     "status": "done",
+     "run_id": "r_nga_11",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": -1336.81,
+     "connections_at_affordable@planner": 296.0,
+     "subsidy_at_affordable_usd@investor": -1551.16,
+     "connections_at_affordable@investor": 295.5
+    },
+    {
+     "n": 12,
+     "name": "NGA sample site 12",
+     "status": "done",
+     "run_id": "r_nga_12",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 63.04,
+     "connections_at_affordable@planner": 86.5,
+     "subsidy_at_affordable_usd@investor": 162.83,
+     "connections_at_affordable@investor": 86.5
+    },
+    {
+     "n": 13,
+     "name": "NGA sample site 13",
+     "status": "done",
+     "run_id": "r_nga_13",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": -964.34,
+     "connections_at_affordable@planner": 181.0,
+     "subsidy_at_affordable_usd@investor": -939.33,
+     "connections_at_affordable@investor": 180.5
+    },
+    {
+     "n": 14,
+     "name": "NGA sample site 14",
+     "status": "done",
+     "run_id": "r_nga_14",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": -891.76,
+     "connections_at_affordable@planner": 82.5,
+     "subsidy_at_affordable_usd@investor": -970.83,
+     "connections_at_affordable@investor": 82.0
+    },
+    {
+     "n": 15,
+     "name": "NGA sample site 15",
+     "status": "done",
+     "run_id": "r_nga_15",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": -111.61,
+     "connections_at_affordable@planner": 212.5,
+     "subsidy_at_affordable_usd@investor": 56.5,
+     "connections_at_affordable@investor": 212.0
+    },
+    {
+     "n": 16,
+     "name": "NGA sample site 16",
+     "status": "done",
+     "run_id": "r_nga_16",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": -5.14,
+     "connections_at_affordable@planner": 118.0,
+     "subsidy_at_affordable_usd@investor": 167.39,
+     "connections_at_affordable@investor": 117.5
+    },
+    {
+     "n": 17,
+     "name": "NGA sample site 17",
+     "status": "done",
+     "run_id": "r_nga_17",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": -226.76,
+     "connections_at_affordable@planner": 589.5,
+     "subsidy_at_affordable_usd@investor": -27.22,
+     "connections_at_affordable@investor": 589.5
+    },
+    {
+     "n": 18,
+     "name": "NGA sample site 18",
+     "status": "done",
+     "run_id": "r_nga_18",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": -509.66,
+     "connections_at_affordable@planner": 115.5,
+     "subsidy_at_affordable_usd@investor": -520.07,
+     "connections_at_affordable@investor": 115.5
+    },
+    {
+     "n": 19,
+     "name": "NGA sample site 19",
+     "status": "done",
+     "run_id": "r_nga_19",
+     "deliberate_failure": false,
+     "subsidy_at_affordable_usd@planner": 716.26,
+     "connections_at_affordable@planner": 109.0,
+     "subsidy_at_affordable_usd@investor": 933.97,
+     "connections_at_affordable@investor": 108.5
+    }
+   ]
+  }
+ ]
+}

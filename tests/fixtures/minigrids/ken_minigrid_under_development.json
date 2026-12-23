@@ -1,0 +1,32 @@
+{
+ "displayFieldName": "",
+ "geometryType": "esriGeometryPoint",
+ "spatialReference": {
+  "wkid": 32737,
+  "latestWkid": 32737
+ },
+ "fields": [
+  {
+   "name": "Name",
+   "type": "esriFieldTypeString"
+  }
+ ],
+ "features": [
+  {
+   "attributes": {
+    "FID": 0,
+    "Name": "Kerio",
+    "DataSource": "NRECA",
+    "Status": "Potential",
+    "County": "Turkana",
+    "Remarks": "Under Development",
+    "Pot_Cust": 132,
+    "Comments": "Part of REA tender for 10 MG design studies"
+   },
+   "geometry": {
+    "x": 172853.457,
+    "y": 10332243.444
+   }
+  }
+ ]
+}

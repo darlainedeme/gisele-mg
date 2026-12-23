@@ -1,0 +1,2421 @@
+{
+ "gate": {
+  "hydro": {
+   "basis": "a case beside the run's sizing, never its sizing: blocks 8 and 9, the headline and the verdict read the run without hydro (an unconfirmed scheme, a priced subtotal, or no scheme that beats no hydro)",
+   "candidates": [
+    {
+     "abstraction_tested": true,
+     "confirmed": false,
+     "design_flow_m3s": 0.094386,
+     "design_source": "user",
+     "efficiency": 0.6,
+     "gross_head_m": 40.0,
+     "head_source": "user",
+     "label": "UNCONFIRMED: passes every test",
+     "natural_label": "the user's flow",
+     "natural_source": "user",
+     "rating_kw": 20.0,
+     "rating_kw_beside": {
+      "0.44": 14.67,
+      "0.67": 22.33
+     },
+     "reach_id": 11300001,
+     "reason": "delivered dry-power gate failure: 4.00 kW of dry-season power reaches the power house after the tie, under the 5 kW a batch reach needs, so it is not admitted",
+     "shadow_outcome": null,
+     "share": 0.2,
+     "share_looser": 0.33,
+     "status": "gate_failed",
+     "take_exceeds_allowance": false
+    }
+   ],
+   "chosen": null,
+   "chosen_label": "no hydro",
+   "licensing": {
+    "band": "1.001 to 10 MW",
+    "capacity_basis": "the branch's installed generating capacity, AC: PV inverters, the scheme's rating and any genset, wind or biomass sized, the battery inverter left out",
+    "capacity_kw": 1123.395,
+    "flag": "establishment and operation licences",
+    "jurisdiction": "MOZ",
+    "law": "Decree 93/2021, arts. 6 and 7; Diploma 68/2023, art. 6; Decree 31/2026, art. 3",
+    "note": "a flag, never a limit: the sizing and the dispatch never read it",
+    "operating_mode": "an isolated mini-grid supplying consumers (D: the mode every off-grid run sizes)",
+    "reason": "establishment and operation licences",
+    "review": false,
+    "source": "the licensing screen by country, provisional"
+   },
+   "no_hydro": {
+    "from": "the run sized again with no hydro (the sizes and the energy)",
+    "npc_usd": 2410238.63,
+    "sizes": {
+     "battery_inverter_kw": 291.92,
+     "battery_kwh_usable": 1414.109,
+     "genset_kw": 204.0,
+     "pv_kwp": 1103.274
+    }
+   },
+   "run_sizing": null,
+   "status": "computed",
+   "totals": {
+    "basis": "the run as it is held, or no hydro, with unconfirmed schemes only where eligible: complete bills only, a priced subtotal never in a total",
+    "note": "the verdict reads the total without unconfirmed hydro",
+    "with_unconfirmed_npc_usd": 2410238.63,
+    "without_unconfirmed_npc_usd": 2410238.63
+   }
+  }
+ },
+ "layout": {
+  "hydro": {
+   "basis": "a case beside the run's sizing, never its sizing: blocks 8 and 9, the headline and the verdict read the run without hydro (an unconfirmed scheme, a priced subtotal, or no scheme that beats no hydro)",
+   "candidates": [
+    {
+     "abstraction_tested": true,
+     "access_sensitivity": {
+      "beats_no_hydro": true,
+      "central": "access covered: shared or existing access, or works in another package",
+      "complete": true,
+      "conditional": [
+       "layout unconfirmed: the D all-pressure-pipe scenario, the pressure pipe along the head stretch's whole length with no canal; a comparison on it is conditional"
+      ],
+      "eligible": true,
+      "note": "a D sensitivity, outside the central access quantity: the powerhouse's straight distance to the outline taken as new track at the installed D rate, conditional on its being new construction, its whole charged length incremental; no overlap with existing access is known, so none is removed",
+      "npc_usd": 2234060.27,
+      "status": "computed",
+      "track_m": 400.0,
+      "track_npc_usd": 8045.99
+     },
+     "beats_no_hydro": true,
+     "bill": {
+      "access": "covered",
+      "access_label": "access covered: shared or existing access, or works in another package",
+      "conditional": [
+       "layout unconfirmed: the D all-pressure-pipe scenario, the pressure pipe along the head stretch's whole length with no canal; a comparison on it is conditional"
+      ],
+      "diameter_mm": 219.2,
+      "installed_usd": 152860.71,
+      "layout": "all_pressure_pipe",
+      "layout_label": "layout unconfirmed: the D all-pressure-pipe scenario, the pressure pipe along the head stretch's whole length with no canal; a comparison on it is conditional",
+      "lines": [
+       {
+        "base_usd": 8000.0,
+        "installed_usd": 8000.0,
+        "item": "intake",
+        "label": "intake, forebay and tailrace",
+        "labour_usd": 0.0,
+        "life_years": 35.0,
+        "markup_eligible": true,
+        "om_usd_year": 40.0,
+        "quantity": 1.0,
+        "rate_usd": 8000.0,
+        "unit": "scheme"
+       },
+       {
+        "base_usd": 0.0,
+        "installed_usd": 0.0,
+        "item": "canal",
+        "label": "canal",
+        "labour_usd": 0.0,
+        "life_years": 35.0,
+        "markup_eligible": true,
+        "om_usd_year": 0.0,
+        "quantity": 0.0,
+        "rate_usd": 100.0,
+        "unit": "m"
+       },
+       {
+        "base_usd": 0.0,
+        "installed_usd": 0.0,
+        "item": "headrace",
+        "label": "gravity headrace, ordinary low-pressure HDPE (the D reference class)",
+        "labour_usd": 0.0,
+        "life_years": 25.0,
+        "markup_eligible": true,
+        "om_usd_year": 0.0,
+        "quantity": 0.0,
+        "rate_usd": 75.0,
+        "unit": "m"
+       },
+       {
+        "base_usd": 3000.0,
+        "installed_usd": 3360.0,
+        "item": "powerhouse",
+        "label": "powerhouse",
+        "labour_usd": 360.0,
+        "life_years": 35.0,
+        "markup_eligible": true,
+        "om_usd_year": 16.8,
+        "quantity": 12.0,
+        "rate_usd": 250.0,
+        "unit": "m2"
+       },
+       {
+        "base_usd": 40000.0,
+        "installed_usd": 44800.0,
+        "item": "turbine",
+        "label": "turbine, generator and controls",
+        "labour_usd": 4800.0,
+        "life_years": 15.0,
+        "markup_eligible": true,
+        "om_usd_year": 896.0,
+        "quantity": 20.0,
+        "rate_usd": 2000.0,
+        "unit": "kW"
+       },
+       {
+        "base_usd": 96140.71,
+        "installed_usd": 96140.71,
+        "item": "penstock",
+        "label": "penstock, fittings and supports",
+        "labour_usd": 0.0,
+        "life_years": 25.0,
+        "markup_eligible": true,
+        "om_usd_year": 961.41,
+        "quantity": 300.0,
+        "rate_usd": 320.469,
+        "unit": "m"
+       },
+       {
+        "base_usd": 500.0,
+        "installed_usd": 560.0,
+        "item": "board",
+        "label": "local electrical board",
+        "labour_usd": 60.0,
+        "life_years": 10.0,
+        "markup_eligible": true,
+        "om_usd_year": 11.2,
+        "quantity": 1.0,
+        "rate_usd": 500.0,
+        "unit": "scheme"
+       },
+       {
+        "base_usd": 0.0,
+        "installed_usd": 0.0,
+        "item": "track",
+        "label": "new access track to the powerhouse, an incremental spur",
+        "labour_usd": 0.0,
+        "life_years": 25.0,
+        "markup_eligible": false,
+        "note": "access covered: shared or existing access, or works in another package",
+        "om_usd_year": 0.0,
+        "quantity": 0.0,
+        "rate_usd": 19088.0,
+        "unit": "km"
+       }
+      ],
+      "markup": 1.21,
+      "markup_basis": "block 6's soft-cost markup without its installation share, on the lines priced before soft costs only (never the installed track): the installed rates and the 12% already hold the installation (D)",
+      "npc_usd": 202530.55,
+      "om_usd_year": 1925.41,
+      "pressure_bar": 4.9,
+      "priced_subtotal": false,
+      "proxies": [
+       "the design pressure, 4.9 bar, is the scheme's gross head with a 25% surge allowance: the gross head stands in for the greatest static head along the pressure pipe (D)"
+      ],
+      "source": "the hydro cost model, a provisional installed cost estimate, USD 2025",
+      "tag": "D",
+      "unpriced": []
+     },
+     "complete": true,
+     "confirmed": true,
+     "design_flow_m3s": 0.094386,
+     "design_source": "user",
+     "dry": {
+      "basis": "the gate's dry-season power at the terminals (the 95% exceedance on the guarded head) carried through the tie: the tie's transfer is the same each interval and rises with what is sent, so the 95% exceedance after the tie is the tie applied to the one before",
+      "centre": {
+       "delivered_kw": 18.0,
+       "passes": true,
+       "share": 0.2,
+       "status": "computed",
+       "terminals_kw": 18.0
+      },
+      "gate_kw": 5.0,
+      "looser": {
+       "delivered_kw": 20.0,
+       "passes": true,
+       "role": "a sensitivity",
+       "share": 0.33,
+       "status": "computed",
+       "terminals_kw": 20.0
+      }
+     },
+     "efficiency": 0.6,
+     "eligible": true,
+     "energy_kwh": {
+      "genset": 77607.723,
+      "hydro_available": 175200.0,
+      "hydro_spilled": 15288.563,
+      "hydro_used": 159911.437,
+      "pv_used": 1055508.659,
+      "unserved": 0.0
+     },
+     "gross_head_m": 40.0,
+     "half_bill": {
+      "beats_no_hydro": true,
+      "bill_factor": 0.5,
+      "complete": true,
+      "conditional": [
+       "layout unconfirmed: the D all-pressure-pipe scenario, the pressure pipe along the head stretch's whole length with no canal; a comparison on it is conditional"
+      ],
+      "eligible": true,
+      "note": "every line of the hydro bill and the dedicated tie halved, on the same layout (Naubise's 2.49x high fail); shared assets and fixed fees stay outside; the scheme is held, so the plant around it is the centre's",
+      "npc_usd": 2124749.0
+     },
+     "head_source": "user",
+     "label": "the reach the user confirmed",
+     "lcoe_usd_kwh": 0.240001,
+     "licensing": {
+      "band": "1.001 to 10 MW",
+      "capacity_basis": "the branch's installed generating capacity, AC: PV inverters, the scheme's rating and any genset, wind or biomass sized, the battery inverter left out",
+      "capacity_kw": 1010.363,
+      "flag": "establishment and operation licences",
+      "jurisdiction": "MOZ",
+      "law": "Decree 93/2021, arts. 6 and 7; Diploma 68/2023, art. 6; Decree 31/2026, art. 3",
+      "note": "a flag, never a limit: the sizing and the dispatch never read it",
+      "operating_mode": "an isolated mini-grid supplying consumers (D: the mode every off-grid run sizes)",
+      "reason": "establishment and operation licences",
+      "review": false,
+      "source": "the licensing screen by country, provisional"
+     },
+     "looser": {
+      "note": "reported beside: the gate, the choice and the verdict read the centre share",
+      "own_design": {
+       "note": "the user's design take is the design at both shares",
+       "status": "same_design"
+      },
+      "replay": {
+       "beats_no_hydro": true,
+       "complete": true,
+       "conditional": [
+        "layout unconfirmed: the D all-pressure-pipe scenario, the pressure pipe along the head stretch's whole length with no canal; a comparison on it is conditional"
+       ],
+       "eligible": true,
+       "energy_kwh": {
+        "genset": 77607.723,
+        "hydro_available": 175200.0,
+        "hydro_spilled": 15288.563,
+        "hydro_used": 159911.437,
+        "pv_used": 1055508.659,
+        "unserved": 0.0
+       },
+       "note": "the same design and rating replayed at the looser share",
+       "npc_usd": 2226014.28,
+       "sizes": {
+        "battery_inverter_kw": 234.183,
+        "battery_kwh_usable": 1146.95,
+        "genset_kw": 180.0,
+        "hydro_kw": 20.0,
+        "pv_kwp": 972.436
+       },
+       "solve_s": 6.356,
+       "status": "computed"
+      },
+      "shadow_outcome": null,
+      "share": 0.33
+     },
+     "natural_label": "the user's flow",
+     "natural_source": "user",
+     "npc_usd": 2226014.28,
+     "plant_npc_usd": 2226014.28,
+     "profile": "each day's available power held over its 24 hours (D): RiverATLAS's lowest month gives one flat day all year",
+     "rating_kw": 20.0,
+     "rating_kw_beside": {
+      "0.44": 14.67,
+      "0.67": 22.33
+     },
+     "reach_id": 11300001,
+     "shadow_outcome": null,
+     "share": 0.2,
+     "share_looser": 0.33,
+     "sizes": {
+      "battery_inverter_kw": 234.183,
+      "battery_kwh_usable": 1146.95,
+      "genset_kw": 180.0,
+      "hydro_kw": 20.0,
+      "pv_kwp": 972.436
+     },
+     "solve_s": 6.525,
+     "status": "computed",
+     "take_exceeds_allowance": false,
+     "tie_line": {
+      "basis": "straight-line distance from the scheme's powerhouse to the mini-grid power house, the whole length including any stretch inside the outline: schematic, an estimate and not a routed design",
+      "block6_capex_usd": 0.0,
+      "bus": {
+       "lat": -15.0,
+       "lon": 35.0,
+       "note": "the mini-grid power house block 5 proposed, frozen as the receiving bus",
+       "source": "block 5's first plot"
+      },
+      "capex_usd": 0.0,
+      "conductor": "ABC 4x16",
+      "current_a": 32.075,
+      "delivery": {
+       "binding": "ampacity",
+       "duty_kw": 20.0,
+       "loss_basis": "the conductor's three-phase I squared R loss at each interval's sent power, on its resistance at 20 C (the network's cable table) over the tie's straight length, at the 0.90 power factor (D); the two transformers' losses on an MV tie are not modelled",
+       "lost_kwh_year": 0.0,
+       "rating_delivered_kw": 20.0,
+       "received_kwh_year": 175200.0,
+       "send_limit_kw": 46.765,
+       "sent_kwh_year": 175200.0
+      },
+      "drop_basis": "a line-only voltage-drop margin, D, until the route's own headroom is known",
+      "drop_pct": 0.0,
+      "electrics": {
+       "binding": "ampacity",
+       "conductor": "ABC 4x16",
+       "limit_basis": "the most restrictive approved duty: the conductor's ampacity, the 5% voltage-drop margin at its length, and on an MV tie each end's rating at the 80% loading allowance",
+       "limits_kw": {
+        "ampacity": 46.765
+       },
+       "power_factor": 0.9,
+       "r_ohm": 0.0,
+       "send_limit_kw": 46.765372,
+       "volts": 400.0
+      },
+      "endpoint": "the powerhouse end is the scheme's local board, priced once in the bill, and the tie ends at the mini-grid power house's bus, where the network starts: the tie prices its cable, poles and transformers only, each charged once",
+      "failed": [],
+      "hardware_usd": 0.0,
+      "installed_total_rows": [],
+      "installed_total_usd": 0.0,
+      "kind": "LV",
+      "kva": 22.222,
+      "length_m": 0.0,
+      "npc_basis": "the hardware (cable, poles, transformers) with block 6's soft-cost markup and a line row priced as a sourced installed total without it, as block 8 prices it; the cable's life and the network's O&M share (the catalogue's life_cable and om_network rows)",
+      "npc_usd": 0.0,
+      "poles": 0,
+      "power_kw": 20.0,
+      "powerhouse": {
+       "lat": -15.0,
+       "lon": 35.0
+      },
+      "rows": [
+       "lv_abc_4x16",
+       "pole_wood_9m",
+       "pole_hardware"
+      ],
+      "state": "passed",
+      "transformers": 0,
+      "volts": 400.0
+     },
+     "tie_npc_usd": 0.0
+    }
+   ],
+   "chosen": 11300001,
+   "chosen_label": "the reach the user confirmed",
+   "licensing": {
+    "band": "1.001 to 10 MW",
+    "capacity_basis": "the branch's installed generating capacity, AC: PV inverters, the scheme's rating and any genset, wind or biomass sized, the battery inverter left out",
+    "capacity_kw": 1123.395,
+    "flag": "establishment and operation licences",
+    "jurisdiction": "MOZ",
+    "law": "Decree 93/2021, arts. 6 and 7; Diploma 68/2023, art. 6; Decree 31/2026, art. 3",
+    "note": "a flag, never a limit: the sizing and the dispatch never read it",
+    "operating_mode": "an isolated mini-grid supplying consumers (D: the mode every off-grid run sizes)",
+    "reason": "establishment and operation licences",
+    "review": false,
+    "source": "the licensing screen by country, provisional"
+   },
+   "no_hydro": {
+    "from": "the run sized again with no hydro (the sizes and the energy)",
+    "npc_usd": 2410238.63,
+    "sizes": {
+     "battery_inverter_kw": 291.92,
+     "battery_kwh_usable": 1414.109,
+     "genset_kw": 204.0,
+     "pv_kwp": 1103.274
+    }
+   },
+   "run_sizing": null,
+   "run_sizing_beside": 11300001,
+   "run_sizing_note": "the scheme's layout is not supplied: reach and flow confirmation alone don't fix its pressure-pipe or gravity scope, so the D layout's comparison stays beside the run until the layout's lengths are entered",
+   "status": "computed",
+   "totals": {
+    "basis": "the run as it is held, or no hydro, with unconfirmed schemes only where eligible: complete bills only, a priced subtotal never in a total",
+    "note": "the verdict reads the total without unconfirmed hydro",
+    "with_unconfirmed_npc_usd": 2410238.63,
+    "without_unconfirmed_npc_usd": 2410238.63
+   }
+  }
+ },
+ "none": {
+  "hydro": {
+   "licensing": {
+    "band": "up to and including 2 MW",
+    "capacity_basis": "the branch's installed generating capacity, AC: PV inverters, the scheme's rating and any genset, wind or biomass sized, the battery inverter left out",
+    "capacity_kw": 1035.277,
+    "flag": "apply for ERA's certificate of exemption (the generation, distribution and sale licences)",
+    "jurisdiction": "UGA",
+    "law": "Electricity (Isolated Grid Systems) Regulations 2020, S.I. 138, regs. 2 to 4 and 6 to 8; Electricity Act Cap. 157, sections 51 and 123",
+    "note": "a flag, never a limit: the sizing and the dispatch never read it",
+    "operating_mode": "an isolated mini-grid supplying consumers (D: the mode every off-grid run sizes)",
+    "reason": "apply for ERA's certificate of exemption (the generation, distribution and sale licences)",
+    "review": false,
+    "source": "the licensing screen by country, provisional"
+   },
+   "note": "no reach confirmed",
+   "status": "no_scheme"
+  }
+ },
+ "remote": {
+  "hydro": {
+   "basis": "the run's sizing: the scheme the user confirmed, chosen on complete cost against no hydro with a complete bill, a supplied layout and a tie to the power house evaluated and passed, held at its rating while the rest of the plant is sized around it; blocks 8 and 9, the headline and the verdict read it",
+   "candidates": [
+    {
+     "abstraction_tested": true,
+     "access_sensitivity": {
+      "beats_no_hydro": true,
+      "central": "access covered: shared or existing access, or works in another package",
+      "complete": true,
+      "conditional": [],
+      "eligible": true,
+      "note": "a D sensitivity, outside the central access quantity: the powerhouse's straight distance to the outline taken as new track at the installed D rate, conditional on its being new construction, its whole charged length incremental; no overlap with existing access is known, so none is removed",
+      "npc_usd": 2274241.94,
+      "status": "computed",
+      "track_m": 400.0,
+      "track_npc_usd": 8045.99
+     },
+     "beats_no_hydro": true,
+     "bill": {
+      "access": "covered",
+      "access_label": "access covered: shared or existing access, or works in another package",
+      "conditional": [],
+      "diameter_mm": 219.2,
+      "installed_usd": 152860.71,
+      "layout": "supplied",
+      "layout_label": "the supplied layout: the user's pressure pipe, canal and gravity headrace",
+      "lines": [
+       {
+        "base_usd": 8000.0,
+        "installed_usd": 8000.0,
+        "item": "intake",
+        "label": "intake, forebay and tailrace",
+        "labour_usd": 0.0,
+        "life_years": 35.0,
+        "markup_eligible": true,
+        "om_usd_year": 40.0,
+        "quantity": 1.0,
+        "rate_usd": 8000.0,
+        "unit": "scheme"
+       },
+       {
+        "base_usd": 0.0,
+        "installed_usd": 0.0,
+        "item": "canal",
+        "label": "canal",
+        "labour_usd": 0.0,
+        "life_years": 35.0,
+        "markup_eligible": true,
+        "om_usd_year": 0.0,
+        "quantity": 0.0,
+        "rate_usd": 100.0,
+        "unit": "m"
+       },
+       {
+        "base_usd": 0.0,
+        "installed_usd": 0.0,
+        "item": "headrace",
+        "label": "gravity headrace, ordinary low-pressure HDPE (the D reference class)",
+        "labour_usd": 0.0,
+        "life_years": 25.0,
+        "markup_eligible": true,
+        "om_usd_year": 0.0,
+        "quantity": 0.0,
+        "rate_usd": 75.0,
+        "unit": "m"
+       },
+       {
+        "base_usd": 3000.0,
+        "installed_usd": 3360.0,
+        "item": "powerhouse",
+        "label": "powerhouse",
+        "labour_usd": 360.0,
+        "life_years": 35.0,
+        "markup_eligible": true,
+        "om_usd_year": 16.8,
+        "quantity": 12.0,
+        "rate_usd": 250.0,
+        "unit": "m2"
+       },
+       {
+        "base_usd": 40000.0,
+        "installed_usd": 44800.0,
+        "item": "turbine",
+        "label": "turbine, generator and controls",
+        "labour_usd": 4800.0,
+        "life_years": 15.0,
+        "markup_eligible": true,
+        "om_usd_year": 896.0,
+        "quantity": 20.0,
+        "rate_usd": 2000.0,
+        "unit": "kW"
+       },
+       {
+        "base_usd": 96140.71,
+        "installed_usd": 96140.71,
+        "item": "penstock",
+        "label": "penstock, fittings and supports",
+        "labour_usd": 0.0,
+        "life_years": 25.0,
+        "markup_eligible": true,
+        "om_usd_year": 961.41,
+        "quantity": 300.0,
+        "rate_usd": 320.469,
+        "unit": "m"
+       },
+       {
+        "base_usd": 500.0,
+        "installed_usd": 560.0,
+        "item": "board",
+        "label": "local electrical board",
+        "labour_usd": 60.0,
+        "life_years": 10.0,
+        "markup_eligible": true,
+        "om_usd_year": 11.2,
+        "quantity": 1.0,
+        "rate_usd": 500.0,
+        "unit": "scheme"
+       },
+       {
+        "base_usd": 0.0,
+        "installed_usd": 0.0,
+        "item": "track",
+        "label": "new access track to the powerhouse, an incremental spur",
+        "labour_usd": 0.0,
+        "life_years": 25.0,
+        "markup_eligible": false,
+        "note": "access covered: shared or existing access, or works in another package",
+        "om_usd_year": 0.0,
+        "quantity": 0.0,
+        "rate_usd": 19088.0,
+        "unit": "km"
+       }
+      ],
+      "markup": 1.21,
+      "markup_basis": "block 6's soft-cost markup without its installation share, on the lines priced before soft costs only (never the installed track): the installed rates and the 12% already hold the installation (D)",
+      "npc_usd": 202530.55,
+      "om_usd_year": 1925.41,
+      "pressure_bar": 4.9,
+      "priced_subtotal": false,
+      "proxies": [
+       "the design pressure, 4.9 bar, is the scheme's gross head with a 25% surge allowance: the gross head stands in for the greatest static head along the pressure pipe (D)"
+      ],
+      "source": "the hydro cost model, a provisional installed cost estimate, USD 2025",
+      "tag": "D",
+      "unpriced": []
+     },
+     "complete": true,
+     "confirmed": true,
+     "design_flow_m3s": 0.094386,
+     "design_source": "user",
+     "dry": {
+      "basis": "the gate's dry-season power at the terminals (the 95% exceedance on the guarded head) carried through the tie: the tie's transfer is the same each interval and rises with what is sent, so the 95% exceedance after the tie is the tie applied to the one before",
+      "centre": {
+       "delivered_kw": 17.132,
+       "passes": true,
+       "share": 0.2,
+       "status": "computed",
+       "terminals_kw": 18.0
+      },
+      "gate_kw": 5.0,
+      "looser": {
+       "delivered_kw": 18.928,
+       "passes": true,
+       "role": "a sensitivity",
+       "share": 0.33,
+       "status": "computed",
+       "terminals_kw": 20.0
+      }
+     },
+     "efficiency": 0.6,
+     "eligible": true,
+     "energy_kwh": {
+      "genset": 78259.359,
+      "hydro_available": 165812.741,
+      "hydro_spilled": 14503.555,
+      "hydro_used": 151309.185,
+      "pv_used": 1063921.616,
+      "unserved": 0.0
+     },
+     "gross_head_m": 40.0,
+     "half_bill": {
+      "beats_no_hydro": true,
+      "bill_factor": 0.5,
+      "complete": true,
+      "conditional": [],
+      "eligible": true,
+      "note": "every line of the hydro bill and the dedicated tie halved, on the same layout (Naubise's 2.49x high fail); shared assets and fixed fees stay outside; the scheme is held, so the plant around it is the centre's",
+      "npc_usd": 2161151.46
+     },
+     "head_source": "user",
+     "label": "the reach the user confirmed",
+     "lcoe_usd_kwh": 0.244334,
+     "licensing": {
+      "band": "1.001 to 10 MW",
+      "capacity_basis": "the branch's installed generating capacity, AC: PV inverters, the scheme's rating and any genset, wind or biomass sized, the battery inverter left out",
+      "capacity_kw": 1041.621,
+      "flag": "establishment and operation licences",
+      "jurisdiction": "MOZ",
+      "law": "Decree 93/2021, arts. 6 and 7; Diploma 68/2023, art. 6; Decree 31/2026, art. 3",
+      "note": "a flag, never a limit: the sizing and the dispatch never read it",
+      "operating_mode": "an isolated mini-grid supplying consumers (D: the mode every off-grid run sizes)",
+      "reason": "establishment and operation licences",
+      "review": false,
+      "source": "the licensing screen by country, provisional"
+     },
+     "looser": {
+      "note": "reported beside: the gate, the choice and the verdict read the centre share",
+      "own_design": {
+       "note": "the user's design take is the design at both shares",
+       "status": "same_design"
+      },
+      "replay": {
+       "beats_no_hydro": true,
+       "complete": true,
+       "conditional": [],
+       "eligible": true,
+       "energy_kwh": {
+        "genset": 78259.359,
+        "hydro_available": 165812.741,
+        "hydro_spilled": 14503.555,
+        "hydro_used": 151309.185,
+        "pv_used": 1063921.616,
+        "unserved": 0.0
+       },
+       "note": "the same design and rating replayed at the looser share",
+       "npc_usd": 2266195.95,
+       "sizes": {
+        "battery_inverter_kw": 236.961,
+        "battery_kwh_usable": 1161.18,
+        "genset_kw": 204.0,
+        "hydro_kw": 20.0,
+        "pv_kwp": 981.145
+       },
+       "solve_s": 4.762,
+       "status": "computed"
+      },
+      "shadow_outcome": null,
+      "share": 0.33
+     },
+     "natural_label": "the user's flow",
+     "natural_source": "user",
+     "npc_usd": 2266195.95,
+     "plant_npc_usd": 2258637.52,
+     "profile": "each day's available power held over its 24 hours (D): RiverATLAS's lowest month gives one flat day all year",
+     "rating_kw": 20.0,
+     "rating_kw_beside": {
+      "0.44": 14.67,
+      "0.67": 22.33
+     },
+     "reach_id": 11300001,
+     "shadow_outcome": null,
+     "share": 0.2,
+     "share_looser": 0.33,
+     "sizes": {
+      "battery_inverter_kw": 236.961,
+      "battery_kwh_usable": 1161.18,
+      "genset_kw": 204.0,
+      "hydro_kw": 20.0,
+      "pv_kwp": 981.145
+     },
+     "solve_s": 4.695,
+     "status": "computed",
+     "take_exceeds_allowance": false,
+     "tie_line": {
+      "basis": "straight-line distance from the scheme's powerhouse to the mini-grid power house, the whole length including any stretch inside the outline: schematic, an estimate and not a routed design",
+      "block6_capex_usd": 6783.0,
+      "bus": {
+       "lat": -15.0,
+       "lon": 35.0,
+       "note": "the mini-grid power house block 5 proposed, frozen as the receiving bus",
+       "source": "block 5's first plot"
+      },
+      "capex_usd": 5100.0,
+      "conductor": "ABC 4x35",
+      "current_a": 32.075,
+      "delivery": {
+       "binding": "voltage_drop",
+       "duty_kw": 20.0,
+       "loss_basis": "the conductor's three-phase I squared R loss at each interval's sent power, on its resistance at 20 C (the network's cable table) over the tie's straight length, at the 0.90 power factor (D); the two transformers' losses on an MV tie are not modelled",
+       "lost_kwh_year": 9387.3,
+       "rating_delivered_kw": 18.928,
+       "received_kwh_year": 165812.7,
+       "send_limit_kw": 21.824,
+       "sent_kwh_year": 175200.0
+      },
+      "drop_basis": "a line-only voltage-drop margin, D, until the route's own headroom is known",
+      "drop_pct": 4.582,
+      "electrics": {
+       "binding": "voltage_drop",
+       "conductor": "ABC 4x35",
+       "limit_basis": "the most restrictive approved duty: the conductor's ampacity, the 5% voltage-drop margin at its length, and on an MV tie each end's rating at the 80% loading allowance",
+       "limits_kw": {
+        "ampacity": 86.048,
+        "voltage_drop": 21.824
+       },
+       "power_factor": 0.9,
+       "r_ohm": 0.3472,
+       "send_limit_kw": 21.823764,
+       "volts": 400.0
+      },
+      "endpoint": "the powerhouse end is the scheme's local board, priced once in the bill, and the tie ends at the mini-grid power house's bus, where the network starts: the tie prices its cable, poles and transformers only, each charged once",
+      "failed": [
+       {
+        "conductor": "ABC 4x16",
+        "drop_pct": 9.79,
+        "fails": "voltage drop"
+       }
+      ],
+      "hardware_usd": 5100.0,
+      "installed_total_rows": [],
+      "installed_total_usd": 0.0,
+      "kind": "LV",
+      "kva": 22.222,
+      "length_m": 400.0,
+      "npc_basis": "the hardware (cable, poles, transformers) with block 6's soft-cost markup and a line row priced as a sourced installed total without it, as block 8 prices it; the cable's life and the network's O&M share (the catalogue's life_cable and om_network rows)",
+      "npc_usd": 7558.43,
+      "poles": 10,
+      "power_kw": 20.0,
+      "powerhouse": {
+       "lat": -15.0,
+       "lon": 35.003724
+      },
+      "rows": [
+       "lv_abc_4x35",
+       "pole_wood_9m",
+       "pole_hardware"
+      ],
+      "state": "passed",
+      "transformers": 0,
+      "volts": 400.0
+     },
+     "tie_npc_usd": 7558.43
+    }
+   ],
+   "chosen": 11300001,
+   "chosen_label": "the reach the user confirmed",
+   "cost_basis": "the choice is on block 6's basis, the bill at block 6's markup and the tie line's NPC; block 8 then prices the same lines with its own duty, VAT and soft costs, so a close comparison is provisional until both branches are fully costed",
+   "licensing": {
+    "band": "1.001 to 10 MW",
+    "capacity_basis": "the branch's installed generating capacity, AC: PV inverters, the scheme's rating and any genset, wind or biomass sized, the battery inverter left out",
+    "capacity_kw": 1041.621,
+    "flag": "establishment and operation licences",
+    "jurisdiction": "MOZ",
+    "law": "Decree 93/2021, arts. 6 and 7; Diploma 68/2023, art. 6; Decree 31/2026, art. 3",
+    "note": "a flag, never a limit: the sizing and the dispatch never read it",
+    "operating_mode": "an isolated mini-grid supplying consumers (D: the mode every off-grid run sizes)",
+    "reason": "establishment and operation licences",
+    "review": false,
+    "source": "the licensing screen by country, provisional"
+   },
+   "no_hydro": {
+    "from": "the run sized again with no hydro (the sizes and the energy)",
+    "npc_usd": 2410238.63,
+    "sizes": {
+     "battery_inverter_kw": 291.92,
+     "battery_kwh_usable": 1414.109,
+     "genset_kw": 204.0,
+     "pv_kwp": 1103.274
+    }
+   },
+   "run": {
+    "abstraction_tested": true,
+    "basis": "the run's sizing: the scheme the user confirmed, chosen on complete cost against no hydro with a complete bill, a supplied layout and a tie to the power house evaluated and passed, held at its rating while the rest of the plant is sized around it; blocks 8 and 9, the headline and the verdict read it",
+    "bill": {
+     "access": "covered",
+     "access_label": "access covered: shared or existing access, or works in another package",
+     "conditional": [],
+     "diameter_mm": 219.2,
+     "installed_usd": 152860.71,
+     "layout": "supplied",
+     "layout_label": "the supplied layout: the user's pressure pipe, canal and gravity headrace",
+     "lines": [
+      {
+       "base_usd": 8000.0,
+       "installed_usd": 8000.0,
+       "item": "intake",
+       "label": "intake, forebay and tailrace",
+       "labour_usd": 0.0,
+       "life_years": 35.0,
+       "markup_eligible": true,
+       "om_usd_year": 40.0,
+       "quantity": 1.0,
+       "rate_usd": 8000.0,
+       "unit": "scheme"
+      },
+      {
+       "base_usd": 0.0,
+       "installed_usd": 0.0,
+       "item": "canal",
+       "label": "canal",
+       "labour_usd": 0.0,
+       "life_years": 35.0,
+       "markup_eligible": true,
+       "om_usd_year": 0.0,
+       "quantity": 0.0,
+       "rate_usd": 100.0,
+       "unit": "m"
+      },
+      {
+       "base_usd": 0.0,
+       "installed_usd": 0.0,
+       "item": "headrace",
+       "label": "gravity headrace, ordinary low-pressure HDPE (the D reference class)",
+       "labour_usd": 0.0,
+       "life_years": 25.0,
+       "markup_eligible": true,
+       "om_usd_year": 0.0,
+       "quantity": 0.0,
+       "rate_usd": 75.0,
+       "unit": "m"
+      },
+      {
+       "base_usd": 3000.0,
+       "installed_usd": 3360.0,
+       "item": "powerhouse",
+       "label": "powerhouse",
+       "labour_usd": 360.0,
+       "life_years": 35.0,
+       "markup_eligible": true,
+       "om_usd_year": 16.8,
+       "quantity": 12.0,
+       "rate_usd": 250.0,
+       "unit": "m2"
+      },
+      {
+       "base_usd": 40000.0,
+       "installed_usd": 44800.0,
+       "item": "turbine",
+       "label": "turbine, generator and controls",
+       "labour_usd": 4800.0,
+       "life_years": 15.0,
+       "markup_eligible": true,
+       "om_usd_year": 896.0,
+       "quantity": 20.0,
+       "rate_usd": 2000.0,
+       "unit": "kW"
+      },
+      {
+       "base_usd": 96140.71,
+       "installed_usd": 96140.71,
+       "item": "penstock",
+       "label": "penstock, fittings and supports",
+       "labour_usd": 0.0,
+       "life_years": 25.0,
+       "markup_eligible": true,
+       "om_usd_year": 961.41,
+       "quantity": 300.0,
+       "rate_usd": 320.469,
+       "unit": "m"
+      },
+      {
+       "base_usd": 500.0,
+       "installed_usd": 560.0,
+       "item": "board",
+       "label": "local electrical board",
+       "labour_usd": 60.0,
+       "life_years": 10.0,
+       "markup_eligible": true,
+       "om_usd_year": 11.2,
+       "quantity": 1.0,
+       "rate_usd": 500.0,
+       "unit": "scheme"
+      },
+      {
+       "base_usd": 0.0,
+       "installed_usd": 0.0,
+       "item": "track",
+       "label": "new access track to the powerhouse, an incremental spur",
+       "labour_usd": 0.0,
+       "life_years": 25.0,
+       "markup_eligible": false,
+       "note": "access covered: shared or existing access, or works in another package",
+       "om_usd_year": 0.0,
+       "quantity": 0.0,
+       "rate_usd": 19088.0,
+       "unit": "km"
+      }
+     ],
+     "markup": 1.21,
+     "markup_basis": "block 6's soft-cost markup without its installation share, on the lines priced before soft costs only (never the installed track): the installed rates and the 12% already hold the installation (D)",
+     "npc_usd": 202530.55,
+     "om_usd_year": 1925.41,
+     "pressure_bar": 4.9,
+     "priced_subtotal": false,
+     "proxies": [
+      "the design pressure, 4.9 bar, is the scheme's gross head with a 25% surge allowance: the gross head stands in for the greatest static head along the pressure pipe (D)"
+     ],
+     "source": "the hydro cost model, a provisional installed cost estimate, USD 2025",
+     "tag": "D",
+     "unpriced": []
+    },
+    "bill_npc_usd": 202530.55,
+    "column_npc_usd": 210088.98,
+    "design_flow_m3s": 0.094386,
+    "dry": {
+     "basis": "the gate's dry-season power at the terminals (the 95% exceedance on the guarded head) carried through the tie: the tie's transfer is the same each interval and rises with what is sent, so the 95% exceedance after the tie is the tie applied to the one before",
+     "centre": {
+      "delivered_kw": 17.132,
+      "passes": true,
+      "share": 0.2,
+      "status": "computed",
+      "terminals_kw": 18.0
+     },
+     "gate_kw": 5.0,
+     "looser": {
+      "delivered_kw": 18.928,
+      "passes": true,
+      "role": "a sensitivity",
+      "share": 0.33,
+      "status": "computed",
+      "terminals_kw": 20.0
+     }
+    },
+    "gross_head_m": 40.0,
+    "label": "the reach the user confirmed",
+    "natural_label": "the user's flow",
+    "rating_kw": 20.0,
+    "reach_id": 11300001,
+    "tie_line": {
+     "basis": "straight-line distance from the scheme's powerhouse to the mini-grid power house, the whole length including any stretch inside the outline: schematic, an estimate and not a routed design",
+     "block6_capex_usd": 6783.0,
+     "bus": {
+      "lat": -15.0,
+      "lon": 35.0,
+      "note": "the mini-grid power house block 5 proposed, frozen as the receiving bus",
+      "source": "block 5's first plot"
+     },
+     "capex_usd": 5100.0,
+     "conductor": "ABC 4x35",
+     "current_a": 32.075,
+     "delivery": {
+      "binding": "voltage_drop",
+      "duty_kw": 20.0,
+      "loss_basis": "the conductor's three-phase I squared R loss at each interval's sent power, on its resistance at 20 C (the network's cable table) over the tie's straight length, at the 0.90 power factor (D); the two transformers' losses on an MV tie are not modelled",
+      "lost_kwh_year": 9387.3,
+      "rating_delivered_kw": 18.928,
+      "received_kwh_year": 165812.7,
+      "send_limit_kw": 21.824,
+      "sent_kwh_year": 175200.0
+     },
+     "drop_basis": "a line-only voltage-drop margin, D, until the route's own headroom is known",
+     "drop_pct": 4.582,
+     "electrics": {
+      "binding": "voltage_drop",
+      "conductor": "ABC 4x35",
+      "limit_basis": "the most restrictive approved duty: the conductor's ampacity, the 5% voltage-drop margin at its length, and on an MV tie each end's rating at the 80% loading allowance",
+      "limits_kw": {
+       "ampacity": 86.048,
+       "voltage_drop": 21.824
+      },
+      "power_factor": 0.9,
+      "r_ohm": 0.3472,
+      "send_limit_kw": 21.823764,
+      "volts": 400.0
+     },
+     "endpoint": "the powerhouse end is the scheme's local board, priced once in the bill, and the tie ends at the mini-grid power house's bus, where the network starts: the tie prices its cable, poles and transformers only, each charged once",
+     "failed": [
+      {
+       "conductor": "ABC 4x16",
+       "drop_pct": 9.79,
+       "fails": "voltage drop"
+      }
+     ],
+     "hardware_usd": 5100.0,
+     "installed_total_rows": [],
+     "installed_total_usd": 0.0,
+     "kind": "LV",
+     "kva": 22.222,
+     "length_m": 400.0,
+     "npc_basis": "the hardware (cable, poles, transformers) with block 6's soft-cost markup and a line row priced as a sourced installed total without it, as block 8 prices it; the cable's life and the network's O&M share (the catalogue's life_cable and om_network rows)",
+     "npc_usd": 7558.43,
+     "poles": 10,
+     "power_kw": 20.0,
+     "powerhouse": {
+      "lat": -15.0,
+      "lon": 35.003724
+     },
+     "rows": [
+      "lv_abc_4x35",
+      "pole_wood_9m",
+      "pole_hardware"
+     ],
+     "state": "passed",
+     "transformers": 0,
+     "volts": 400.0
+    },
+    "tie_npc_usd": 7558.43
+   },
+   "run_sizing": 11300001,
+   "status": "computed",
+   "totals": {
+    "basis": "the run as it is held, or no hydro, with unconfirmed schemes only where eligible: complete bills only, a priced subtotal never in a total",
+    "note": "the verdict reads the total without unconfirmed hydro",
+    "with_unconfirmed_npc_usd": 2266195.95,
+    "without_unconfirmed_npc_usd": 2266195.95
+   }
+  }
+ },
+ "run": {
+  "hydro": {
+   "basis": "the run's sizing: the scheme the user confirmed, chosen on complete cost against no hydro with a complete bill, a supplied layout and a tie to the power house evaluated and passed, held at its rating while the rest of the plant is sized around it; blocks 8 and 9, the headline and the verdict read it",
+   "candidates": [
+    {
+     "abstraction_tested": true,
+     "access_sensitivity": {
+      "beats_no_hydro": true,
+      "central": "access covered: shared or existing access, or works in another package",
+      "complete": true,
+      "conditional": [],
+      "eligible": true,
+      "note": "a D sensitivity, outside the central access quantity: the powerhouse's straight distance to the outline taken as new track at the installed D rate, conditional on its being new construction, its whole charged length incremental; no overlap with existing access is known, so none is removed",
+      "npc_usd": 2234060.27,
+      "status": "computed",
+      "track_m": 400.0,
+      "track_npc_usd": 8045.99
+     },
+     "beats_no_hydro": true,
+     "bill": {
+      "access": "covered",
+      "access_label": "access covered: shared or existing access, or works in another package",
+      "conditional": [],
+      "diameter_mm": 219.2,
+      "installed_usd": 152860.71,
+      "layout": "supplied",
+      "layout_label": "the supplied layout: the user's pressure pipe, canal and gravity headrace",
+      "lines": [
+       {
+        "base_usd": 8000.0,
+        "installed_usd": 8000.0,
+        "item": "intake",
+        "label": "intake, forebay and tailrace",
+        "labour_usd": 0.0,
+        "life_years": 35.0,
+        "markup_eligible": true,
+        "om_usd_year": 40.0,
+        "quantity": 1.0,
+        "rate_usd": 8000.0,
+        "unit": "scheme"
+       },
+       {
+        "base_usd": 0.0,
+        "installed_usd": 0.0,
+        "item": "canal",
+        "label": "canal",
+        "labour_usd": 0.0,
+        "life_years": 35.0,
+        "markup_eligible": true,
+        "om_usd_year": 0.0,
+        "quantity": 0.0,
+        "rate_usd": 100.0,
+        "unit": "m"
+       },
+       {
+        "base_usd": 0.0,
+        "installed_usd": 0.0,
+        "item": "headrace",
+        "label": "gravity headrace, ordinary low-pressure HDPE (the D reference class)",
+        "labour_usd": 0.0,
+        "life_years": 25.0,
+        "markup_eligible": true,
+        "om_usd_year": 0.0,
+        "quantity": 0.0,
+        "rate_usd": 75.0,
+        "unit": "m"
+       },
+       {
+        "base_usd": 3000.0,
+        "installed_usd": 3360.0,
+        "item": "powerhouse",
+        "label": "powerhouse",
+        "labour_usd": 360.0,
+        "life_years": 35.0,
+        "markup_eligible": true,
+        "om_usd_year": 16.8,
+        "quantity": 12.0,
+        "rate_usd": 250.0,
+        "unit": "m2"
+       },
+       {
+        "base_usd": 40000.0,
+        "installed_usd": 44800.0,
+        "item": "turbine",
+        "label": "turbine, generator and controls",
+        "labour_usd": 4800.0,
+        "life_years": 15.0,
+        "markup_eligible": true,
+        "om_usd_year": 896.0,
+        "quantity": 20.0,
+        "rate_usd": 2000.0,
+        "unit": "kW"
+       },
+       {
+        "base_usd": 96140.71,
+        "installed_usd": 96140.71,
+        "item": "penstock",
+        "label": "penstock, fittings and supports",
+        "labour_usd": 0.0,
+        "life_years": 25.0,
+        "markup_eligible": true,
+        "om_usd_year": 961.41,
+        "quantity": 300.0,
+        "rate_usd": 320.469,
+        "unit": "m"
+       },
+       {
+        "base_usd": 500.0,
+        "installed_usd": 560.0,
+        "item": "board",
+        "label": "local electrical board",
+        "labour_usd": 60.0,
+        "life_years": 10.0,
+        "markup_eligible": true,
+        "om_usd_year": 11.2,
+        "quantity": 1.0,
+        "rate_usd": 500.0,
+        "unit": "scheme"
+       },
+       {
+        "base_usd": 0.0,
+        "installed_usd": 0.0,
+        "item": "track",
+        "label": "new access track to the powerhouse, an incremental spur",
+        "labour_usd": 0.0,
+        "life_years": 25.0,
+        "markup_eligible": false,
+        "note": "access covered: shared or existing access, or works in another package",
+        "om_usd_year": 0.0,
+        "quantity": 0.0,
+        "rate_usd": 19088.0,
+        "unit": "km"
+       }
+      ],
+      "markup": 1.21,
+      "markup_basis": "block 6's soft-cost markup without its installation share, on the lines priced before soft costs only (never the installed track): the installed rates and the 12% already hold the installation (D)",
+      "npc_usd": 202530.55,
+      "om_usd_year": 1925.41,
+      "pressure_bar": 4.9,
+      "priced_subtotal": false,
+      "proxies": [
+       "the design pressure, 4.9 bar, is the scheme's gross head with a 25% surge allowance: the gross head stands in for the greatest static head along the pressure pipe (D)"
+      ],
+      "source": "the hydro cost model, a provisional installed cost estimate, USD 2025",
+      "tag": "D",
+      "unpriced": []
+     },
+     "complete": true,
+     "confirmed": true,
+     "design_flow_m3s": 0.094386,
+     "design_source": "user",
+     "dry": {
+      "basis": "the gate's dry-season power at the terminals (the 95% exceedance on the guarded head) carried through the tie: the tie's transfer is the same each interval and rises with what is sent, so the 95% exceedance after the tie is the tie applied to the one before",
+      "centre": {
+       "delivered_kw": 18.0,
+       "passes": true,
+       "share": 0.2,
+       "status": "computed",
+       "terminals_kw": 18.0
+      },
+      "gate_kw": 5.0,
+      "looser": {
+       "delivered_kw": 20.0,
+       "passes": true,
+       "role": "a sensitivity",
+       "share": 0.33,
+       "status": "computed",
+       "terminals_kw": 20.0
+      }
+     },
+     "efficiency": 0.6,
+     "eligible": true,
+     "energy_kwh": {
+      "genset": 77607.723,
+      "hydro_available": 175200.0,
+      "hydro_spilled": 15288.563,
+      "hydro_used": 159911.437,
+      "pv_used": 1055508.659,
+      "unserved": 0.0
+     },
+     "gross_head_m": 40.0,
+     "half_bill": {
+      "beats_no_hydro": true,
+      "bill_factor": 0.5,
+      "complete": true,
+      "conditional": [],
+      "eligible": true,
+      "note": "every line of the hydro bill and the dedicated tie halved, on the same layout (Naubise's 2.49x high fail); shared assets and fixed fees stay outside; the scheme is held, so the plant around it is the centre's",
+      "npc_usd": 2124749.0
+     },
+     "head_source": "user",
+     "label": "the reach the user confirmed",
+     "lcoe_usd_kwh": 0.240001,
+     "licensing": {
+      "band": "1.001 to 10 MW",
+      "capacity_basis": "the branch's installed generating capacity, AC: PV inverters, the scheme's rating and any genset, wind or biomass sized, the battery inverter left out",
+      "capacity_kw": 1010.363,
+      "flag": "establishment and operation licences",
+      "jurisdiction": "MOZ",
+      "law": "Decree 93/2021, arts. 6 and 7; Diploma 68/2023, art. 6; Decree 31/2026, art. 3",
+      "note": "a flag, never a limit: the sizing and the dispatch never read it",
+      "operating_mode": "an isolated mini-grid supplying consumers (D: the mode every off-grid run sizes)",
+      "reason": "establishment and operation licences",
+      "review": false,
+      "source": "the licensing screen by country, provisional"
+     },
+     "looser": {
+      "note": "reported beside: the gate, the choice and the verdict read the centre share",
+      "own_design": {
+       "note": "the user's design take is the design at both shares",
+       "status": "same_design"
+      },
+      "replay": {
+       "beats_no_hydro": true,
+       "complete": true,
+       "conditional": [],
+       "eligible": true,
+       "energy_kwh": {
+        "genset": 77607.723,
+        "hydro_available": 175200.0,
+        "hydro_spilled": 15288.563,
+        "hydro_used": 159911.437,
+        "pv_used": 1055508.659,
+        "unserved": 0.0
+       },
+       "note": "the same design and rating replayed at the looser share",
+       "npc_usd": 2226014.28,
+       "sizes": {
+        "battery_inverter_kw": 234.183,
+        "battery_kwh_usable": 1146.95,
+        "genset_kw": 180.0,
+        "hydro_kw": 20.0,
+        "pv_kwp": 972.436
+       },
+       "solve_s": 6.339,
+       "status": "computed"
+      },
+      "shadow_outcome": null,
+      "share": 0.33
+     },
+     "natural_label": "the user's flow",
+     "natural_source": "user",
+     "npc_usd": 2226014.28,
+     "plant_npc_usd": 2226014.28,
+     "profile": "each day's available power held over its 24 hours (D): RiverATLAS's lowest month gives one flat day all year",
+     "rating_kw": 20.0,
+     "rating_kw_beside": {
+      "0.44": 14.67,
+      "0.67": 22.33
+     },
+     "reach_id": 11300001,
+     "shadow_outcome": null,
+     "share": 0.2,
+     "share_looser": 0.33,
+     "sizes": {
+      "battery_inverter_kw": 234.183,
+      "battery_kwh_usable": 1146.95,
+      "genset_kw": 180.0,
+      "hydro_kw": 20.0,
+      "pv_kwp": 972.436
+     },
+     "solve_s": 6.529,
+     "status": "computed",
+     "take_exceeds_allowance": false,
+     "tie_line": {
+      "basis": "straight-line distance from the scheme's powerhouse to the mini-grid power house, the whole length including any stretch inside the outline: schematic, an estimate and not a routed design",
+      "block6_capex_usd": 0.0,
+      "bus": {
+       "lat": -15.0,
+       "lon": 35.0,
+       "note": "the mini-grid power house block 5 proposed, frozen as the receiving bus",
+       "source": "block 5's first plot"
+      },
+      "capex_usd": 0.0,
+      "conductor": "ABC 4x16",
+      "current_a": 32.075,
+      "delivery": {
+       "binding": "ampacity",
+       "duty_kw": 20.0,
+       "loss_basis": "the conductor's three-phase I squared R loss at each interval's sent power, on its resistance at 20 C (the network's cable table) over the tie's straight length, at the 0.90 power factor (D); the two transformers' losses on an MV tie are not modelled",
+       "lost_kwh_year": 0.0,
+       "rating_delivered_kw": 20.0,
+       "received_kwh_year": 175200.0,
+       "send_limit_kw": 46.765,
+       "sent_kwh_year": 175200.0
+      },
+      "drop_basis": "a line-only voltage-drop margin, D, until the route's own headroom is known",
+      "drop_pct": 0.0,
+      "electrics": {
+       "binding": "ampacity",
+       "conductor": "ABC 4x16",
+       "limit_basis": "the most restrictive approved duty: the conductor's ampacity, the 5% voltage-drop margin at its length, and on an MV tie each end's rating at the 80% loading allowance",
+       "limits_kw": {
+        "ampacity": 46.765
+       },
+       "power_factor": 0.9,
+       "r_ohm": 0.0,
+       "send_limit_kw": 46.765372,
+       "volts": 400.0
+      },
+      "endpoint": "the powerhouse end is the scheme's local board, priced once in the bill, and the tie ends at the mini-grid power house's bus, where the network starts: the tie prices its cable, poles and transformers only, each charged once",
+      "failed": [],
+      "hardware_usd": 0.0,
+      "installed_total_rows": [],
+      "installed_total_usd": 0.0,
+      "kind": "LV",
+      "kva": 22.222,
+      "length_m": 0.0,
+      "npc_basis": "the hardware (cable, poles, transformers) with block 6's soft-cost markup and a line row priced as a sourced installed total without it, as block 8 prices it; the cable's life and the network's O&M share (the catalogue's life_cable and om_network rows)",
+      "npc_usd": 0.0,
+      "poles": 0,
+      "power_kw": 20.0,
+      "powerhouse": {
+       "lat": -15.0,
+       "lon": 35.0
+      },
+      "rows": [
+       "lv_abc_4x16",
+       "pole_wood_9m",
+       "pole_hardware"
+      ],
+      "state": "passed",
+      "transformers": 0,
+      "volts": 400.0
+     },
+     "tie_npc_usd": 0.0
+    }
+   ],
+   "chosen": 11300001,
+   "chosen_label": "the reach the user confirmed",
+   "cost_basis": "the choice is on block 6's basis, the bill at block 6's markup and the tie line's NPC; block 8 then prices the same lines with its own duty, VAT and soft costs, so a close comparison is provisional until both branches are fully costed",
+   "licensing": {
+    "band": "1.001 to 10 MW",
+    "capacity_basis": "the branch's installed generating capacity, AC: PV inverters, the scheme's rating and any genset, wind or biomass sized, the battery inverter left out",
+    "capacity_kw": 1010.363,
+    "flag": "establishment and operation licences",
+    "jurisdiction": "MOZ",
+    "law": "Decree 93/2021, arts. 6 and 7; Diploma 68/2023, art. 6; Decree 31/2026, art. 3",
+    "note": "a flag, never a limit: the sizing and the dispatch never read it",
+    "operating_mode": "an isolated mini-grid supplying consumers (D: the mode every off-grid run sizes)",
+    "reason": "establishment and operation licences",
+    "review": false,
+    "source": "the licensing screen by country, provisional"
+   },
+   "no_hydro": {
+    "from": "the run sized again with no hydro (the sizes and the energy)",
+    "npc_usd": 2410238.63,
+    "sizes": {
+     "battery_inverter_kw": 291.92,
+     "battery_kwh_usable": 1414.109,
+     "genset_kw": 204.0,
+     "pv_kwp": 1103.274
+    }
+   },
+   "run": {
+    "abstraction_tested": true,
+    "basis": "the run's sizing: the scheme the user confirmed, chosen on complete cost against no hydro with a complete bill, a supplied layout and a tie to the power house evaluated and passed, held at its rating while the rest of the plant is sized around it; blocks 8 and 9, the headline and the verdict read it",
+    "bill": {
+     "access": "covered",
+     "access_label": "access covered: shared or existing access, or works in another package",
+     "conditional": [],
+     "diameter_mm": 219.2,
+     "installed_usd": 152860.71,
+     "layout": "supplied",
+     "layout_label": "the supplied layout: the user's pressure pipe, canal and gravity headrace",
+     "lines": [
+      {
+       "base_usd": 8000.0,
+       "installed_usd": 8000.0,
+       "item": "intake",
+       "label": "intake, forebay and tailrace",
+       "labour_usd": 0.0,
+       "life_years": 35.0,
+       "markup_eligible": true,
+       "om_usd_year": 40.0,
+       "quantity": 1.0,
+       "rate_usd": 8000.0,
+       "unit": "scheme"
+      },
+      {
+       "base_usd": 0.0,
+       "installed_usd": 0.0,
+       "item": "canal",
+       "label": "canal",
+       "labour_usd": 0.0,
+       "life_years": 35.0,
+       "markup_eligible": true,
+       "om_usd_year": 0.0,
+       "quantity": 0.0,
+       "rate_usd": 100.0,
+       "unit": "m"
+      },
+      {
+       "base_usd": 0.0,
+       "installed_usd": 0.0,
+       "item": "headrace",
+       "label": "gravity headrace, ordinary low-pressure HDPE (the D reference class)",
+       "labour_usd": 0.0,
+       "life_years": 25.0,
+       "markup_eligible": true,
+       "om_usd_year": 0.0,
+       "quantity": 0.0,
+       "rate_usd": 75.0,
+       "unit": "m"
+      },
+      {
+       "base_usd": 3000.0,
+       "installed_usd": 3360.0,
+       "item": "powerhouse",
+       "label": "powerhouse",
+       "labour_usd": 360.0,
+       "life_years": 35.0,
+       "markup_eligible": true,
+       "om_usd_year": 16.8,
+       "quantity": 12.0,
+       "rate_usd": 250.0,
+       "unit": "m2"
+      },
+      {
+       "base_usd": 40000.0,
+       "installed_usd": 44800.0,
+       "item": "turbine",
+       "label": "turbine, generator and controls",
+       "labour_usd": 4800.0,
+       "life_years": 15.0,
+       "markup_eligible": true,
+       "om_usd_year": 896.0,
+       "quantity": 20.0,
+       "rate_usd": 2000.0,
+       "unit": "kW"
+      },
+      {
+       "base_usd": 96140.71,
+       "installed_usd": 96140.71,
+       "item": "penstock",
+       "label": "penstock, fittings and supports",
+       "labour_usd": 0.0,
+       "life_years": 25.0,
+       "markup_eligible": true,
+       "om_usd_year": 961.41,
+       "quantity": 300.0,
+       "rate_usd": 320.469,
+       "unit": "m"
+      },
+      {
+       "base_usd": 500.0,
+       "installed_usd": 560.0,
+       "item": "board",
+       "label": "local electrical board",
+       "labour_usd": 60.0,
+       "life_years": 10.0,
+       "markup_eligible": true,
+       "om_usd_year": 11.2,
+       "quantity": 1.0,
+       "rate_usd": 500.0,
+       "unit": "scheme"
+      },
+      {
+       "base_usd": 0.0,
+       "installed_usd": 0.0,
+       "item": "track",
+       "label": "new access track to the powerhouse, an incremental spur",
+       "labour_usd": 0.0,
+       "life_years": 25.0,
+       "markup_eligible": false,
+       "note": "access covered: shared or existing access, or works in another package",
+       "om_usd_year": 0.0,
+       "quantity": 0.0,
+       "rate_usd": 19088.0,
+       "unit": "km"
+      }
+     ],
+     "markup": 1.21,
+     "markup_basis": "block 6's soft-cost markup without its installation share, on the lines priced before soft costs only (never the installed track): the installed rates and the 12% already hold the installation (D)",
+     "npc_usd": 202530.55,
+     "om_usd_year": 1925.41,
+     "pressure_bar": 4.9,
+     "priced_subtotal": false,
+     "proxies": [
+      "the design pressure, 4.9 bar, is the scheme's gross head with a 25% surge allowance: the gross head stands in for the greatest static head along the pressure pipe (D)"
+     ],
+     "source": "the hydro cost model, a provisional installed cost estimate, USD 2025",
+     "tag": "D",
+     "unpriced": []
+    },
+    "bill_npc_usd": 202530.55,
+    "column_npc_usd": 202530.55,
+    "design_flow_m3s": 0.094386,
+    "dry": {
+     "basis": "the gate's dry-season power at the terminals (the 95% exceedance on the guarded head) carried through the tie: the tie's transfer is the same each interval and rises with what is sent, so the 95% exceedance after the tie is the tie applied to the one before",
+     "centre": {
+      "delivered_kw": 18.0,
+      "passes": true,
+      "share": 0.2,
+      "status": "computed",
+      "terminals_kw": 18.0
+     },
+     "gate_kw": 5.0,
+     "looser": {
+      "delivered_kw": 20.0,
+      "passes": true,
+      "role": "a sensitivity",
+      "share": 0.33,
+      "status": "computed",
+      "terminals_kw": 20.0
+     }
+    },
+    "gross_head_m": 40.0,
+    "label": "the reach the user confirmed",
+    "natural_label": "the user's flow",
+    "rating_kw": 20.0,
+    "reach_id": 11300001,
+    "tie_line": {
+     "basis": "straight-line distance from the scheme's powerhouse to the mini-grid power house, the whole length including any stretch inside the outline: schematic, an estimate and not a routed design",
+     "block6_capex_usd": 0.0,
+     "bus": {
+      "lat": -15.0,
+      "lon": 35.0,
+      "note": "the mini-grid power house block 5 proposed, frozen as the receiving bus",
+      "source": "block 5's first plot"
+     },
+     "capex_usd": 0.0,
+     "conductor": "ABC 4x16",
+     "current_a": 32.075,
+     "delivery": {
+      "binding": "ampacity",
+      "duty_kw": 20.0,
+      "loss_basis": "the conductor's three-phase I squared R loss at each interval's sent power, on its resistance at 20 C (the network's cable table) over the tie's straight length, at the 0.90 power factor (D); the two transformers' losses on an MV tie are not modelled",
+      "lost_kwh_year": 0.0,
+      "rating_delivered_kw": 20.0,
+      "received_kwh_year": 175200.0,
+      "send_limit_kw": 46.765,
+      "sent_kwh_year": 175200.0
+     },
+     "drop_basis": "a line-only voltage-drop margin, D, until the route's own headroom is known",
+     "drop_pct": 0.0,
+     "electrics": {
+      "binding": "ampacity",
+      "conductor": "ABC 4x16",
+      "limit_basis": "the most restrictive approved duty: the conductor's ampacity, the 5% voltage-drop margin at its length, and on an MV tie each end's rating at the 80% loading allowance",
+      "limits_kw": {
+       "ampacity": 46.765
+      },
+      "power_factor": 0.9,
+      "r_ohm": 0.0,
+      "send_limit_kw": 46.765372,
+      "volts": 400.0
+     },
+     "endpoint": "the powerhouse end is the scheme's local board, priced once in the bill, and the tie ends at the mini-grid power house's bus, where the network starts: the tie prices its cable, poles and transformers only, each charged once",
+     "failed": [],
+     "hardware_usd": 0.0,
+     "installed_total_rows": [],
+     "installed_total_usd": 0.0,
+     "kind": "LV",
+     "kva": 22.222,
+     "length_m": 0.0,
+     "npc_basis": "the hardware (cable, poles, transformers) with block 6's soft-cost markup and a line row priced as a sourced installed total without it, as block 8 prices it; the cable's life and the network's O&M share (the catalogue's life_cable and om_network rows)",
+     "npc_usd": 0.0,
+     "poles": 0,
+     "power_kw": 20.0,
+     "powerhouse": {
+      "lat": -15.0,
+      "lon": 35.0
+     },
+     "rows": [
+      "lv_abc_4x16",
+      "pole_wood_9m",
+      "pole_hardware"
+     ],
+     "state": "passed",
+     "transformers": 0,
+     "volts": 400.0
+    },
+    "tie_npc_usd": 0.0
+   },
+   "run_sizing": 11300001,
+   "status": "computed",
+   "totals": {
+    "basis": "the run as it is held, or no hydro, with unconfirmed schemes only where eligible: complete bills only, a priced subtotal never in a total",
+    "note": "the verdict reads the total without unconfirmed hydro",
+    "with_unconfirmed_npc_usd": 2226014.28,
+    "without_unconfirmed_npc_usd": 2226014.28
+   }
+  },
+  "sizes": {
+   "hydro_kw": {
+    "band": null,
+    "note": null,
+    "sources": [],
+    "status": "computed",
+    "tag": "default",
+    "unit": "kW",
+    "value": 20.0
+   }
+  }
+ },
+ "subtotal": {
+  "hydro": {
+   "basis": "a case beside the run's sizing, never its sizing: blocks 8 and 9, the headline and the verdict read the run without hydro (an unconfirmed scheme, a priced subtotal, or no scheme that beats no hydro)",
+   "candidates": [
+    {
+     "abstraction_tested": true,
+     "access_sensitivity": {
+      "beats_no_hydro": true,
+      "central": "hydro access not priced: the need, route or overlap is unresolved",
+      "complete": true,
+      "conditional": [
+       "layout unconfirmed: the D all-pressure-pipe scenario, the pressure pipe along the head stretch's whole length with no canal; a comparison on it is conditional"
+      ],
+      "eligible": true,
+      "note": "a D sensitivity, outside the central access quantity: the powerhouse's straight distance to the outline taken as new track at the installed D rate, conditional on its being new construction, its whole charged length incremental; no overlap with existing access is known, so none is removed",
+      "npc_usd": 2234060.27,
+      "status": "computed",
+      "track_m": 400.0,
+      "track_npc_usd": 8045.99
+     },
+     "beats_no_hydro": true,
+     "bill": {
+      "access": "not_priced",
+      "access_label": "hydro access not priced: the need, route or overlap is unresolved",
+      "conditional": [
+       "layout unconfirmed: the D all-pressure-pipe scenario, the pressure pipe along the head stretch's whole length with no canal; a comparison on it is conditional"
+      ],
+      "diameter_mm": 219.2,
+      "installed_usd": 152860.71,
+      "layout": "all_pressure_pipe",
+      "layout_label": "layout unconfirmed: the D all-pressure-pipe scenario, the pressure pipe along the head stretch's whole length with no canal; a comparison on it is conditional",
+      "lines": [
+       {
+        "base_usd": 8000.0,
+        "installed_usd": 8000.0,
+        "item": "intake",
+        "label": "intake, forebay and tailrace",
+        "labour_usd": 0.0,
+        "life_years": 35.0,
+        "markup_eligible": true,
+        "om_usd_year": 40.0,
+        "quantity": 1.0,
+        "rate_usd": 8000.0,
+        "unit": "scheme"
+       },
+       {
+        "base_usd": 0.0,
+        "installed_usd": 0.0,
+        "item": "canal",
+        "label": "canal",
+        "labour_usd": 0.0,
+        "life_years": 35.0,
+        "markup_eligible": true,
+        "om_usd_year": 0.0,
+        "quantity": 0.0,
+        "rate_usd": 100.0,
+        "unit": "m"
+       },
+       {
+        "base_usd": 0.0,
+        "installed_usd": 0.0,
+        "item": "headrace",
+        "label": "gravity headrace, ordinary low-pressure HDPE (the D reference class)",
+        "labour_usd": 0.0,
+        "life_years": 25.0,
+        "markup_eligible": true,
+        "om_usd_year": 0.0,
+        "quantity": 0.0,
+        "rate_usd": 75.0,
+        "unit": "m"
+       },
+       {
+        "base_usd": 3000.0,
+        "installed_usd": 3360.0,
+        "item": "powerhouse",
+        "label": "powerhouse",
+        "labour_usd": 360.0,
+        "life_years": 35.0,
+        "markup_eligible": true,
+        "om_usd_year": 16.8,
+        "quantity": 12.0,
+        "rate_usd": 250.0,
+        "unit": "m2"
+       },
+       {
+        "base_usd": 40000.0,
+        "installed_usd": 44800.0,
+        "item": "turbine",
+        "label": "turbine, generator and controls",
+        "labour_usd": 4800.0,
+        "life_years": 15.0,
+        "markup_eligible": true,
+        "om_usd_year": 896.0,
+        "quantity": 20.0,
+        "rate_usd": 2000.0,
+        "unit": "kW"
+       },
+       {
+        "base_usd": 96140.71,
+        "installed_usd": 96140.71,
+        "item": "penstock",
+        "label": "penstock, fittings and supports",
+        "labour_usd": 0.0,
+        "life_years": 25.0,
+        "markup_eligible": true,
+        "om_usd_year": 961.41,
+        "quantity": 300.0,
+        "rate_usd": 320.469,
+        "unit": "m"
+       },
+       {
+        "base_usd": 500.0,
+        "installed_usd": 560.0,
+        "item": "board",
+        "label": "local electrical board",
+        "labour_usd": 60.0,
+        "life_years": 10.0,
+        "markup_eligible": true,
+        "om_usd_year": 11.2,
+        "quantity": 1.0,
+        "rate_usd": 500.0,
+        "unit": "scheme"
+       },
+       {
+        "base_usd": 0.0,
+        "installed_usd": 0.0,
+        "item": "track",
+        "label": "new access track to the powerhouse, an incremental spur",
+        "labour_usd": 0.0,
+        "life_years": 25.0,
+        "markup_eligible": false,
+        "note": "hydro access not priced: the need, route or overlap is unresolved",
+        "om_usd_year": 0.0,
+        "quantity": 0.0,
+        "rate_usd": 19088.0,
+        "unit": "km"
+       }
+      ],
+      "markup": 1.21,
+      "markup_basis": "block 6's soft-cost markup without its installation share, on the lines priced before soft costs only (never the installed track): the installed rates and the 12% already hold the installation (D)",
+      "npc_usd": 202530.55,
+      "om_usd_year": 1925.41,
+      "pressure_bar": 4.9,
+      "priced_subtotal": true,
+      "proxies": [
+       "the design pressure, 4.9 bar, is the scheme's gross head with a 25% surge allowance: the gross head stands in for the greatest static head along the pressure pipe (D)"
+      ],
+      "source": "the hydro cost model, a provisional installed cost estimate, USD 2025",
+      "tag": "D",
+      "unpriced": [
+       "hydro access not priced: the need, route or overlap is unresolved"
+      ]
+     },
+     "comparison_note": "a priced subtotal: hydro access not priced: the need, route or overlap is unresolved. The comparison with no hydro leaves those works out, so it favours hydro",
+     "complete": false,
+     "confirmed": true,
+     "design_flow_m3s": 0.094386,
+     "design_source": "user",
+     "diagnostic": "a priced subtotal's comparison, a labelled diagnostic only: it leaves the unpriced works out, so it is never chosen and never in a total",
+     "dry": {
+      "basis": "the gate's dry-season power at the terminals (the 95% exceedance on the guarded head) carried through the tie: the tie's transfer is the same each interval and rises with what is sent, so the 95% exceedance after the tie is the tie applied to the one before",
+      "centre": {
+       "delivered_kw": 18.0,
+       "passes": true,
+       "share": 0.2,
+       "status": "computed",
+       "terminals_kw": 18.0
+      },
+      "gate_kw": 5.0,
+      "looser": {
+       "delivered_kw": 20.0,
+       "passes": true,
+       "role": "a sensitivity",
+       "share": 0.33,
+       "status": "computed",
+       "terminals_kw": 20.0
+      }
+     },
+     "efficiency": 0.6,
+     "eligible": false,
+     "energy_kwh": {
+      "genset": 77607.723,
+      "hydro_available": 175200.0,
+      "hydro_spilled": 15288.563,
+      "hydro_used": 159911.437,
+      "pv_used": 1055508.659,
+      "unserved": 0.0
+     },
+     "gross_head_m": 40.0,
+     "half_bill": {
+      "beats_no_hydro": true,
+      "bill_factor": 0.5,
+      "complete": false,
+      "conditional": [
+       "layout unconfirmed: the D all-pressure-pipe scenario, the pressure pipe along the head stretch's whole length with no canal; a comparison on it is conditional"
+      ],
+      "diagnostic": "a priced subtotal's comparison, a labelled diagnostic only: it leaves the unpriced works out, so it is never chosen and never in a total",
+      "eligible": false,
+      "note": "every line of the hydro bill and the dedicated tie halved, on the same layout (Naubise's 2.49x high fail); shared assets and fixed fees stay outside; the scheme is held, so the plant around it is the centre's",
+      "npc_usd": 2124749.0
+     },
+     "head_source": "user",
+     "label": "the reach the user confirmed",
+     "lcoe_usd_kwh": 0.240001,
+     "licensing": {
+      "band": "1.001 to 10 MW",
+      "capacity_basis": "the branch's installed generating capacity, AC: PV inverters, the scheme's rating and any genset, wind or biomass sized, the battery inverter left out",
+      "capacity_kw": 1010.363,
+      "flag": "establishment and operation licences",
+      "jurisdiction": "MOZ",
+      "law": "Decree 93/2021, arts. 6 and 7; Diploma 68/2023, art. 6; Decree 31/2026, art. 3",
+      "note": "a flag, never a limit: the sizing and the dispatch never read it",
+      "operating_mode": "an isolated mini-grid supplying consumers (D: the mode every off-grid run sizes)",
+      "reason": "establishment and operation licences",
+      "review": false,
+      "source": "the licensing screen by country, provisional"
+     },
+     "looser": {
+      "note": "reported beside: the gate, the choice and the verdict read the centre share",
+      "own_design": {
+       "note": "the user's design take is the design at both shares",
+       "status": "same_design"
+      },
+      "replay": {
+       "beats_no_hydro": true,
+       "complete": false,
+       "conditional": [
+        "layout unconfirmed: the D all-pressure-pipe scenario, the pressure pipe along the head stretch's whole length with no canal; a comparison on it is conditional"
+       ],
+       "diagnostic": "a priced subtotal's comparison, a labelled diagnostic only: it leaves the unpriced works out, so it is never chosen and never in a total",
+       "eligible": false,
+       "energy_kwh": {
+        "genset": 77607.723,
+        "hydro_available": 175200.0,
+        "hydro_spilled": 15288.563,
+        "hydro_used": 159911.437,
+        "pv_used": 1055508.659,
+        "unserved": 0.0
+       },
+       "note": "the same design and rating replayed at the looser share",
+       "npc_usd": 2226014.28,
+       "sizes": {
+        "battery_inverter_kw": 234.183,
+        "battery_kwh_usable": 1146.95,
+        "genset_kw": 180.0,
+        "hydro_kw": 20.0,
+        "pv_kwp": 972.436
+       },
+       "solve_s": 6.269,
+       "status": "computed"
+      },
+      "shadow_outcome": null,
+      "share": 0.33
+     },
+     "natural_label": "the user's flow",
+     "natural_source": "user",
+     "npc_usd": 2226014.28,
+     "plant_npc_usd": 2226014.28,
+     "profile": "each day's available power held over its 24 hours (D): RiverATLAS's lowest month gives one flat day all year",
+     "rating_kw": 20.0,
+     "rating_kw_beside": {
+      "0.44": 14.67,
+      "0.67": 22.33
+     },
+     "reach_id": 11300001,
+     "shadow_outcome": null,
+     "share": 0.2,
+     "share_looser": 0.33,
+     "sizes": {
+      "battery_inverter_kw": 234.183,
+      "battery_kwh_usable": 1146.95,
+      "genset_kw": 180.0,
+      "hydro_kw": 20.0,
+      "pv_kwp": 972.436
+     },
+     "solve_s": 6.298,
+     "status": "computed",
+     "take_exceeds_allowance": false,
+     "tie_line": {
+      "basis": "straight-line distance from the scheme's powerhouse to the mini-grid power house, the whole length including any stretch inside the outline: schematic, an estimate and not a routed design",
+      "block6_capex_usd": 0.0,
+      "bus": {
+       "lat": -15.0,
+       "lon": 35.0,
+       "note": "the mini-grid power house block 5 proposed, frozen as the receiving bus",
+       "source": "block 5's first plot"
+      },
+      "capex_usd": 0.0,
+      "conductor": "ABC 4x16",
+      "current_a": 32.075,
+      "delivery": {
+       "binding": "ampacity",
+       "duty_kw": 20.0,
+       "loss_basis": "the conductor's three-phase I squared R loss at each interval's sent power, on its resistance at 20 C (the network's cable table) over the tie's straight length, at the 0.90 power factor (D); the two transformers' losses on an MV tie are not modelled",
+       "lost_kwh_year": 0.0,
+       "rating_delivered_kw": 20.0,
+       "received_kwh_year": 175200.0,
+       "send_limit_kw": 46.765,
+       "sent_kwh_year": 175200.0
+      },
+      "drop_basis": "a line-only voltage-drop margin, D, until the route's own headroom is known",
+      "drop_pct": 0.0,
+      "electrics": {
+       "binding": "ampacity",
+       "conductor": "ABC 4x16",
+       "limit_basis": "the most restrictive approved duty: the conductor's ampacity, the 5% voltage-drop margin at its length, and on an MV tie each end's rating at the 80% loading allowance",
+       "limits_kw": {
+        "ampacity": 46.765
+       },
+       "power_factor": 0.9,
+       "r_ohm": 0.0,
+       "send_limit_kw": 46.765372,
+       "volts": 400.0
+      },
+      "endpoint": "the powerhouse end is the scheme's local board, priced once in the bill, and the tie ends at the mini-grid power house's bus, where the network starts: the tie prices its cable, poles and transformers only, each charged once",
+      "failed": [],
+      "hardware_usd": 0.0,
+      "installed_total_rows": [],
+      "installed_total_usd": 0.0,
+      "kind": "LV",
+      "kva": 22.222,
+      "length_m": 0.0,
+      "npc_basis": "the hardware (cable, poles, transformers) with block 6's soft-cost markup and a line row priced as a sourced installed total without it, as block 8 prices it; the cable's life and the network's O&M share (the catalogue's life_cable and om_network rows)",
+      "npc_usd": 0.0,
+      "poles": 0,
+      "power_kw": 20.0,
+      "powerhouse": {
+       "lat": -15.0,
+       "lon": 35.0
+      },
+      "rows": [
+       "lv_abc_4x16",
+       "pole_wood_9m",
+       "pole_hardware"
+      ],
+      "state": "passed",
+      "transformers": 0,
+      "volts": 400.0
+     },
+     "tie_npc_usd": 0.0
+    }
+   ],
+   "chosen": null,
+   "chosen_label": "no hydro",
+   "licensing": {
+    "band": "1.001 to 10 MW",
+    "capacity_basis": "the branch's installed generating capacity, AC: PV inverters, the scheme's rating and any genset, wind or biomass sized, the battery inverter left out",
+    "capacity_kw": 1123.395,
+    "flag": "establishment and operation licences",
+    "jurisdiction": "MOZ",
+    "law": "Decree 93/2021, arts. 6 and 7; Diploma 68/2023, art. 6; Decree 31/2026, art. 3",
+    "note": "a flag, never a limit: the sizing and the dispatch never read it",
+    "operating_mode": "an isolated mini-grid supplying consumers (D: the mode every off-grid run sizes)",
+    "reason": "establishment and operation licences",
+    "review": false,
+    "source": "the licensing screen by country, provisional"
+   },
+   "no_hydro": {
+    "from": "the run sized again with no hydro (the sizes and the energy)",
+    "npc_usd": 2410238.63,
+    "sizes": {
+     "battery_inverter_kw": 291.92,
+     "battery_kwh_usable": 1414.109,
+     "genset_kw": 204.0,
+     "pv_kwp": 1103.274
+    }
+   },
+   "run_sizing": null,
+   "run_sizing_beside": 11300001,
+   "run_sizing_note": "a priced subtotal never becomes the run's sizing: the scheme stays beside the run until its unpriced works are priced (enter the access as covered or a spur, and a layout whose every length has a rate)",
+   "status": "computed",
+   "subtotals_beside": {
+    "note": "a priced subtotal's comparison, a labelled diagnostic only: it leaves the unpriced works out, so it is never chosen and never in a total",
+    "reach_ids": [
+     11300001
+    ]
+   },
+   "totals": {
+    "basis": "the run as it is held, or no hydro, with unconfirmed schemes only where eligible: complete bills only, a priced subtotal never in a total",
+    "note": "the verdict reads the total without unconfirmed hydro",
+    "with_unconfirmed_npc_usd": 2410238.63,
+    "without_unconfirmed_npc_usd": 2410238.63
+   }
+  }
+ },
+ "unconfirmed": {
+  "hydro": {
+   "basis": "a case beside the run's sizing, never its sizing: blocks 8 and 9, the headline and the verdict read the run without hydro (an unconfirmed scheme, a priced subtotal, or no scheme that beats no hydro)",
+   "candidates": [
+    {
+     "abstraction_tested": true,
+     "access_sensitivity": {
+      "beats_no_hydro": true,
+      "central": "hydro access not priced: the need, route or overlap is unresolved",
+      "complete": true,
+      "conditional": [
+       "layout unconfirmed: the D all-pressure-pipe scenario, the pressure pipe along the head stretch's whole length with no canal; a comparison on it is conditional"
+      ],
+      "eligible": true,
+      "note": "a D sensitivity, outside the central access quantity: the powerhouse's straight distance to the outline taken as new track at the installed D rate, conditional on its being new construction, its whole charged length incremental; no overlap with existing access is known, so none is removed",
+      "npc_usd": 2234060.27,
+      "status": "computed",
+      "track_m": 400.0,
+      "track_npc_usd": 8045.99
+     },
+     "beats_no_hydro": true,
+     "bill": {
+      "access": "not_priced",
+      "access_label": "hydro access not priced: the need, route or overlap is unresolved",
+      "conditional": [
+       "layout unconfirmed: the D all-pressure-pipe scenario, the pressure pipe along the head stretch's whole length with no canal; a comparison on it is conditional"
+      ],
+      "diameter_mm": 219.2,
+      "installed_usd": 152860.71,
+      "layout": "all_pressure_pipe",
+      "layout_label": "layout unconfirmed: the D all-pressure-pipe scenario, the pressure pipe along the head stretch's whole length with no canal; a comparison on it is conditional",
+      "lines": [
+       {
+        "base_usd": 8000.0,
+        "installed_usd": 8000.0,
+        "item": "intake",
+        "label": "intake, forebay and tailrace",
+        "labour_usd": 0.0,
+        "life_years": 35.0,
+        "markup_eligible": true,
+        "om_usd_year": 40.0,
+        "quantity": 1.0,
+        "rate_usd": 8000.0,
+        "unit": "scheme"
+       },
+       {
+        "base_usd": 0.0,
+        "installed_usd": 0.0,
+        "item": "canal",
+        "label": "canal",
+        "labour_usd": 0.0,
+        "life_years": 35.0,
+        "markup_eligible": true,
+        "om_usd_year": 0.0,
+        "quantity": 0.0,
+        "rate_usd": 100.0,
+        "unit": "m"
+       },
+       {
+        "base_usd": 0.0,
+        "installed_usd": 0.0,
+        "item": "headrace",
+        "label": "gravity headrace, ordinary low-pressure HDPE (the D reference class)",
+        "labour_usd": 0.0,
+        "life_years": 25.0,
+        "markup_eligible": true,
+        "om_usd_year": 0.0,
+        "quantity": 0.0,
+        "rate_usd": 75.0,
+        "unit": "m"
+       },
+       {
+        "base_usd": 3000.0,
+        "installed_usd": 3360.0,
+        "item": "powerhouse",
+        "label": "powerhouse",
+        "labour_usd": 360.0,
+        "life_years": 35.0,
+        "markup_eligible": true,
+        "om_usd_year": 16.8,
+        "quantity": 12.0,
+        "rate_usd": 250.0,
+        "unit": "m2"
+       },
+       {
+        "base_usd": 40000.0,
+        "installed_usd": 44800.0,
+        "item": "turbine",
+        "label": "turbine, generator and controls",
+        "labour_usd": 4800.0,
+        "life_years": 15.0,
+        "markup_eligible": true,
+        "om_usd_year": 896.0,
+        "quantity": 20.0,
+        "rate_usd": 2000.0,
+        "unit": "kW"
+       },
+       {
+        "base_usd": 96140.71,
+        "installed_usd": 96140.71,
+        "item": "penstock",
+        "label": "penstock, fittings and supports",
+        "labour_usd": 0.0,
+        "life_years": 25.0,
+        "markup_eligible": true,
+        "om_usd_year": 961.41,
+        "quantity": 300.0,
+        "rate_usd": 320.469,
+        "unit": "m"
+       },
+       {
+        "base_usd": 500.0,
+        "installed_usd": 560.0,
+        "item": "board",
+        "label": "local electrical board",
+        "labour_usd": 60.0,
+        "life_years": 10.0,
+        "markup_eligible": true,
+        "om_usd_year": 11.2,
+        "quantity": 1.0,
+        "rate_usd": 500.0,
+        "unit": "scheme"
+       },
+       {
+        "base_usd": 0.0,
+        "installed_usd": 0.0,
+        "item": "track",
+        "label": "new access track to the powerhouse, an incremental spur",
+        "labour_usd": 0.0,
+        "life_years": 25.0,
+        "markup_eligible": false,
+        "note": "hydro access not priced: the need, route or overlap is unresolved",
+        "om_usd_year": 0.0,
+        "quantity": 0.0,
+        "rate_usd": 19088.0,
+        "unit": "km"
+       }
+      ],
+      "markup": 1.21,
+      "markup_basis": "block 6's soft-cost markup without its installation share, on the lines priced before soft costs only (never the installed track): the installed rates and the 12% already hold the installation (D)",
+      "npc_usd": 202530.55,
+      "om_usd_year": 1925.41,
+      "pressure_bar": 4.9,
+      "priced_subtotal": true,
+      "proxies": [
+       "the design pressure, 4.9 bar, is the scheme's gross head with a 25% surge allowance: the gross head stands in for the greatest static head along the pressure pipe (D)"
+      ],
+      "source": "the hydro cost model, a provisional installed cost estimate, USD 2025",
+      "tag": "D",
+      "unpriced": [
+       "hydro access not priced: the need, route or overlap is unresolved"
+      ]
+     },
+     "comparison_note": "a priced subtotal: hydro access not priced: the need, route or overlap is unresolved. The comparison with no hydro leaves those works out, so it favours hydro",
+     "complete": false,
+     "confirmed": false,
+     "design_flow_m3s": 0.094386,
+     "design_source": "user",
+     "diagnostic": "a priced subtotal's comparison, a labelled diagnostic only: it leaves the unpriced works out, so it is never chosen and never in a total",
+     "dry": {
+      "basis": "the gate's dry-season power at the terminals (the 95% exceedance on the guarded head) carried through the tie: the tie's transfer is the same each interval and rises with what is sent, so the 95% exceedance after the tie is the tie applied to the one before",
+      "centre": {
+       "delivered_kw": 18.0,
+       "passes": true,
+       "share": 0.2,
+       "status": "computed",
+       "terminals_kw": 18.0
+      },
+      "gate_kw": 5.0,
+      "looser": {
+       "delivered_kw": 20.0,
+       "passes": true,
+       "role": "a sensitivity",
+       "share": 0.33,
+       "status": "computed",
+       "terminals_kw": 20.0
+      }
+     },
+     "efficiency": 0.6,
+     "eligible": false,
+     "energy_kwh": {
+      "genset": 77607.723,
+      "hydro_available": 175200.0,
+      "hydro_spilled": 15288.563,
+      "hydro_used": 159911.437,
+      "pv_used": 1055508.659,
+      "unserved": 0.0
+     },
+     "gross_head_m": 40.0,
+     "half_bill": {
+      "beats_no_hydro": true,
+      "bill_factor": 0.5,
+      "complete": false,
+      "conditional": [
+       "layout unconfirmed: the D all-pressure-pipe scenario, the pressure pipe along the head stretch's whole length with no canal; a comparison on it is conditional"
+      ],
+      "diagnostic": "a priced subtotal's comparison, a labelled diagnostic only: it leaves the unpriced works out, so it is never chosen and never in a total",
+      "eligible": false,
+      "note": "every line of the hydro bill and the dedicated tie halved, on the same layout (Naubise's 2.49x high fail); shared assets and fixed fees stay outside; the scheme is held, so the plant around it is the centre's",
+      "npc_usd": 2124749.0
+     },
+     "head_source": "user",
+     "label": "UNCONFIRMED: passes every test",
+     "lcoe_usd_kwh": 0.240001,
+     "licensing": {
+      "band": "1.001 to 10 MW",
+      "capacity_basis": "the branch's installed generating capacity, AC: PV inverters, the scheme's rating and any genset, wind or biomass sized, the battery inverter left out",
+      "capacity_kw": 1010.363,
+      "flag": "establishment and operation licences",
+      "jurisdiction": "MOZ",
+      "law": "Decree 93/2021, arts. 6 and 7; Diploma 68/2023, art. 6; Decree 31/2026, art. 3",
+      "note": "a flag, never a limit: the sizing and the dispatch never read it",
+      "operating_mode": "an isolated mini-grid supplying consumers (D: the mode every off-grid run sizes)",
+      "reason": "establishment and operation licences",
+      "review": false,
+      "source": "the licensing screen by country, provisional"
+     },
+     "looser": {
+      "note": "reported beside: the gate, the choice and the verdict read the centre share",
+      "own_design": {
+       "note": "the user's design take is the design at both shares",
+       "status": "same_design"
+      },
+      "replay": {
+       "beats_no_hydro": true,
+       "complete": false,
+       "conditional": [
+        "layout unconfirmed: the D all-pressure-pipe scenario, the pressure pipe along the head stretch's whole length with no canal; a comparison on it is conditional"
+       ],
+       "diagnostic": "a priced subtotal's comparison, a labelled diagnostic only: it leaves the unpriced works out, so it is never chosen and never in a total",
+       "eligible": false,
+       "energy_kwh": {
+        "genset": 77607.723,
+        "hydro_available": 175200.0,
+        "hydro_spilled": 15288.563,
+        "hydro_used": 159911.437,
+        "pv_used": 1055508.659,
+        "unserved": 0.0
+       },
+       "note": "the same design and rating replayed at the looser share",
+       "npc_usd": 2226014.28,
+       "sizes": {
+        "battery_inverter_kw": 234.183,
+        "battery_kwh_usable": 1146.95,
+        "genset_kw": 180.0,
+        "hydro_kw": 20.0,
+        "pv_kwp": 972.436
+       },
+       "solve_s": 6.274,
+       "status": "computed"
+      },
+      "shadow_outcome": null,
+      "share": 0.33
+     },
+     "natural_label": "the user's flow",
+     "natural_source": "user",
+     "npc_usd": 2226014.28,
+     "plant_npc_usd": 2226014.28,
+     "profile": "each day's available power held over its 24 hours (D): RiverATLAS's lowest month gives one flat day all year",
+     "rating_kw": 20.0,
+     "rating_kw_beside": {
+      "0.44": 14.67,
+      "0.67": 22.33
+     },
+     "reach_id": 11300001,
+     "shadow_outcome": null,
+     "share": 0.2,
+     "share_looser": 0.33,
+     "sizes": {
+      "battery_inverter_kw": 234.183,
+      "battery_kwh_usable": 1146.95,
+      "genset_kw": 180.0,
+      "hydro_kw": 20.0,
+      "pv_kwp": 972.436
+     },
+     "solve_s": 6.403,
+     "status": "computed",
+     "take_exceeds_allowance": false,
+     "tie_line": {
+      "basis": "straight-line distance from the scheme's powerhouse to the mini-grid power house, the whole length including any stretch inside the outline: schematic, an estimate and not a routed design",
+      "block6_capex_usd": 0.0,
+      "bus": {
+       "lat": -15.0,
+       "lon": 35.0,
+       "note": "the mini-grid power house block 5 proposed, frozen as the receiving bus",
+       "source": "block 5's first plot"
+      },
+      "capex_usd": 0.0,
+      "conductor": "ABC 4x16",
+      "current_a": 32.075,
+      "delivery": {
+       "binding": "ampacity",
+       "duty_kw": 20.0,
+       "loss_basis": "the conductor's three-phase I squared R loss at each interval's sent power, on its resistance at 20 C (the network's cable table) over the tie's straight length, at the 0.90 power factor (D); the two transformers' losses on an MV tie are not modelled",
+       "lost_kwh_year": 0.0,
+       "rating_delivered_kw": 20.0,
+       "received_kwh_year": 175200.0,
+       "send_limit_kw": 46.765,
+       "sent_kwh_year": 175200.0
+      },
+      "drop_basis": "a line-only voltage-drop margin, D, until the route's own headroom is known",
+      "drop_pct": 0.0,
+      "electrics": {
+       "binding": "ampacity",
+       "conductor": "ABC 4x16",
+       "limit_basis": "the most restrictive approved duty: the conductor's ampacity, the 5% voltage-drop margin at its length, and on an MV tie each end's rating at the 80% loading allowance",
+       "limits_kw": {
+        "ampacity": 46.765
+       },
+       "power_factor": 0.9,
+       "r_ohm": 0.0,
+       "send_limit_kw": 46.765372,
+       "volts": 400.0
+      },
+      "endpoint": "the powerhouse end is the scheme's local board, priced once in the bill, and the tie ends at the mini-grid power house's bus, where the network starts: the tie prices its cable, poles and transformers only, each charged once",
+      "failed": [],
+      "hardware_usd": 0.0,
+      "installed_total_rows": [],
+      "installed_total_usd": 0.0,
+      "kind": "LV",
+      "kva": 22.222,
+      "length_m": 0.0,
+      "npc_basis": "the hardware (cable, poles, transformers) with block 6's soft-cost markup and a line row priced as a sourced installed total without it, as block 8 prices it; the cable's life and the network's O&M share (the catalogue's life_cable and om_network rows)",
+      "npc_usd": 0.0,
+      "poles": 0,
+      "power_kw": 20.0,
+      "powerhouse": {
+       "lat": -15.0,
+       "lon": 35.0
+      },
+      "rows": [
+       "lv_abc_4x16",
+       "pole_wood_9m",
+       "pole_hardware"
+      ],
+      "state": "passed",
+      "transformers": 0,
+      "volts": 400.0
+     },
+     "tie_npc_usd": 0.0
+    }
+   ],
+   "chosen": null,
+   "chosen_label": "no hydro",
+   "licensing": {
+    "band": "1.001 to 10 MW",
+    "capacity_basis": "the branch's installed generating capacity, AC: PV inverters, the scheme's rating and any genset, wind or biomass sized, the battery inverter left out",
+    "capacity_kw": 1123.395,
+    "flag": "establishment and operation licences",
+    "jurisdiction": "MOZ",
+    "law": "Decree 93/2021, arts. 6 and 7; Diploma 68/2023, art. 6; Decree 31/2026, art. 3",
+    "note": "a flag, never a limit: the sizing and the dispatch never read it",
+    "operating_mode": "an isolated mini-grid supplying consumers (D: the mode every off-grid run sizes)",
+    "reason": "establishment and operation licences",
+    "review": false,
+    "source": "the licensing screen by country, provisional"
+   },
+   "no_hydro": {
+    "from": "the run sized again with no hydro (the sizes and the energy)",
+    "npc_usd": 2410238.63,
+    "sizes": {
+     "battery_inverter_kw": 291.92,
+     "battery_kwh_usable": 1414.109,
+     "genset_kw": 204.0,
+     "pv_kwp": 1103.274
+    }
+   },
+   "run_sizing": null,
+   "status": "computed",
+   "subtotals_beside": {
+    "note": "a priced subtotal's comparison, a labelled diagnostic only: it leaves the unpriced works out, so it is never chosen and never in a total",
+    "reach_ids": [
+     11300001
+    ]
+   },
+   "totals": {
+    "basis": "the run as it is held, or no hydro, with unconfirmed schemes only where eligible: complete bills only, a priced subtotal never in a total",
+    "note": "the verdict reads the total without unconfirmed hydro",
+    "with_unconfirmed_npc_usd": 2410238.63,
+    "without_unconfirmed_npc_usd": 2410238.63
+   }
+  }
+ }
+}

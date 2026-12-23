@@ -1,0 +1,458 @@
+GISEle-L
+Copyright 2026 Darlain Edeme and contributors, Politecnico di Milano.
+
+The code in this repository is licensed under the European Union Public
+Licence v. 1.2 (EUPL-1.2), see LICENSE. Data artefacts that GISEle-L publishes
+(the archetype library, the country table, the cost catalogue, precomputed
+building and cell tables) are released under CC BY 4.0 unless a source below
+requires otherwise.
+
+Third-party datasets keep their own licences. Each run records the datasets it
+read, with version and attribution, in its provenance ledger. The datasets the
+adapters in this release read are listed here.
+
+Overture Maps Foundation, release 2026-09-23.0 (buildings, transportation,
+places, divisions, base)
+  Licence by theme: ODbL 1.0 for buildings, transportation, divisions and
+  base, CDLA Permissive 2.0 for places. Attribution: "© OpenStreetMap
+  contributors, Overture Maps Foundation", plus the per-source attribution the
+  Overture attribution page lists (Microsoft, Google, Esri Community Maps and
+  others). https://docs.overturemaps.org/attribution/
+  Derived databases of the ODbL themes carry the ODbL share-alike obligation.
+  The Mozambique extracts and the precomputed building and cell tables in the
+  public bucket are therefore published under ODbL 1.0, not CC BY 4.0.
+
+WorldPop, Global2 constrained population, R2025A, 100 m
+  CC BY 4.0. Attribution: "WorldPop (www.worldpop.org), University of
+  Southampton". https://hub.worldpop.org/
+
+WorldPop, Global2 constrained population by year, R2025A, 100 m, 2015 to 2030,
+and its age and sex structures for 2025 (the page "How this place has changed")
+  CC BY 4.0. Attribution: "WorldPop (www.worldpop.org), University of
+  Southampton". Read from
+  https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/ and
+  https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/
+  Mozambique mirrored in the public bucket as one COG a band per year; the 40
+  age and sex rasters are summed to 30 arc-second cells in the mirror.
+
+Harmonised DMSP and VIIRS night-time lights, Li, Zhou, Zhao and Zhao, figshare
+record v10 (1992 to 2024, 30 arc-seconds)
+  CC BY 4.0. Attribution: "Li, X., Zhou, Y., Zhao, M., Zhao, X. (2020). A
+  harmonized global nighttime light dataset 1992-2018. Scientific Data 7, 168.
+  doi:10.6084/m9.figshare.9828827". Downloaded from ndownloader.figshare.com,
+  Mozambique mirrored in the public bucket as one COG a band per year.
+
+NASA Black Marble VNP46A4 annual night-time lights, collection 2 (2012 to 2025,
+15 arc-seconds), from NASA's LAADS DAAC with an Earthdata token
+  NASA Earth science data, no restrictions on reuse; citation requested:
+  "Román, M.O. et al. (2018). NASA's Black Marble nighttime lights product
+  suite. Remote Sensing of Environment 210, 113-143;
+  doi:10.5067/VIIRS/VNP46A4.002". Read from
+  https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/5200/VNP46A4/
+  Mozambique's AllAngle_Composite_Snow_Free band mirrored in the public bucket,
+  with the quantile maps that put it on the Li scale (derived, CC BY 4.0).
+  The Earth Observation Group's VIIRS annual composites are not used (paid
+  since June 2026).
+
+GHSL built-up surface (GHS-BUILT-S) R2023A, epochs 1975 to 2030, and
+population grid (GHS-POP) R2023A, epochs 2020, 2025 and 2030, 3 arc-seconds,
+European Commission Joint Research Centre
+  CC BY 4.0 under the Commission's reuse policy (Decision 2011/833/EU).
+  Attribution: "Pesaresi, M., Politis, P. (2023): GHS-BUILT-S R2023A" and
+  "Schiavina, M., Freire, S., Carioli, A., MacManus, K. (2023): GHS-POP
+  R2023A, European Commission, Joint Research Centre (JRC)". The 2025 and 2030
+  epochs are GHSL's projections. Read from
+  https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/
+  Mozambique mirrored in the public bucket as one COG a band per epoch.
+
+Google Open Buildings 2.5D Temporal, v1 (2016 to 2023)
+  CC BY 4.0. Attribution: "Google Open Buildings 2.5D Temporal Dataset;
+  Sirko, W. et al. (2023), High-resolution building and road detection from
+  Sentinel-2, arXiv:2310.11622". Read live from Google's public bucket
+  https://storage.googleapis.com/open-buildings-temporal-data/v1/ at the
+  rasters' 4 m overview; only the tile index for Mozambique is mirrored.
+
+Impact Observatory, Microsoft and Esri, 10 m annual land use and land cover
+(9-class), v02, 2017 to 2024
+  CC BY 4.0. Attribution: "Impact Observatory, Microsoft and Esri; Karra, K.
+  et al. (2021), Global land use/land cover with Sentinel 2 and deep
+  learning, IGARSS 2021". Read live in windows from the public bucket
+  https://io-10m-annual-lulc.s3.amazonaws.com/ for the Land cover tab;
+  nothing is mirrored.
+
+Hansen Global Forest Change 2000 to 2023, v1.11 (treecover2000, lossyear)
+  CC BY 4.0. Attribution: "Hansen, M. C., Potapov, P. V., Moore, R. et al.
+  (2013), High-Resolution Global Maps of 21st-Century Forest Cover Change,
+  Science 342, 850-853. Data available on-line from:
+  https://glad.earthengine.app/view/global-forest-change". Source:
+  Hansen/UMD/Google/USGS/NASA. Read live in windows from Google's public
+  bucket https://storage.googleapis.com/earthenginepartners-hansen/ for the
+  Land cover tab; nothing is mirrored.
+
+GLAD Global Land Cover and Land Use 2000 to 2020, v2 (2000, 2005, 2010,
+2015, 2020)
+  CC BY 4.0. Attribution: "Potapov, P., Hansen, M. C., Pickens, A. et al.
+  (2022), The global 2000-2020 land cover and land use change dataset
+  derived from the Landsat archive: first results, Front. Remote Sens. 3:
+  856903". Source: Hansen/UMD/Google/USGS/NASA. Read live in windows from
+  the same bucket (GLCLU2000-2020/v2/) for the Land cover tab; the map
+  values are grouped into the legend's general classes for display.
+
+World Bank, World Development Indicators: rural population growth
+(SP.RUR.TOTL.ZG), urban population growth (SP.URB.GROW) and population growth
+(SP.POP.GROW), 2015 to 2025, last updated 13 July 2026
+  CC BY 4.0. Attribution: "World Bank, World Development Indicators"; the rural
+  and urban split comes from UN World Urbanization Prospects. Read from
+  https://api.worldbank.org/v2/ ; the rows for Mozambique and six other
+  countries are kept as packages/data/src/gisele/data/tables/wdi_growth_v0.csv.
+
+World Bank, Global Findex Database: mobile money account (mobileaccount.t.d)
+and account (account.t.d), % age 15+, 2011 to 2024, last updated 6 October 2025
+  CC BY 4.0. Attribution: "World Bank, Global Findex Database". Read from
+  https://api.worldbank.org/v2/ (source 28); the rows for Mozambique, Kenya,
+  Uganda, Rwanda and Nigeria are kept as
+  packages/data/src/gisele/data/tables/findex_mobile_money_v0.csv.
+
+IOM Displacement Tracking Matrix, Mozambique, Mobility Tracking Assessment
+round 23 (27 October to 23 December 2025), public dataset of January 2026
+  CC BY (HDX). Citation required by IOM: "International Organization for
+  Migration (IOM), Jan 2026. DTM Mobility Tracking Assessment. IOM,
+  Mozambique." From HDX, dataset
+  mozambique-displacement-data-baseline-assessment-northern-mozambique-crisis-iom-dtm;
+  summed by district into
+  packages/data/src/gisele/data/tables/dtm_moz_districts_v0.csv.
+
+United Nations, World Population Prospects 2024, national totals, medium variant
+  CC BY 3.0 IGO. Attribution: "United Nations, Department of Economic and
+  Social Affairs, Population Division (2024). World Population Prospects
+  2024". Downloaded from https://population.un.org/wpp/ ; the rows for
+  Mozambique and six other countries from 2015 to 2050 are kept as
+  packages/data/src/gisele/data/tables/wpp2024_national_v0.csv.
+
+GHSL Settlement Model (GHS-SMOD) R2023A, European Commission Joint Research
+Centre
+  CC BY 4.0. Attribution: "Schiavina M., Melchiorri M., Pesaresi M. (2023):
+  GHS-SMOD R2023A, GHS settlement layers. European Commission, Joint Research
+  Centre (JRC)". https://ghsl.jrc.ec.europa.eu/
+
+GHSL population grid (GHS-POP) R2023A, epoch 2025, 3 arc-seconds, European
+Commission Joint Research Centre (mirrored for Mozambique)
+  CC BY 4.0. Attribution: "Schiavina M., Freire S., Carioli A., MacManus K.
+  (2023): GHS-POP R2023A, GHS population grid multitemporal (1975-2030).
+  European Commission, Joint Research Centre (JRC)".
+  https://ghsl.jrc.ec.europa.eu/
+
+National tile tables (tile-households-z14, v2-v3-2026-09-23.0-smod-R2023A-E2020),
+GISEle-L precompute, for Mozambique, Nigeria, Uganda, Rwanda and Kenya
+  WorldPop R2025A's persons and the twin's residential buildings and households
+  per zoom-14 tile, all and rural by GHS-SMOD R2023A. They hold nothing of the
+  Relative Wealth Index below. ODbL 1.0, as derived from the precompute's
+  Overture buildings. Attribution: "© OpenStreetMap contributors, Overture
+  Maps Foundation; WorldPop (www.worldpop.org), University of Southampton, for
+  the persons; GHSL SMOD R2023A (European Commission, JRC); GISEle-L
+  precompute".
+Relative Wealth Index, Data for Good at Meta (Mozambique, Nigeria, Uganda,
+Rwanda and Kenya, zoom-14 tiles)
+  CC BY-NC 4.0: free for research, not for commercial use. Attribution: Chi,
+  Fang, Chatterjee and Blumenstock (2022), "Microestimates of wealth for all
+  low- and middle-income countries", PNAS 119(3) e2113658119; Data for Good at
+  Meta. https://data.humdata.org/dataset/relative-wealth-index
+  Read from the Humanitarian Data Exchange and cached in the private bucket
+  only, never republished. The NonCommercial term reaches what a run derives
+  from it (the wealth scores, the households' consumption and the affordable
+  tariff), so those are for research use.
+
+World Bank Poverty and Inequality Platform (PIP), release
+20260922_2017_01_02_PROD: consumption per person by percentile, 2017 PPP, for
+Mozambique from the IOF 2022 survey (INE), and for Nigeria (LSS 2022), Uganda
+(UNHS 2023), Rwanda (EICV7 2023) and Kenya (KCHS 2022) from the surveys as PIP
+lists them
+  CC BY 4.0. Attribution: "World Bank (2026), Poverty and Inequality Platform
+  (version 20260922_2017_01_02_PROD) [data set]. pip.worldbank.org".
+  https://pip.worldbank.org/
+
+World Bank World Development Indicators (consumer price index, FP.CPI.TOTL)
+  CC BY 4.0. Attribution: "World Bank, World Development Indicators".
+  https://data.worldbank.org/
+
+Mozambique DHS 2022-23 (households by number of members), through the DHS
+Program API
+  Free to use with citation under the DHS Program's terms. Attribution:
+  "Instituto Nacional de Estatística (INE) and ICF, Moçambique Inquérito
+  Demográfico e de Saúde 2022-23 (MZ2022DHS), through the DHS Program API".
+  https://api.dhsprogram.com/
+
+Mozambique's 2017 census (IV RGPH 2017: households and private-dwelling
+population by district, Quadros 7, 52 and 3) and INE's population projections
+2017-2050, Instituto Nacional de Estatística (INE)
+  INE Open License Agreement, which asks every value-added product to carry
+  this notice: "This product was adapted from the Statistical Office of
+  Mozambique's information, which is licensed under the National Institute of
+  statistic's Open License Agreement". The homestead tables and the household
+  rules' national check carry it too. https://www.ine.gov.mz/web/guest/censo-2017
+
+ESA WorldCover 10 m 2021 v200
+  CC BY 4.0. Attribution: "© ESA WorldCover project 2021 / Contains modified
+  Copernicus Sentinel data (2021) processed by ESA WorldCover consortium".
+  https://esa-worldcover.org/
+  The Mozambique tiles are mirrored byte for byte in the public bucket.
+
+High Resolution Electricity Access (HREA), University of Michigan
+  CC BY 4.0. Attribution: "Min, B., O'Keeffe, Z., Abidoye, B., Gaba, K. M.,
+  Monroe, T., Stewart, B., Baugh, K., Sanchez-Andrade Nuño, B. (2024).
+  Lost in the Dark: A Survey of Energy Poverty from Space. Joule".
+  https://hrea.isr.umich.edu/
+  Read from the official globalnightlight bucket, not mirrored
+  (https://globalnightlight.s3.amazonaws.com/HREAv1.1_COGs/), every year from
+  2013 to 2020 for the buildings lit by year.
+
+Gridfinder, "Predictive mapping of the global power system using open data",
+Arderne, Zorn, Nicolas and Koks (2020), version 1.1.1
+  CC BY 4.0. https://doi.org/10.5281/zenodo.3628142
+
+OpenStreetMap data through Nominatim (geocoding) and the OpenFreeMap basemap
+  ODbL 1.0. Attribution: "© OpenStreetMap contributors".
+  Nominatim usage policy: https://operations.osmfoundation.org/policies/nominatim/
+
+Country table (packages/data/src/gisele/data/tables/country_table_v0.csv)
+  Compiled by the project from the public sources it lists, CC BY 4.0.
+
+PVGIS (Photovoltaic Geographical Information System) v5.3, EU Joint Research
+Centre, radiation database PVGIS-SARAH3, meteorology ERA5
+  Free reuse with acknowledgement under the Commission's reuse policy
+  (Decision 2011/833/EU). Attribution: "PVGIS © European Union, 2001-2026".
+  Results are cached per point and not redistributed, except one typical year
+  kept as a test fixture (tests/fixtures/typical_year_supply.parquet) with
+  this attribution.
+  https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis_en
+
+NASA POWER (Prediction Of Worldwide Energy Resources), hourly API (fallback)
+  Public domain; acknowledgement requested: "These data were obtained from
+  the NASA Langley Research Center (LaRC) POWER Project funded through the
+  NASA Earth Science/Applied Science Program". https://power.larc.nasa.gov/
+
+Mozambique master health facility list, Ministério da Saúde (MISAU), SIS-MA,
+describing end 2017, published by OCHA Mozambique on the Humanitarian Data
+Exchange (mozambique-health-facilities)
+  CC0 1.0 (public domain). Attribution given as a courtesy: "Ministério da
+  Saúde de Moçambique (MISAU), master health facility list (SIS-MA)".
+  https://data.humdata.org/dataset/mozambique-health-facilities
+
+Mozambique national school network (Rede Escolar), Instituto Nacional de
+Gestão e Redução do Risco de Desastres (INGD), CENOE, 2022, published by OCHA
+Mozambique on the Humanitarian Data Exchange (mozambique-school-data)
+  CC BY 4.0. Attribution: "INGD - CENOE, Mozambique school network (Rede
+  Escolar), via OCHA HDX".
+  https://data.humdata.org/dataset/mozambique-school-data
+
+Global Solar Atlas 2.0 (annual PVOUT and GHI, mirrored for Mozambique)
+  CC BY 4.0. Attribution: "Global Solar Atlas 2.0, a free, web-based
+  application developed and operated by Solargis s.r.o. on behalf of the
+  World Bank Group, utilizing Solargis data, with funding provided by the
+  Energy Sector Management Assistance Program (ESMAP)".
+  https://globalsolaratlas.info/
+
+Global Wind Atlas version 4.0 (mean wind speed at 50 m, mirrored for
+Mozambique, release folder country_tifs_v4; and at 10 m, read with the wind
+reading's switch on)
+  CC BY 4.0. Attribution: "Data obtained from the Global Wind Atlas version
+  4.0, a free, web-based application developed, owned and operated by the
+  Technical University of Denmark (DTU). The Global Wind Atlas version 4.0 is
+  released in partnership with the World Bank Group, utilizing data provided
+  by Vortex, using funding provided by the Energy Sector Management Assistance
+  Program (ESMAP). For additional information: https://globalwindatlas.info"
+  The atlas's terms of use forbid automatic access to the site, so its files
+  are downloaded by hand and copied from the private bucket's incoming/; the
+  50 m file was fetched by the atlas's country endpoint on 25 September 2026,
+  before those terms were read, and has to be downloaded again by hand.
+
+HydroRIVERS v1.0 (river reaches with their mean discharge; Mozambique's cut,
+kept in the private bucket only)
+  HydroSHEDS v1 License Agreement (WWF, HydroSHEDS Technical Documentation
+  v1.4, Appendix A): free for commercial and non-commercial use, never
+  distributed as a stand-alone product; it reaches end users only incorporated
+  in the tool, under terms at least as protective. Required attribution
+  (Exhibit B): "This product GISEle-L incorporates data from the HydroSHEDS
+  version 1 database which is (c) World Wildlife Fund, Inc. (2006-2022) and has
+  been used herein under license. WWF has not evaluated the data as altered and
+  incorporated within GISEle-L, and therefore gives no warranty regarding its
+  accuracy, completeness, currency or suitability for any particular purpose.
+  Portions of the HydroSHEDS v1 database incorporate data which are the
+  intellectual property rights of (c) USGS (2006-2008), NASA (2000-2005), ESRI
+  (1992-1998), CIAT (2004-2006), UNEP-WCMC (1993), WWF (2004), Commonwealth of
+  Australia (2007), and Her Royal Majesty and the British Crown and are used
+  under license. The HydroSHEDS v1 database and more information are available
+  at https://www.hydrosheds.org." Citation: Lehner, B., Grill, G. (2013),
+  "Global river hydrography and network routing: baseline data and new
+  approaches to study the world's large river systems", Hydrological Processes
+  27(15): 2171-2186. Before the tool goes public it needs terms of use at least
+  as protective, or HydroSHEDS' confirmation (RELEASE_BLOCKERS.md, point 5).
+
+RiverATLAS v1.0 (HydroATLAS; the reaches' natural discharge and stream gradient,
+joined to HydroRIVERS by reach ID; Mozambique's cut, kept in the private bucket
+only)
+  CC BY 4.0 as a collective database, with a licence per attribute group. Only
+  two groups come in, each CC BY 4.0 in its own right: H01, natural discharge
+  (dis_m3_pyr, dis_m3_pmn, dis_m3_pmx; WaterGAP v2.2, data of 2014, Doll et
+  al. 2003), and P03, stream gradient (sgr_dk_rav; EarthEnv-DEM90, Robinson
+  et al. 2014), as the RiverATLAS Catalog v1.0's data sheets ID-H01 and ID-P03
+  give them. No geometry comes in: the reaches stay under the HydroSHEDS v1
+  licence above, whose Exhibit B statement goes with them. Attribution:
+  "Natural discharge data from WaterGAP v2.2 (Doll et al. 2003) and stream
+  gradient data from EarthEnv-DEM90 (Robinson et al. 2014) have been used in
+  the spatial format as provided by RiverATLAS v1.0 (Linke et al. 2019)."
+  Citation: Linke, S., Lehner, B., Ouellet Dallaire, C., et al. (2019),
+  "Global hydro-environmental sub-basin and river reach characteristics at
+  high spatial resolution", Scientific Data 6: 283,
+  doi 10.1038/s41597-019-0300-6. Source: HydroATLAS's figshare record,
+  doi 10.6084/m9.figshare.9890531 (RiverATLAS_Data_v10.gdb.zip), downloaded
+  by hand on 4 November 2026. https://www.hydrosheds.org/hydroatlas
+
+Copernicus DEM GLO-30, read from the AWS open-data registry
+  Free with attribution under the Copernicus DEM licence. Attribution:
+  "© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018
+  provided under COPERNICUS by the European Union and ESA; all rights
+  reserved". https://registry.opendata.aws/copernicus-dem/
+
+Load-demand archetypes for rural users in Sub-Saharan Africa, v1.0.0 (RAMP
+household, health-facility and school hourly series, mirrored byte for byte
+with its version, block 3's hourly shapes)
+  Data CC BY 4.0, code EUPL-1.2. Attribution: Stevanato, N. (2026),
+  "Load-demand archetypes for rural users in Sub-Saharan Africa", Zenodo,
+  doi 10.5281/zenodo.22832973; method: Stevanato, Sangiorgio, Mereu and
+  Colombo (2023), IEEE PES/IAS PowerAfrica,
+  doi 10.1109/POWERAFRICA57932.2023.10363287; RAMP: Lombardi, Balderrama,
+  Quoilin and Colombo (2019), Energy 177, 433-444.
+  https://doi.org/10.5281/zenodo.22832973
+
+MicroGridsPy 2.1 (github.com/MicroGridsPy/MicroGridsPy, commit
+1838a6c4b2937a2255223098d14621d2d5a951a6), ported headless as block 6's
+reported supply engine in packages/core/src/gisele/core/block6/mgpy/
+  EUPL v1.2, the licence file at the pinned commit; the port is distributed
+  under this repository's EUPL-1.2. The model-creation, constraint and results
+  modules are upstream's as they are, without the file reads, the Excel files,
+  the console and the plots (scripts/port_mgpy.py); the initialisation and
+  resolution modules are ported by hand and say what changed.
+  Contributors, as upstream's AUTHORS file lists them: Nicolò Stevanato,
+  Alessandro Onori, Riccardo Mereu, Emanuela Colombo (Politecnico di Milano);
+  past contributors Gianluca Pellecchia, Ivan Sangiorgio, Francesco Lombardi,
+  Giulia Guidicini, Lorenzo Rinaldi; based on the original model by Sergio
+  Balderrama and Sylvain Quoilin (Université de Liège).
+
+gisele-local v0.7.2 (Darlain Edeme and contributors, MIT licence), ported in
+part: the LV network engine by Aleksandar Dimovski and the single-year supply
+LP. Copyright (c) 2026 Darlain Edeme and contributors. The MIT notice:
+  Permission is hereby granted, free of charge, to any person obtaining a
+  copy of this software and associated documentation files (the "Software"),
+  to deal in the Software without restriction, including without limitation
+  the rights to use, copy, modify, merge, publish, distribute, sublicense,
+  and/or sell copies of the Software, and to permit persons to whom the
+  Software is furnished to do so, subject to the following conditions: The
+  above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED
+  "AS IS", WITHOUT WARRANTY OF ANY KIND.
+  https://github.com/darlainedeme/gisele-local
+
+MapLibre GL JS 4.7.1 (github.com/maplibre/maplibre-gl-js), laid into the
+report's HTML so its maps pan and zoom with the file opened on its own; the
+files are in packages/api/src/gisele/api/vendor/maplibre/, unchanged
+  BSD-3-Clause. Copyright (c) 2023, MapLibre contributors; Copyright (c)
+  2020, Mapbox. The licence text travels with the files (LICENSE.txt there).
+
+Data read by the productive-use page
+
+MapSPAM 2020 v2r2, production by crop, IFPRI
+  CC BY-SA 4.0. Attribution: "International Food Policy Research Institute
+  (IFPRI) (2024), Global Spatially-Disaggregated Crop Production Statistics
+  Data for 2020 Version 2.0 Release 2, Harvard Dataverse,
+  https://doi.org/10.7910/DVN/SWPENT. This data was provided by the
+  International Food Policy Research Institute (IFPRI). IFPRI bears no
+  responsibility for the analyses or interpretations of the data presented
+  here." The Mozambique cut in the public bucket is an adaptation: the
+  global production rasters clipped to Mozambique and its borders, values
+  unchanged. As an adaptation of share-alike data it is shared under CC
+  BY-SA 4.0, not the CC BY 4.0 of the tool's own data artefacts. Like
+  OpenCelliD, it is shown with this attribution and kept out of anything the
+  tool publishes under CC BY 4.0.
+  The test fixtures tests/fixtures/productive_v2_runs.json and
+  tests/fixtures/productive_v2_sites.json, and the crop rows of
+  packages/web/src/pages/landChange.test.tsx, carry crop tonnages derived from
+  it (catchment sums of the Mozambique cut), so they are shared under CC BY-SA
+  4.0 with this attribution too.
+  A report names MapSPAM in its Annex B, with this licence and attribution,
+  wherever its business cases read it.
+
+Gridded Livestock of the World 4 (GLW4), cattle 2015, 5 arc-minutes
+  CC0 1.0. Gilbert, M. et al. (2022), FAO, Harvard Dataverse,
+  https://doi.org/10.7910/DVN/LHBICE
+
+GGCMI Phase 3 crop calendar, rainfed (Jaegermeyr et al. 2021)
+  CC BY 4.0. https://doi.org/10.5281/zenodo.5062513 Read as a cross-check of the planting date only; the harvest
+  window comes from FEWS NET.
+
+FEWS NET, Mozambique seasonal calendar
+  Reused with attribution under FEWS NET's terms (help.fews.net): "Famine
+  Early Warning Systems Network (FEWS NET), Mozambique Seasonal Calendar".
+  The calendar's zones are carried as a table of month ranges by province.
+
+African Transport Systems Database, ports (Colombo et al. 2026, CCG)
+  CC BY 4.0, https://doi.org/10.5281/zenodo.17861120, built in part on OpenStreetMap data (ODbL 1.0, "©
+  OpenStreetMap contributors").
+
+Downscaled Spatial Economic Activity for Africa, pre-release v1
+(Schlosser and Russell 2026, Oxford ECI, CCG)
+  CC BY 4.0. https://doi.org/10.5281/zenodo.19354168
+
+RAMP (rampdemand 0.5.2), the load-shape generator of the v2 catalogue's
+shapes, used as a library at build time
+  EUPL-1.2. Lombardi, Balderrama, Quoilin and Colombo (2019), Energy 177,
+  433-444.
+
+JRC Global Flood Hazard map, 100-year return period (floodMapGL_rp100y, 2016)
+  CC BY 4.0, (c) European Union, 1995-2026. Dottori, F. et al., European
+  Commission Joint Research Centre, https://data.jrc.ec.europa.eu/collection/id-0054
+  The Mozambique cut in the public bucket is an adaptation: the global raster
+  clipped to the country with a 0.25 degree margin, no-data set to 0.
+
+UCDP Georeferenced Event Dataset, global version 26.1 and candidate events
+v26.0.1 to v26.0.8
+  CC BY 4.0. Sundberg, R. and Melander, E. (2013), Journal of Peace Research
+  50(4); Davies, S., Pettersson, T. and Öberg, M. (2025), Journal of Peace
+  Research. https://ucdp.uu.se/downloads/ The mirror keeps the events within
+  1.5 degrees of the country and eight of the dataset's columns; candidate
+  events are provisional.
+
+IBTrACS v04r01, South Indian basin
+  Public domain (NOAA NCEI). Knapp, K. R. et al. (2010), Bulletin of the
+  American Meteorological Society 91; Gahtan, J. et al. (2024), IBTrACS
+  v04r01, https://doi.org/10.25921/82ty-9e16 The mirror keeps the track points
+  within 3 degrees of the country.
+
+OpenCelliD cell positions, by mobile country code
+  CC BY-SA 4.0. OpenCelliD Project (Unwired Labs), https://opencellid.org
+  The mirror keeps each country's file as published on its day, less the cells
+  placed outside the country's box with a 1 degree margin, as Parquet. It is
+  shown with this attribution and kept out of anything the tool publishes
+  under CC BY 4.0. The download needs a free
+  token; the mirror carries none.
+
+Travel time to health care, motorised and walking only, 2020 (Malaria Atlas
+Project)
+  CC BY 3.0 Unported (MAP's open access policy). Weiss, D. J. et al. (2020),
+  Global maps of travel time to healthcare facilities, Nature Medicine 26,
+  1835-1838. https://malariaatlas.org The Mozambique cut in the public bucket
+  is the two surfaces read over the country's box with a 0.2 degree margin
+  through MAP's WCS, with no data set to -9999.
+
+Water Point Data Exchange, WPdx-Basic
+  CC BY 4.0, as WPdx publishes its data (the dataset's own metadata names no
+  licence). Water Point Data Exchange, https://www.waterpointdata.org; each
+  point's original source is kept in its row. The mirror keeps Mozambique's
+  rows and 14 of the dataset's columns.
+
+IATI activities through d-portal
+  Each activity is published to IATI by its reporting organisation under that
+  organisation's own licence, recorded on the IATI Registry; the reporting
+  organisation and its reference are kept in each row. Read keyless through
+  d-portal.org. The mirror keeps the activities with a point in Mozambique's
+  box, one row per activity and point, with each activity's main sector.

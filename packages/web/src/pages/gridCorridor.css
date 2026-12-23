@@ -1,0 +1,6 @@
+.corridor-pick { font: inherit; font-size: 12px; padding: 0 4px; max-width: 18em; border: 1px solid var(--line); border-radius: 4px; background: var(--card, transparent); color: inherit; }
+/* its figures: the labels take what they need, so a figure keeps to one line where it can, and the
+   panel keeps to one screen at 1440 */
+.corridor-panel .kv { grid-template-columns: max-content minmax(0, 1fr); }
+.corridor-panel .kv > div { padding: 4px 0; }
+.corridor-panel > p { margin: 4px 0; }

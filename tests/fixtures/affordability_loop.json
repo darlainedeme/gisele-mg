@@ -1,0 +1,845 @@
+{
+ "about": "An invented community of 800 households whose affordability loop meets at a fixed point under both lenses: the loop's outputs, and of blocks 6, 8 and 9 only the figures the report's summary and section 8 read. Every figure is made up.",
+ "outputs": {
+  "affordability@investor": {
+   "at_affordable": {
+    "basis": "consumption",
+    "connection_share_p50": 0.5,
+    "connections_year5": 400.0,
+    "consumption_lcu_month": 6000.0,
+    "consumption_usd_month": 94.0,
+    "cost_reflective_usd_kwh": 1.15,
+    "costs": {
+     "capex_usd": 485000.0,
+     "cost_per_connection_usd": 1212.5,
+     "levelised_cost_usd_kwh": 1.2075,
+     "opex_per_connection_month_usd": 1.2
+    },
+    "currency": "MZN",
+    "gap": {
+     "capital": {
+      "gap_usd": 657312.0,
+      "grant_share_of_capex": 1.3553,
+      "per_connection_usd": 1643.28,
+      "pv_usd": 657312.0
+     },
+     "message": null,
+     "operating": {
+      "cost_usd_kwh": 0.12,
+      "margin_usd_kwh": 0.03,
+      "revenue_usd_kwh": 0.15,
+      "subsidy_per_connection_year_usd": 0.0,
+      "subsidy_usd_kwh": 0.0
+     },
+     "status": "capital_gap",
+     "subsidy": {
+      "connections_year5": 400.0,
+      "gap_usd_kwh": 1.0,
+      "kwh_pv": 657311.0,
+      "public_fixed": true,
+      "pv_per_connection_usd": 1643.28,
+      "pv_usd": 657312.0,
+      "rate": 0.12,
+      "rule": "the gap per kWh on every kWh sold, in present value, per connection in year 5"
+     }
+    },
+    "household": "the site's median household",
+    "households": {
+     "p10": 370.0,
+     "p50": 380.0,
+     "p90": 390.0
+    },
+    "households_before_cap_p50": 380.0,
+    "households_in_polygon": 800.0,
+    "lifetime_cost_usd": 606250.0,
+    "network": {
+     "lv_cable_m": 6000.0,
+     "lv_route_m": 4500.0,
+     "meters": 400,
+     "mv_route_m": null,
+     "pruned": {
+      "buildings_beyond_p90_set": 0,
+      "cable_m": 6000.0,
+      "cable_m_design": 6000.0,
+      "check": "the design's own (voltage and loading at its P90 set)",
+      "drops": 390,
+      "drops_design": 390,
+      "feeders_emptied": 0,
+      "meters": 400,
+      "meters_design": 400,
+      "route_m": 4500.0,
+      "route_m_design": 4500.0
+     },
+     "status": "computed"
+    },
+    "offer_share": 0.5,
+    "package_kwh_year": 365.0,
+    "productive_users": 12,
+    "public_facilities": 1.0,
+    "rule": "the highest tariff at which 365 kWh a year costs no more than 5% of the site's median household's consumption, the Multi-Tier Framework's test read against consumption",
+    "share_of_consumption": 0.05,
+    "share_of_offer": 0.9,
+    "subsidy_pv_per_connection_usd": 1643.28,
+    "supply": {
+     "battery_kwh": 143.0,
+     "diesel_share": 0.04,
+     "engine": "preview",
+     "genset_kw": 4.0,
+     "lcoe_usd_kwh": 0.28,
+     "network_losses_share": 0.08,
+     "npc_usd": 218250.0,
+     "pv_kwp": 84.0,
+     "renewable_share": 0.96,
+     "resolution": "8,760 hours for the sizes and dispatch; 24 representative days for the lifetime fixed point, the sensitivities and the frontier",
+     "status": "computed",
+     "unserved_share": 0.0005
+    },
+    "take_up_p50": 0.5,
+    "target_share": 0.45,
+    "tariff_usd_kwh": 0.15
+   },
+   "at_offer": {
+    "connection_share_p50": 0.5,
+    "connections_year5": 400.0,
+    "cost_reflective_usd_kwh": 1.14,
+    "costs": {
+     "capex_usd": 490000.0,
+     "cost_per_connection_usd": 1225.0,
+     "levelised_cost_usd_kwh": 1.197,
+     "opex_per_connection_month_usd": 1.2
+    },
+    "gap": {
+     "capital": {
+      "gap_usd": 683604.0,
+      "grant_share_of_capex": 1.3951,
+      "per_connection_usd": 1709.01,
+      "pv_usd": 683604.0
+     },
+     "message": "needs operating subsidy: the revenue does not cover the running costs",
+     "operating": {
+      "cost_usd_kwh": 0.12,
+      "margin_usd_kwh": -0.02,
+      "revenue_usd_kwh": 0.1,
+      "subsidy_per_connection_year_usd": 0.0,
+      "subsidy_usd_kwh": 0.0
+     },
+     "status": "needs_operating_subsidy",
+     "subsidy": {
+      "connections_year5": 400.0,
+      "gap_usd_kwh": 1.04,
+      "kwh_pv": 657311.0,
+      "public_fixed": true,
+      "pv_per_connection_usd": 1709.01,
+      "pv_usd": 683604.0,
+      "rate": 0.12,
+      "rule": "the gap per kWh on every kWh sold, in present value, per connection in year 5"
+     }
+    },
+    "households": {
+     "p10": 370.0,
+     "p50": 380.0,
+     "p90": 390.0
+    },
+    "households_before_cap_p50": 380.0,
+    "households_in_polygon": 800.0,
+    "lifetime_cost_usd": 612500.0,
+    "network": {
+     "lv_cable_m": 6000.0,
+     "lv_route_m": 4500.0,
+     "meters": 400,
+     "mv_route_m": null,
+     "pruned": {
+      "buildings_beyond_p90_set": 0,
+      "cable_m": 6000.0,
+      "cable_m_design": 6000.0,
+      "check": "the design's own (voltage and loading at its P90 set)",
+      "drops": 390,
+      "drops_design": 390,
+      "feeders_emptied": 0,
+      "meters": 400,
+      "meters_design": 400,
+      "route_m": 4500.0,
+      "route_m_design": 4500.0
+     },
+     "status": "computed"
+    },
+    "productive_users": 12,
+    "public_facilities": 1.0,
+    "subsidy_pv_per_connection_usd": 1709.01,
+    "supply": {
+     "battery_kwh": 145.0,
+     "diesel_share": 0.04,
+     "engine": "preview",
+     "genset_kw": 4.0,
+     "lcoe_usd_kwh": 0.28,
+     "network_losses_share": 0.08,
+     "npc_usd": 220500.0,
+     "pv_kwp": 85.0,
+     "renewable_share": 0.96,
+     "resolution": "8,760 hours for the sizes and dispatch; 24 representative days for the lifetime fixed point, the sensitivities and the frontier",
+     "status": "computed",
+     "unserved_share": 0.0005
+    },
+    "take_up_p50": 0.5,
+    "tariff_usd_kwh": 0.1
+   },
+   "bracket": [
+    1.14,
+    1.3
+   ],
+   "ceiling_basis": "the top of block 3's curve, USD 1.5/kWh",
+   "ceiling_usd_kwh": 1.5,
+   "code_version": "affordability/13",
+   "fixed_point": {
+    "connection_share_p50": 0.425,
+    "connections_year5": 340.0,
+    "cost_reflective_loop_usd_kwh": 1.298,
+    "cost_reflective_usd_kwh": 1.29,
+    "costs": {
+     "capex_usd": 430000.0,
+     "cost_per_connection_usd": 1264.71,
+     "levelised_cost_usd_kwh": 1.3545,
+     "opex_per_connection_month_usd": 1.2
+    },
+    "gap": {
+     "capital": {
+      "gap_usd": 0.0,
+      "grant_share_of_capex": 0.0,
+      "per_connection_usd": 0.0,
+      "pv_usd": 0.0
+     },
+     "message": null,
+     "operating": {
+      "cost_usd_kwh": 0.12,
+      "margin_usd_kwh": 1.18,
+      "revenue_usd_kwh": 1.3,
+      "subsidy_per_connection_year_usd": 0.0,
+      "subsidy_usd_kwh": 0.0
+     },
+     "status": "capital_gap",
+     "subsidy": {
+      "connections_year5": 340.0,
+      "gap_usd_kwh": -0.01,
+      "kwh_pv": 558714.4,
+      "public_fixed": true,
+      "pv_per_connection_usd": -16.43,
+      "pv_usd": -5586.2,
+      "rate": 0.12,
+      "rule": "the gap per kWh on every kWh sold, in present value, per connection in year 5"
+     }
+    },
+    "households": {
+     "p10": 310.0,
+     "p50": 320.0,
+     "p90": 330.0
+    },
+    "households_before_cap_p50": 320.0,
+    "households_in_polygon": 800.0,
+    "lifetime_cost_usd": 537500.0,
+    "network": {
+     "lv_cable_m": 6000.0,
+     "lv_route_m": 4500.0,
+     "meters": 340,
+     "mv_route_m": null,
+     "pruned": {
+      "buildings_beyond_p90_set": 0,
+      "cable_m": 6000.0,
+      "cable_m_design": 6000.0,
+      "check": "the design's own (voltage and loading at its P90 set)",
+      "drops": 330,
+      "drops_design": 390,
+      "feeders_emptied": 0,
+      "meters": 340,
+      "meters_design": 400,
+      "route_m": 4500.0,
+      "route_m_design": 4500.0
+     },
+     "status": "computed"
+    },
+    "productive_users": 12,
+    "public_facilities": 1.0,
+    "subsidy_pv_per_connection_usd": -16.43,
+    "supply": {
+     "battery_kwh": 95.0,
+     "diesel_share": 0.04,
+     "engine": "preview",
+     "genset_kw": 3.0,
+     "lcoe_usd_kwh": 0.27,
+     "network_losses_share": 0.08,
+     "npc_usd": 193500.0,
+     "pv_kwp": 60.0,
+     "renewable_share": 0.96,
+     "resolution": "8,760 hours for the sizes and dispatch; 24 representative days for the lifetime fixed point, the sensitivities and the frontier",
+     "status": "computed",
+     "unserved_share": 0.0005
+    },
+    "take_up_p50": 0.425,
+    "tariff_usd_kwh": 1.3
+   },
+   "infeasible": null,
+   "least_gap": null,
+   "least_subsidy": null,
+   "message": null,
+   "mode": "cost_reflective",
+   "notes": [],
+   "parameters": {
+    "max_passes": {
+     "band": null,
+     "note": "at most eight passes after the run's own, at the offer",
+     "sources": [],
+     "status": "computed",
+     "tag": "default",
+     "unit": "passes",
+     "value": 8
+    },
+    "tolerance_share": {
+     "band": null,
+     "note": "a fixed point: the tariff within this share of its need",
+     "sources": [],
+     "status": "computed",
+     "tag": "default",
+     "unit": "share of the tariff",
+     "value": 0.01
+    },
+    "tolerance_usd_kwh": {
+     "band": null,
+     "note": "a fixed point: the tariff within this of what its pass needs (or the share below)",
+     "sources": [],
+     "status": "computed",
+     "tag": "default",
+     "unit": "USD/kWh",
+     "value": 0.002
+    }
+   },
+   "passes": [
+    {
+     "battery_kwh": 145.0,
+     "capex_usd": 490000.0,
+     "capital_gap_per_connection_usd": 1709.01,
+     "connection_share_p50": 0.5,
+     "cost_per_connection_usd": 1225.0,
+     "cost_reflective_usd_kwh": 1.14,
+     "gap_usd_kwh": 1.04,
+     "households_p50": 380.0,
+     "lv_cable_m": 6000.0,
+     "pass": 0,
+     "pv_kwp": 85.0,
+     "rule": "the run's own pass, at the offer",
+     "subsidy_pv_per_connection_usd": 1709.01,
+     "tariff_usd_kwh": 0.1
+    },
+    {
+     "battery_kwh": 95.0,
+     "capex_usd": 430000.0,
+     "capital_gap_per_connection_usd": 0.0,
+     "connection_share_p50": 0.425,
+     "cost_per_connection_usd": 1264.71,
+     "cost_reflective_usd_kwh": 1.29,
+     "gap_usd_kwh": -0.01,
+     "households_p50": 320.0,
+     "lv_cable_m": 6000.0,
+     "pass": 1,
+     "pv_kwp": 60.0,
+     "rule": "the fixed point",
+     "subsidy_pv_per_connection_usd": -16.43,
+     "tariff_usd_kwh": 1.3
+    }
+   ],
+   "reason": null,
+   "rule": "the tariff at which price and uptake meet",
+   "site_id": "s_00000000e8a0e8a0",
+   "statement": null,
+   "status": "fixed_point",
+   "verdict": null,
+   "verdict_supply": {
+    "kind": "fixed_point",
+    "on": "pass",
+    "preview": {
+     "battery_kwh": 95.0,
+     "battery_life_years": 10.0,
+     "genset_kw": 3.0,
+     "genset_life_years": 15.0,
+     "lcoe_usd_kwh": 0.27,
+     "lost_load_penalty_usd": 500.0,
+     "npc_usd": 193500.0,
+     "pv_kwp": 60.0,
+     "resolution": "8,760 hours for the sizes and dispatch; 24 representative days for the lifetime fixed point, the sensitivities and the frontier"
+    },
+    "rule": "where price and uptake meet",
+    "tariff_usd_kwh": 1.3
+   }
+  },
+  "affordability@planner": {
+   "at_affordable": {
+    "basis": "consumption",
+    "connection_share_p50": 0.5,
+    "connections_year5": 400.0,
+    "consumption_lcu_month": 6000.0,
+    "consumption_usd_month": 94.0,
+    "cost_reflective_usd_kwh": 0.56,
+    "costs": {
+     "capex_usd": 495000.0,
+     "cost_per_connection_usd": 1237.5,
+     "levelised_cost_usd_kwh": 0.588,
+     "opex_per_connection_month_usd": 1.0
+    },
+    "currency": "MZN",
+    "gap": {
+     "capital": {
+      "gap_usd": 413836.0,
+      "grant_share_of_capex": 0.836,
+      "per_connection_usd": 1034.59,
+      "pv_usd": 413836.0
+     },
+     "message": null,
+     "operating": {
+      "cost_usd_kwh": 0.12,
+      "margin_usd_kwh": 0.03,
+      "revenue_usd_kwh": 0.15,
+      "subsidy_per_connection_year_usd": 0.0,
+      "subsidy_usd_kwh": 0.0
+     },
+     "status": "capital_gap",
+     "subsidy": {
+      "connections_year5": 400.0,
+      "gap_usd_kwh": 0.41,
+      "kwh_pv": 1009353.1,
+      "public_fixed": true,
+      "pv_per_connection_usd": 1034.59,
+      "pv_usd": 413836.0,
+      "rate": 0.06,
+      "rule": "the gap per kWh on every kWh sold, in present value, per connection in year 5"
+     }
+    },
+    "household": "the site's median household",
+    "households": {
+     "p10": 370.0,
+     "p50": 380.0,
+     "p90": 390.0
+    },
+    "households_before_cap_p50": 380.0,
+    "households_in_polygon": 800.0,
+    "lifetime_cost_usd": 618750.0,
+    "network": {
+     "lv_cable_m": 6000.0,
+     "lv_route_m": 4500.0,
+     "meters": 400,
+     "mv_route_m": null,
+     "pruned": {
+      "buildings_beyond_p90_set": 0,
+      "cable_m": 6000.0,
+      "cable_m_design": 6000.0,
+      "check": "the design's own (voltage and loading at its P90 set)",
+      "drops": 390,
+      "drops_design": 390,
+      "feeders_emptied": 0,
+      "meters": 400,
+      "meters_design": 400,
+      "route_m": 4500.0,
+      "route_m_design": 4500.0
+     },
+     "status": "computed"
+    },
+    "offer_share": 0.5,
+    "package_kwh_year": 365.0,
+    "productive_users": 12,
+    "public_facilities": 1.0,
+    "rule": "the highest tariff at which 365 kWh a year costs no more than 5% of the site's median household's consumption, the Multi-Tier Framework's test read against consumption",
+    "share_of_consumption": 0.05,
+    "share_of_offer": 0.9,
+    "subsidy_pv_per_connection_usd": 1034.59,
+    "supply": {
+     "battery_kwh": 148.0,
+     "diesel_share": 0.04,
+     "engine": "preview",
+     "genset_kw": 4.0,
+     "lcoe_usd_kwh": 0.2,
+     "network_losses_share": 0.08,
+     "npc_usd": 222750.0,
+     "pv_kwp": 88.0,
+     "renewable_share": 0.96,
+     "resolution": "8,760 hours for the sizes and dispatch; 24 representative days for the lifetime fixed point, the sensitivities and the frontier",
+     "status": "computed",
+     "unserved_share": 0.0005
+    },
+    "take_up_p50": 0.5,
+    "target_share": 0.45,
+    "tariff_usd_kwh": 0.15
+   },
+   "at_offer": {
+    "connection_share_p50": 0.5,
+    "connections_year5": 400.0,
+    "cost_reflective_usd_kwh": 0.55,
+    "costs": {
+     "capex_usd": 500000.0,
+     "cost_per_connection_usd": 1250.0,
+     "levelised_cost_usd_kwh": 0.5775,
+     "opex_per_connection_month_usd": 1.0
+    },
+    "gap": {
+     "capital": {
+      "gap_usd": 454208.0,
+      "grant_share_of_capex": 0.9084,
+      "per_connection_usd": 1135.52,
+      "pv_usd": 454208.0
+     },
+     "message": "needs operating subsidy: the revenue does not cover the running costs",
+     "operating": {
+      "cost_usd_kwh": 0.12,
+      "margin_usd_kwh": -0.02,
+      "revenue_usd_kwh": 0.1,
+      "subsidy_per_connection_year_usd": 0.0,
+      "subsidy_usd_kwh": 0.0
+     },
+     "status": "needs_operating_subsidy",
+     "subsidy": {
+      "connections_year5": 400.0,
+      "gap_usd_kwh": 0.45,
+      "kwh_pv": 1009353.1,
+      "public_fixed": true,
+      "pv_per_connection_usd": 1135.52,
+      "pv_usd": 454208.0,
+      "rate": 0.06,
+      "rule": "the gap per kWh on every kWh sold, in present value, per connection in year 5"
+     }
+    },
+    "households": {
+     "p10": 370.0,
+     "p50": 380.0,
+     "p90": 390.0
+    },
+    "households_before_cap_p50": 380.0,
+    "households_in_polygon": 800.0,
+    "lifetime_cost_usd": 625000.0,
+    "network": {
+     "lv_cable_m": 6000.0,
+     "lv_route_m": 4500.0,
+     "meters": 400,
+     "mv_route_m": null,
+     "pruned": {
+      "buildings_beyond_p90_set": 0,
+      "cable_m": 6000.0,
+      "cable_m_design": 6000.0,
+      "check": "the design's own (voltage and loading at its P90 set)",
+      "drops": 390,
+      "drops_design": 390,
+      "feeders_emptied": 0,
+      "meters": 400,
+      "meters_design": 400,
+      "route_m": 4500.0,
+      "route_m_design": 4500.0
+     },
+     "status": "computed"
+    },
+    "productive_users": 12,
+    "public_facilities": 1.0,
+    "subsidy_pv_per_connection_usd": 1135.52,
+    "supply": {
+     "battery_kwh": 150.0,
+     "diesel_share": 0.04,
+     "engine": "preview",
+     "genset_kw": 4.0,
+     "lcoe_usd_kwh": 0.2,
+     "network_losses_share": 0.08,
+     "npc_usd": 225000.0,
+     "pv_kwp": 90.0,
+     "renewable_share": 0.96,
+     "resolution": "8,760 hours for the sizes and dispatch; 24 representative days for the lifetime fixed point, the sensitivities and the frontier",
+     "status": "computed",
+     "unserved_share": 0.0005
+    },
+    "take_up_p50": 0.5,
+    "tariff_usd_kwh": 0.1
+   },
+   "bracket": [
+    0.55,
+    0.6
+   ],
+   "ceiling_basis": "the top of block 3's curve, USD 1.5/kWh",
+   "ceiling_usd_kwh": 1.5,
+   "code_version": "affordability/13",
+   "fixed_point": {
+    "connection_share_p50": 0.475,
+    "connections_year5": 380.0,
+    "cost_reflective_loop_usd_kwh": 0.598,
+    "cost_reflective_usd_kwh": 0.602,
+    "costs": {
+     "capex_usd": 440000.0,
+     "cost_per_connection_usd": 1157.89,
+     "levelised_cost_usd_kwh": 0.6321,
+     "opex_per_connection_month_usd": 1.0
+    },
+    "gap": {
+     "capital": {
+      "gap_usd": 1919.0,
+      "grant_share_of_capex": 0.0044,
+      "per_connection_usd": 5.05,
+      "pv_usd": 1919.0
+     },
+     "message": null,
+     "operating": {
+      "cost_usd_kwh": 0.12,
+      "margin_usd_kwh": 0.48,
+      "revenue_usd_kwh": 0.6,
+      "subsidy_per_connection_year_usd": 0.0,
+      "subsidy_usd_kwh": 0.0
+     },
+     "status": "capital_gap",
+     "subsidy": {
+      "connections_year5": 380.0,
+      "gap_usd_kwh": 0.002,
+      "kwh_pv": 958885.4,
+      "public_fixed": true,
+      "pv_per_connection_usd": 5.05,
+      "pv_usd": 1919.0,
+      "rate": 0.06,
+      "rule": "the gap per kWh on every kWh sold, in present value, per connection in year 5"
+     }
+    },
+    "households": {
+     "p10": 350.0,
+     "p50": 360.0,
+     "p90": 370.0
+    },
+    "households_before_cap_p50": 360.0,
+    "households_in_polygon": 800.0,
+    "lifetime_cost_usd": 550000.0,
+    "network": {
+     "lv_cable_m": 6000.0,
+     "lv_route_m": 4500.0,
+     "meters": 380,
+     "mv_route_m": null,
+     "pruned": {
+      "buildings_beyond_p90_set": 0,
+      "cable_m": 6000.0,
+      "cable_m_design": 6000.0,
+      "check": "the design's own (voltage and loading at its P90 set)",
+      "drops": 370,
+      "drops_design": 390,
+      "feeders_emptied": 0,
+      "meters": 380,
+      "meters_design": 400,
+      "route_m": 4500.0,
+      "route_m_design": 4500.0
+     },
+     "status": "computed"
+    },
+    "productive_users": 12,
+    "public_facilities": 1.0,
+    "subsidy_pv_per_connection_usd": 5.05,
+    "supply": {
+     "battery_kwh": 120.0,
+     "diesel_share": 0.04,
+     "engine": "preview",
+     "genset_kw": 3.5,
+     "lcoe_usd_kwh": 0.19,
+     "network_losses_share": 0.08,
+     "npc_usd": 198000.0,
+     "pv_kwp": 75.0,
+     "renewable_share": 0.96,
+     "resolution": "8,760 hours for the sizes and dispatch; 24 representative days for the lifetime fixed point, the sensitivities and the frontier",
+     "status": "computed",
+     "unserved_share": 0.0005
+    },
+    "take_up_p50": 0.475,
+    "tariff_usd_kwh": 0.6
+   },
+   "infeasible": null,
+   "least_gap": null,
+   "least_subsidy": null,
+   "message": null,
+   "mode": "cost_reflective",
+   "notes": [],
+   "parameters": {
+    "max_passes": {
+     "band": null,
+     "note": "at most eight passes after the run's own, at the offer",
+     "sources": [],
+     "status": "computed",
+     "tag": "default",
+     "unit": "passes",
+     "value": 8
+    },
+    "tolerance_share": {
+     "band": null,
+     "note": "a fixed point: the tariff within this share of its need",
+     "sources": [],
+     "status": "computed",
+     "tag": "default",
+     "unit": "share of the tariff",
+     "value": 0.01
+    },
+    "tolerance_usd_kwh": {
+     "band": null,
+     "note": "a fixed point: the tariff within this of what its pass needs (or the share below)",
+     "sources": [],
+     "status": "computed",
+     "tag": "default",
+     "unit": "USD/kWh",
+     "value": 0.002
+    }
+   },
+   "passes": [
+    {
+     "battery_kwh": 150.0,
+     "capex_usd": 500000.0,
+     "capital_gap_per_connection_usd": 1135.52,
+     "connection_share_p50": 0.5,
+     "cost_per_connection_usd": 1250.0,
+     "cost_reflective_usd_kwh": 0.55,
+     "gap_usd_kwh": 0.45,
+     "households_p50": 380.0,
+     "lv_cable_m": 6000.0,
+     "pass": 0,
+     "pv_kwp": 90.0,
+     "rule": "the run's own pass, at the offer",
+     "subsidy_pv_per_connection_usd": 1135.52,
+     "tariff_usd_kwh": 0.1
+    },
+    {
+     "battery_kwh": 120.0,
+     "capex_usd": 440000.0,
+     "capital_gap_per_connection_usd": 5.05,
+     "connection_share_p50": 0.475,
+     "cost_per_connection_usd": 1157.89,
+     "cost_reflective_usd_kwh": 0.602,
+     "gap_usd_kwh": 0.002,
+     "households_p50": 360.0,
+     "lv_cable_m": 6000.0,
+     "pass": 1,
+     "pv_kwp": 75.0,
+     "rule": "the fixed point",
+     "subsidy_pv_per_connection_usd": 5.05,
+     "tariff_usd_kwh": 0.6
+    }
+   ],
+   "reason": null,
+   "rule": "the tariff at which price and uptake meet",
+   "site_id": "s_00000000e8a0e8a0",
+   "statement": null,
+   "status": "fixed_point",
+   "verdict": null,
+   "verdict_supply": {
+    "kind": "fixed_point",
+    "on": "pass",
+    "preview": {
+     "battery_kwh": 120.0,
+     "battery_life_years": 10.0,
+     "genset_kw": 3.5,
+     "genset_life_years": 15.0,
+     "lcoe_usd_kwh": 0.19,
+     "lost_load_penalty_usd": 500.0,
+     "npc_usd": 198000.0,
+     "pv_kwp": 75.0,
+     "resolution": "8,760 hours for the sizes and dispatch; 24 representative days for the lifetime fixed point, the sensitivities and the frontier"
+    },
+    "rule": "where price and uptake meet",
+    "tariff_usd_kwh": 0.6
+   }
+  },
+  "affordability_range@investor": {
+   "code_version": "affordability/13",
+   "curve": [],
+   "message": "no second line: the headline is the whole range's, or the loop gave no least-subsidy search",
+   "notes": [],
+   "scan": [],
+   "sensitivities": [],
+   "site_id": "s_00000000e8a0e8a0",
+   "statement": null,
+   "status": "none",
+   "unbounded": null,
+   "where": null
+  },
+  "affordability_range@planner": {
+   "code_version": "affordability/13",
+   "curve": [],
+   "message": "no second line: the headline is the whole range's, or the loop gave no least-subsidy search",
+   "notes": [],
+   "scan": [],
+   "sensitivities": [],
+   "site_id": "s_00000000e8a0e8a0",
+   "statement": null,
+   "status": "none",
+   "unbounded": null,
+   "where": null
+  },
+  "block6@planner": {
+   "lcoe_usd_kwh": {
+    "band": null,
+    "note": "generation cost: NPC over the discounted energy served",
+    "sources": [],
+    "status": "computed",
+    "tag": "default",
+    "unit": "USD/kWh",
+    "value": 0.2
+   },
+   "sizes": {
+    "battery_kwh_usable": {
+     "value": 150.0
+    },
+    "genset_kw": {
+     "value": 4.0
+    },
+    "pv_kwp": {
+     "value": 90.0
+    }
+   }
+  },
+  "block8@investor": {
+   "headlines": {
+    "capex_total": {
+     "value": 490000.0
+    },
+    "cost_per_connection": {
+     "value": 1225.0
+    },
+    "levelised_cost_of_service": {
+     "value": 0.9
+    },
+    "opex_per_customer_month": {
+     "value": 1.2
+    }
+   }
+  },
+  "block8@planner": {
+   "headlines": {
+    "capex_total": {
+     "value": 500000.0
+    },
+    "cost_per_connection": {
+     "value": 1250.0
+    },
+    "levelised_cost_of_service": {
+     "value": 0.6
+    },
+    "opex_per_customer_month": {
+     "value": 1.0
+    }
+   }
+  },
+  "block9@investor": {
+   "metrics": {
+    "headline": {
+     "lens_rate": 0.12
+    }
+   },
+   "tariffs": {
+    "affordable": {
+     "tariff_usd_kwh": 0.15
+    }
+   }
+  },
+  "block9@planner": {
+   "metrics": {
+    "headline": {
+     "lens_rate": 0.06
+    }
+   },
+   "tariffs": {
+    "affordable": {
+     "tariff_usd_kwh": 0.15
+    }
+   }
+  }
+ }
+}

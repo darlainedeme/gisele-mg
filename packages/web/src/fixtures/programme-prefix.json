@@ -1,0 +1,353 @@
+[
+  {
+    "grant": "need",
+    "ask": {
+      "kind": "budget",
+      "usd": 0
+    },
+    "result": {
+      "funded": [],
+      "next": 15,
+      "all": false,
+      "connections": 0,
+      "paid": 0,
+      "surplus": 0,
+      "flat": null,
+      "flatTotal": null,
+      "left": 0
+    }
+  },
+  {
+    "grant": "need",
+    "ask": {
+      "kind": "budget",
+      "usd": 100000
+    },
+    "result": {
+      "funded": [],
+      "next": 15,
+      "all": false,
+      "connections": 0,
+      "paid": 0,
+      "surplus": 0,
+      "flat": null,
+      "flatTotal": null,
+      "left": 100000
+    }
+  },
+  {
+    "grant": "need",
+    "ask": {
+      "kind": "budget",
+      "usd": 2000000
+    },
+    "result": {
+      "funded": [
+        15,
+        5,
+        13,
+        19
+      ],
+      "next": 14,
+      "all": false,
+      "connections": 1391,
+      "paid": 1830223.875,
+      "surplus": 0,
+      "flat": 1900.75,
+      "flatTotal": 2643943.25,
+      "left": 169776.125
+    }
+  },
+  {
+    "grant": "need",
+    "ask": {
+      "kind": "budget",
+      "usd": 10000000
+    },
+    "result": {
+      "funded": [
+        15,
+        5,
+        13,
+        19,
+        14,
+        9,
+        12,
+        7,
+        3,
+        4,
+        18,
+        2,
+        8,
+        11,
+        10,
+        1,
+        17,
+        16,
+        6
+      ],
+      "next": null,
+      "all": true,
+      "connections": 2255,
+      "paid": 4296441.25,
+      "surplus": 0,
+      "flat": 7000.8,
+      "flatTotal": 15786804,
+      "left": 5703558.75
+    }
+  },
+  {
+    "grant": "need",
+    "ask": {
+      "kind": "target",
+      "connections": 0
+    },
+    "result": {
+      "funded": [
+        15
+      ],
+      "next": 5,
+      "all": false,
+      "connections": 600,
+      "paid": 600000,
+      "surplus": 0,
+      "flat": 1000,
+      "flatTotal": 600000,
+      "left": null
+    }
+  },
+  {
+    "grant": "need",
+    "ask": {
+      "kind": "target",
+      "connections": 1500
+    },
+    "result": {
+      "funded": [
+        15,
+        5,
+        13,
+        19,
+        14
+      ],
+      "next": 9,
+      "all": false,
+      "connections": 1516,
+      "paid": 2080305.125,
+      "surplus": 0,
+      "flat": 2000.65,
+      "flatTotal": 3032985.4,
+      "left": null
+    }
+  },
+  {
+    "grant": "need",
+    "ask": {
+      "kind": "target",
+      "connections": 10000
+    },
+    "result": {
+      "funded": [
+        15,
+        5,
+        13,
+        19,
+        14,
+        9,
+        12,
+        7,
+        3,
+        4,
+        18,
+        2,
+        8,
+        11,
+        10,
+        1,
+        17,
+        16,
+        6
+      ],
+      "next": null,
+      "all": true,
+      "connections": 2255,
+      "paid": 4296441.25,
+      "surplus": 0,
+      "flat": 7000.8,
+      "flatTotal": 15786804,
+      "left": null
+    }
+  },
+  {
+    "grant": "flat",
+    "ask": {
+      "kind": "budget",
+      "usd": 0
+    },
+    "result": {
+      "funded": [],
+      "next": 15,
+      "all": false,
+      "connections": 0,
+      "paid": 0,
+      "surplus": 0,
+      "flat": null,
+      "flatTotal": null,
+      "left": 0
+    }
+  },
+  {
+    "grant": "flat",
+    "ask": {
+      "kind": "budget",
+      "usd": 100000
+    },
+    "result": {
+      "funded": [],
+      "next": 15,
+      "all": false,
+      "connections": 0,
+      "paid": 0,
+      "surplus": 0,
+      "flat": null,
+      "flatTotal": null,
+      "left": 100000
+    }
+  },
+  {
+    "grant": "flat",
+    "ask": {
+      "kind": "budget",
+      "usd": 2000000
+    },
+    "result": {
+      "funded": [
+        15,
+        5
+      ],
+      "next": 13,
+      "all": false,
+      "connections": 1100,
+      "paid": 1300100,
+      "surplus": 0,
+      "flat": 1400.2,
+      "flatTotal": 1540220,
+      "left": 459780
+    }
+  },
+  {
+    "grant": "flat",
+    "ask": {
+      "kind": "budget",
+      "usd": 10000000
+    },
+    "result": {
+      "funded": [
+        15,
+        5,
+        13,
+        19,
+        14,
+        9,
+        12,
+        7,
+        3,
+        4,
+        18,
+        2,
+        8,
+        11
+      ],
+      "next": 10,
+      "all": false,
+      "connections": 2162,
+      "paid": 3793870.575,
+      "surplus": 0,
+      "flat": 3400.15,
+      "flatTotal": 7351124.3,
+      "left": 2648875.7
+    }
+  },
+  {
+    "grant": "flat",
+    "ask": {
+      "kind": "target",
+      "connections": 0
+    },
+    "result": {
+      "funded": [
+        15
+      ],
+      "next": 5,
+      "all": false,
+      "connections": 600,
+      "paid": 600000,
+      "surplus": 0,
+      "flat": 1000,
+      "flatTotal": 600000,
+      "left": null
+    }
+  },
+  {
+    "grant": "flat",
+    "ask": {
+      "kind": "target",
+      "connections": 1500
+    },
+    "result": {
+      "funded": [
+        15,
+        5,
+        13,
+        19,
+        14
+      ],
+      "next": 9,
+      "all": false,
+      "connections": 1516,
+      "paid": 2080305.125,
+      "surplus": 0,
+      "flat": 2000.65,
+      "flatTotal": 3032985.4,
+      "left": null
+    }
+  },
+  {
+    "grant": "flat",
+    "ask": {
+      "kind": "target",
+      "connections": 10000
+    },
+    "result": {
+      "funded": [
+        15,
+        5,
+        13,
+        19,
+        14,
+        9,
+        12,
+        7,
+        3,
+        4,
+        18,
+        2,
+        8,
+        11,
+        10,
+        1,
+        17,
+        16,
+        6
+      ],
+      "next": null,
+      "all": true,
+      "connections": 2255,
+      "paid": 4296441.25,
+      "surplus": 0,
+      "flat": 7000.8,
+      "flatTotal": 15786804,
+      "left": null
+    }
+  }
+]

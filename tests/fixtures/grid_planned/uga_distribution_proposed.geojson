@@ -1,0 +1,67 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 1,
+    "Line_Name": "Kyankwanzi extension",
+    "Voltage": "33 kV",
+    "Status": "Proposed",
+    "Source": "REA",
+    "Operator": "UEDCL",
+    "U_District": "Kyankwanzi"
+   },
+   "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       32.5,
+       1.02
+      ],
+      [
+       32.55,
+       1.02
+      ]
+     ],
+     [
+      [
+       32.55,
+       1.02
+      ],
+      [
+       32.55,
+       1.05
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "OBJECTID": 2,
+    "Line_Name": "Spur",
+    "Voltage": "11 kV",
+    "Status": "Proposed",
+    "Source": "REA",
+    "Operator": "UEDCL",
+    "U_District": "Kyankwanzi"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      32.6,
+      1.1
+     ],
+     [
+      32.62,
+      1.1
+     ]
+    ]
+   }
+  }
+ ]
+}

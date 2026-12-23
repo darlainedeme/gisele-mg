@@ -1,0 +1,4168 @@
+{
+ "note": "Three invented places, built from the example village's stored study: each group's appliances, the central bundle's group shares, year 5 days, demand bands and listed public facilities by kind, name and daily energy, the year 5 activities and each group's connected households in year 5. One has a clinic, one a school, and one is four times the village with nine public facilities.",
+ "pins": {
+  "market_town": {
+   "block3": {
+    "bundles": {
+     "central": {
+      "connected_households": {
+       "band": {
+        "p10": 852.0,
+        "p50": 912.0,
+        "p90": 964.0
+       },
+       "note": null,
+       "sources": [],
+       "status": "computed",
+       "tag": "default",
+       "unit": "households",
+       "value": 912
+      },
+      "connection_share": {
+       "band": {
+        "p10": 0.529324186,
+        "p50": 0.556103643,
+        "p90": 0.585018586
+       },
+       "note": null,
+       "sources": [],
+       "status": "computed",
+       "tag": "default",
+       "unit": "share",
+       "value": 0.556104
+      },
+      "daily_by_class_kw": {
+       "year5": {
+        "households, 100 W": [
+         0.428076,
+         0.428092,
+         0.429892,
+         0.46288,
+         0.835672,
+         2.258144,
+         3.445608,
+         2.286812,
+         0.932292,
+         1.987536,
+         2.191292,
+         2.559616,
+         2.97894,
+         3.319644,
+         3.494116,
+         3.492824,
+         3.748828,
+         3.805368,
+         6.44148,
+         8.825,
+         8.711392,
+         6.002348,
+         2.971788,
+         1.21786
+        ],
+        "households, 200 W": [
+         0.358872,
+         0.35868,
+         0.357112,
+         0.3863,
+         0.696616,
+         1.877584,
+         2.871392,
+         1.895572,
+         0.77756,
+         1.651784,
+         1.837172,
+         2.143316,
+         2.478176,
+         2.773772,
+         2.912168,
+         2.908116,
+         3.1475,
+         3.17642,
+         5.361556,
+         7.372908,
+         7.236764,
+         4.978108,
+         2.474132,
+         1.01466
+        ],
+        "households, 25 W": [
+         0.374788,
+         0.376592,
+         0.3746,
+         0.406856,
+         0.730112,
+         1.96238,
+         2.996608,
+         1.980864,
+         0.729844,
+         0.4046,
+         0.37544,
+         0.374864,
+         0.374852,
+         0.377868,
+         0.396644,
+         0.517852,
+         1.064892,
+         2.590652,
+         5.236256,
+         7.508312,
+         7.541104,
+         5.226948,
+         2.595164,
+         1.063112
+        ],
+        "households, 50 W": [
+         0.397224,
+         0.395876,
+         0.396572,
+         0.427208,
+         0.769996,
+         2.080092,
+         3.159024,
+         2.0675,
+         0.767956,
+         0.427948,
+         0.396884,
+         0.396712,
+         0.394796,
+         0.397304,
+         0.41728,
+         0.543424,
+         1.118816,
+         2.709728,
+         5.511672,
+         7.961824,
+         7.944592,
+         5.504056,
+         2.723672,
+         1.112896
+        ],
+        "households, 500 W": [
+         0.047808,
+         0.04776,
+         0.047616,
+         0.05154,
+         0.092992,
+         0.249912,
+         0.382652,
+         0.253684,
+         0.10368,
+         0.220232,
+         0.245812,
+         0.283996,
+         0.332552,
+         0.369172,
+         0.3865,
+         0.3875,
+         0.418116,
+         0.423592,
+         0.71534,
+         0.981984,
+         0.96262,
+         0.667436,
+         0.331052,
+         0.135952
+        ],
+        "public, health": [
+         0.84,
+         0.84,
+         0.84,
+         0.84,
+         0.9,
+         1.08,
+         1.44,
+         1.92,
+         2.34,
+         2.64,
+         2.82,
+         2.94,
+         2.94,
+         3.0,
+         2.94,
+         2.82,
+         2.58,
+         2.28,
+         1.98,
+         1.68,
+         1.44,
+         1.2,
+         1.02,
+         0.9
+        ],
+        "public, religious": [
+         0.055047,
+         0.055047,
+         0.055047,
+         0.055047,
+         0.055047,
+         0.330276,
+         0.330276,
+         0.110091,
+         0.110091,
+         0.110091,
+         0.110091,
+         0.110091,
+         0.110091,
+         0.110091,
+         0.110091,
+         0.110091,
+         0.220182,
+         0.660549,
+         1.100916,
+         1.100916,
+         0.660549,
+         0.220182,
+         0.055047,
+         0.055047
+        ],
+        "public, school": [
+         0.660828,
+         0.656748,
+         0.65884,
+         0.658272,
+         0.659188,
+         0.660508,
+         0.663492,
+         0.660808,
+         2.280368,
+         2.279592,
+         2.276744,
+         2.273996,
+         2.280376,
+         2.28538,
+         2.276488,
+         2.268876,
+         2.27544,
+         2.271932,
+         0.659776,
+         0.658772,
+         0.661616,
+         0.658884,
+         0.65662,
+         0.656448
+        ]
+       }
+      },
+      "kwh_per_connection_month": {
+       "band": {
+        "p10": 6.98409557,
+        "p50": 7.74132743,
+        "p90": 8.41569751
+       },
+       "note": null,
+       "sources": [],
+       "status": "computed",
+       "tag": "default",
+       "unit": "kWh/month",
+       "value": 7.741327
+      },
+      "level_shares": {
+       "100 W": 0.1614,
+       "200 W": 0.0673,
+       "25 W": 0.5022,
+       "50 W": 0.2646,
+       "500 W": 0.0045
+      },
+      "listed_facilities": [
+       {
+        "kind": "health",
+        "kwh_day": 8.0,
+        "name": "Clinic A"
+       },
+       {
+        "kind": "health",
+        "kwh_day": 8.0,
+        "name": "Clinic B"
+       },
+       {
+        "kind": "health",
+        "kwh_day": 8.0,
+        "name": "Clinic C"
+       },
+       {
+        "kind": "health",
+        "kwh_day": 8.0,
+        "name": "Clinic D"
+       },
+       {
+        "kind": "health",
+        "kwh_day": 8.0,
+        "name": "Clinic E"
+       },
+       {
+        "kind": "health",
+        "kwh_day": 8.0,
+        "name": "Clinic F"
+       },
+       {
+        "kind": "school",
+        "kwh_day": 3.0,
+        "name": "School A"
+       },
+       {
+        "kind": "school",
+        "kwh_day": 15.0,
+        "name": "School B"
+       },
+       {
+        "kind": "school",
+        "kwh_day": 16.0,
+        "name": "School C"
+       }
+      ],
+      "pinned_facilities": []
+     }
+    }
+   },
+   "business_cases": {
+    "kwh_by_activity": {
+     "5": [
+      {
+       "id": "candidate:agro_input_shop",
+       "key": "agro_input_shop",
+       "kind": "candidate",
+       "kwh": 744.7402991963999,
+       "name": "Agro-input shop",
+       "units": 1
+      },
+      {
+       "id": "candidate:carpentry",
+       "key": "carpentry",
+       "kind": "candidate",
+       "kwh": 7933.588906715999,
+       "name": "Carpentry workshop",
+       "units": 9
+      },
+      {
+       "id": "candidate:cassava_grater",
+       "key": "cassava_grater",
+       "kind": "candidate",
+       "kwh": 25499.987999999998,
+       "name": "Cassava grater",
+       "units": 1
+      },
+      {
+       "id": "candidate:egg_incubator",
+       "key": "egg_incubator",
+       "kind": "candidate",
+       "kwh": 2468.1531828581997,
+       "name": "Egg incubator",
+       "units": 1
+      },
+      {
+       "id": "candidate:grain_dryer",
+       "key": "grain_dryer",
+       "kind": "candidate",
+       "kwh": 1199.9886000000001,
+       "name": "Grain or crop dryer",
+       "units": 1
+      },
+      {
+       "id": "candidate:hammer_mill",
+       "key": "hammer_mill",
+       "kind": "candidate",
+       "kwh": 9000.011999999999,
+       "name": "Hammer mill (maize, sorghum)",
+       "units": 1
+      },
+      {
+       "id": "candidate:poultry_brooder",
+       "key": "poultry_brooder",
+       "kind": "candidate",
+       "kwh": 3525.9054554797995,
+       "name": "Poultry brooder",
+       "units": 1
+      },
+      {
+       "id": "candidate:shop",
+       "key": "shop",
+       "kind": "candidate",
+       "kwh": 0.0,
+       "name": "Shop (fridge, lighting)",
+       "units": 0
+      },
+      {
+       "id": "candidate:thresher_sheller",
+       "key": "thresher_sheller",
+       "kind": "candidate",
+       "kwh": 110.4,
+       "name": "Thresher or sheller",
+       "units": 1
+      },
+      {
+       "id": "candidate:welding",
+       "key": "welding",
+       "kind": "candidate",
+       "kwh": 11116.438363340001,
+       "name": "Welding and metalwork",
+       "units": 1
+      },
+      {
+       "id": "found:bar_restaurant",
+       "key": "bar_restaurant",
+       "kind": "found",
+       "kwh": 1154.7405187200002,
+       "name": "Bar or restaurant",
+       "units": 1
+      },
+      {
+       "id": "found:hair_salon",
+       "key": "hair_salon",
+       "kind": "found",
+       "kwh": 923.7924149760001,
+       "name": "Hair salon or barber",
+       "units": 2
+      },
+      {
+       "id": "found:shop",
+       "key": "shop",
+       "kind": "found",
+       "kwh": 1129.0714564400002,
+       "name": "Retail shop",
+       "units": 2
+      },
+      {
+       "id": "found:tailoring",
+       "key": "tailoring",
+       "kind": "found",
+       "kwh": 410.5744066560001,
+       "name": "Tailoring",
+       "units": 1
+      },
+      {
+       "id": "new_entrepreneurs",
+       "key": "new_entrepreneurs",
+       "kind": "entrepreneurs",
+       "kwh": 6753.948989491198,
+       "name": "Household entrepreneurs (lever 2)",
+       "units": 14
+      }
+     ]
+    }
+   },
+   "connected_year5": {
+    "100 W": 144.0,
+    "200 W": 60.0,
+    "25 W": 448.0,
+    "50 W": 236.0,
+    "500 W": 4.0
+   },
+   "demand_end_uses": {
+    "allocated": true,
+    "appliances": {
+     "100 W": [
+      {
+       "appliance": "light bulb",
+       "end_use": "lighting",
+       "hours_day": 2.0,
+       "months": "all",
+       "rated_w": 20.0,
+       "units": 3
+      },
+      {
+       "appliance": "radio",
+       "end_use": "appliances",
+       "hours_day": 1.0,
+       "months": "all",
+       "rated_w": 10.0,
+       "units": 1
+      },
+      {
+       "appliance": "TV",
+       "end_use": "appliances",
+       "hours_day": 1.5,
+       "months": "all",
+       "rated_w": 70.0,
+       "units": 1
+      },
+      {
+       "appliance": "phone charger",
+       "end_use": "appliances",
+       "hours_day": 4.0,
+       "months": "all",
+       "rated_w": 7.0,
+       "units": 2
+      },
+      {
+       "appliance": "fan",
+       "end_use": "cooling",
+       "hours_day": {
+        "1": 3.75,
+        "10": 1.25,
+        "11": 2.5,
+        "12": 3.75,
+        "2": 2.5,
+        "3": 1.25
+       },
+       "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+       ],
+       "rated_w": 50.0,
+       "units": 1
+      }
+     ],
+     "200 W": [
+      {
+       "appliance": "light bulb",
+       "end_use": "lighting",
+       "hours_day": 2.0,
+       "months": "all",
+       "rated_w": 20.0,
+       "units": 4
+      },
+      {
+       "appliance": "radio",
+       "end_use": "appliances",
+       "hours_day": 1.0,
+       "months": "all",
+       "rated_w": 10.0,
+       "units": 1
+      },
+      {
+       "appliance": "stereo",
+       "end_use": "appliances",
+       "hours_day": 0.25,
+       "months": "all",
+       "rated_w": 50.0,
+       "units": 1
+      },
+      {
+       "appliance": "TV",
+       "end_use": "appliances",
+       "hours_day": 1.5,
+       "months": "all",
+       "rated_w": 70.0,
+       "units": 1
+      },
+      {
+       "appliance": "DVD",
+       "end_use": "appliances",
+       "hours_day": 0.33,
+       "months": "all",
+       "rated_w": 20.0,
+       "units": 1
+      },
+      {
+       "appliance": "decoder",
+       "end_use": "appliances",
+       "hours_day": 0.495,
+       "months": "all",
+       "rated_w": 15.0,
+       "units": 1
+      },
+      {
+       "appliance": "fridge",
+       "end_use": "refrigeration",
+       "hours_day": 12.3266,
+       "months": "all",
+       "rated_w": 140.0,
+       "units": 1
+      },
+      {
+       "appliance": "phone charger",
+       "end_use": "appliances",
+       "hours_day": 4.0,
+       "months": "all",
+       "rated_w": 7.0,
+       "units": 3
+      },
+      {
+       "appliance": "fan",
+       "end_use": "cooling",
+       "hours_day": {
+        "1": 5.0,
+        "10": 1.65,
+        "11": 3.3,
+        "12": 5.0,
+        "2": 3.3,
+        "3": 1.65
+       },
+       "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+       ],
+       "rated_w": 50.0,
+       "units": 2
+      }
+     ],
+     "25 W": [
+      {
+       "appliance": "light bulb",
+       "end_use": "lighting",
+       "hours_day": 2.0,
+       "months": "all",
+       "rated_w": 20.0,
+       "units": 2
+      },
+      {
+       "appliance": "phone charger",
+       "end_use": "appliances",
+       "hours_day": 4.0,
+       "months": "all",
+       "rated_w": 7.0,
+       "units": 2
+      }
+     ],
+     "50 W": [
+      {
+       "appliance": "light bulb",
+       "end_use": "lighting",
+       "hours_day": 2.0,
+       "months": "all",
+       "rated_w": 20.0,
+       "units": 3
+      },
+      {
+       "appliance": "radio",
+       "end_use": "appliances",
+       "hours_day": 1.0,
+       "months": "all",
+       "rated_w": 10.0,
+       "units": 1
+      },
+      {
+       "appliance": "phone charger",
+       "end_use": "appliances",
+       "hours_day": 4.0,
+       "months": "all",
+       "rated_w": 7.0,
+       "units": 2
+      }
+     ],
+     "500 W": [
+      {
+       "appliance": "light bulb",
+       "end_use": "lighting",
+       "hours_day": 2.0,
+       "months": "all",
+       "rated_w": 20.0,
+       "units": 6
+      },
+      {
+       "appliance": "radio",
+       "end_use": "appliances",
+       "hours_day": 1.0,
+       "months": "all",
+       "rated_w": 10.0,
+       "units": 1
+      },
+      {
+       "appliance": "stereo",
+       "end_use": "appliances",
+       "hours_day": 0.5,
+       "months": "all",
+       "rated_w": 50.0,
+       "units": 1
+      },
+      {
+       "appliance": "TV",
+       "end_use": "appliances",
+       "hours_day": 1.5,
+       "months": "all",
+       "rated_w": 70.0,
+       "units": 2
+      },
+      {
+       "appliance": "DVD",
+       "end_use": "appliances",
+       "hours_day": 1.0,
+       "months": "all",
+       "rated_w": 20.0,
+       "units": 1
+      },
+      {
+       "appliance": "decoder",
+       "end_use": "appliances",
+       "hours_day": 1.5,
+       "months": "all",
+       "rated_w": 15.0,
+       "units": 1
+      },
+      {
+       "appliance": "toaster",
+       "end_use": "appliances",
+       "hours_day": 0.0275,
+       "months": "all",
+       "rated_w": 1000.0,
+       "units": 1
+      },
+      {
+       "appliance": "fridge",
+       "end_use": "refrigeration",
+       "hours_day": 12.3266,
+       "months": "all",
+       "rated_w": 140.0,
+       "units": 1
+      },
+      {
+       "appliance": "phone charger",
+       "end_use": "appliances",
+       "hours_day": 4.0,
+       "months": "all",
+       "rated_w": 7.0,
+       "units": 3
+      },
+      {
+       "appliance": "PC",
+       "end_use": "appliances",
+       "hours_day": 3.0,
+       "months": "all",
+       "rated_w": 65.0,
+       "units": 1
+      },
+      {
+       "appliance": "iron",
+       "end_use": "appliances",
+       "hours_day": 0.1429,
+       "months": "all",
+       "rated_w": 1000.0,
+       "units": 1
+      },
+      {
+       "appliance": "oven",
+       "end_use": "appliances",
+       "hours_day": 0.2,
+       "months": "all",
+       "rated_w": 1500.0,
+       "units": 1
+      },
+      {
+       "appliance": "water heater",
+       "end_use": "water heating",
+       "hours_day": 1.0,
+       "months": "all",
+       "rated_w": 500.0,
+       "units": 1
+      },
+      {
+       "appliance": "fan",
+       "end_use": "cooling",
+       "hours_day": {
+        "1": 5.0,
+        "10": 2.5,
+        "11": 3.75,
+        "12": 5.0,
+        "2": 3.75,
+        "3": 2.5
+       },
+       "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+       ],
+       "rated_w": 50.0,
+       "units": 2
+      },
+      {
+       "appliance": "air conditioner",
+       "end_use": "cooling",
+       "hours_day": {
+        "1": 0.6,
+        "10": 0.2,
+        "11": 0.4,
+        "12": 0.6,
+        "2": 0.4,
+        "3": 0.2
+       },
+       "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+       ],
+       "rated_w": 1000.0,
+       "units": 1
+      }
+     ]
+    },
+    "basket_source": "RAMP household archetypes 1.0.0, household_tiers.csv (Stevanato 2026, Zenodo doi 10.5281/zenodo.22832973, CC BY 4.0)",
+    "cooling_regime": "OM",
+    "energy_kwh_year": {
+     "central": [
+      [
+       2455.8225195936443,
+       2587.3844402861614,
+       3946.8576207755013,
+       3289.0480173129176,
+       438.53973564172236
+      ],
+      [
+       3493.2221181566865,
+       3680.359017343652,
+       5614.106975608962,
+       4678.4224796741355,
+       623.7896639565514
+      ],
+      [
+       4126.48552321135,
+       4347.5472476691,
+       6631.851733732528,
+       5526.543111443773,
+       736.8724148591698
+      ],
+      [
+       4143.1652946143,
+       4365.120578254352,
+       6658.658509201556,
+       5548.882091001296,
+       739.8509454668396
+      ],
+      [
+       4159.284896937876,
+       4382.103730702405,
+       6684.565012935874,
+       5570.470844113229,
+       742.7294458817638
+      ],
+      [
+       4174.254678519577,
+       4397.875464868841,
+       6708.623590477894,
+       5590.519658731579,
+       745.4026211642105
+      ],
+      [
+       4187.245441709017,
+       4411.562161800572,
+       6729.501602746636,
+       5607.918002288863,
+       747.7224003051817
+      ],
+      [
+       4198.139256173692,
+       4423.039573468711,
+       6747.0095188505775,
+       5622.507932375482,
+       749.6677243167309
+      ],
+      [
+       4207.183038547276,
+       4432.567844183737,
+       6761.544169093838,
+       5634.620140911532,
+       751.282685454871
+      ],
+      [
+       4214.1151309045335,
+       4439.871298631562,
+       6772.68503181086,
+       5643.9041931757165,
+       752.5205590900955
+      ],
+      [
+       4218.585427570857,
+       4444.581075476439,
+       6779.86943716745,
+       5649.891197639542,
+       753.3188263519389
+      ],
+      [
+       4220.0300741439805,
+       4446.103113830265,
+       6782.191190588542,
+       5651.825992157118,
+       753.5767989542824
+      ],
+      [
+       4218.500665144373,
+       4444.491772205679,
+       6779.733211839172,
+       5649.777676532643,
+       753.3036902043525
+      ],
+      [
+       4214.395215444221,
+       4440.166387700162,
+       6773.135167678214,
+       5644.279306398512,
+       752.5705741864683
+      ],
+      [
+       4207.787431501338,
+       4433.204615331766,
+       6762.515514912866,
+       5635.429595760722,
+       751.3906127680962
+      ],
+      [
+       4198.765761065098,
+       4423.699641122156,
+       6748.016401711765,
+       5623.347001426471,
+       749.7796001901961
+      ],
+      [
+       4187.455505113782,
+       4411.78347860202,
+       6729.839204647152,
+       5608.19933720596,
+       747.7599116274613
+      ],
+      [
+       4173.8529783245,
+       4397.452245020456,
+       6707.978000878664,
+       5589.981667398886,
+       745.3308889865182
+      ],
+      [
+       4157.8992155310025,
+       4380.64381636302,
+       6682.338024960542,
+       5568.615020800451,
+       742.4820027733934
+      ],
+      [
+       4139.653181899538,
+       4361.420316644157,
+       6653.014042338546,
+       5544.178368615455,
+       739.2237824820606
+      ]
+     ]
+    },
+    "label": "estimated split by end use",
+    "levels": [
+     "25 W",
+     "50 W",
+     "100 W",
+     "200 W",
+     "500 W"
+    ],
+    "method": "Each service level's hourly load is split by the appliances of its RAMP tier, each weighed by units times rated power times its typical hours of use a day, cooling only in the months its regime cools; electric cooking keeps its own modelled load, and the public buildings and productive use keep their whole loads.",
+    "note": "Within a service level the shares are the same in every hour of a month; they are estimates, not appliance schedules. The toaster, iron and oven of tier 5 stay in appliances: electric cooking is only the separately modelled cooking load.",
+    "shares_by_month": {
+     "100 W": [
+      {
+       "appliances": 0.3573667711598746,
+       "cooling": 0.39184952978056425,
+       "lighting": 0.2507836990595611,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4110576923076923,
+       "cooling": 0.3004807692307692,
+       "lighting": 0.28846153846153844,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4837340876944837,
+       "cooling": 0.1768033946251768,
+       "lighting": 0.33946251768033947,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.5876288659793815,
+       "cooling": 0.0,
+       "lighting": 0.41237113402061853,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.5876288659793815,
+       "cooling": 0.0,
+       "lighting": 0.41237113402061853,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.5876288659793815,
+       "cooling": 0.0,
+       "lighting": 0.41237113402061853,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.5876288659793815,
+       "cooling": 0.0,
+       "lighting": 0.41237113402061853,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.5876288659793815,
+       "cooling": 0.0,
+       "lighting": 0.41237113402061853,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.5876288659793815,
+       "cooling": 0.0,
+       "lighting": 0.41237113402061853,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4837340876944837,
+       "cooling": 0.1768033946251768,
+       "lighting": 0.33946251768033947,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4110576923076923,
+       "cooling": 0.3004807692307692,
+       "lighting": 0.28846153846153844,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3573667711598746,
+       "cooling": 0.39184952978056425,
+       "lighting": 0.2507836990595611,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      }
+     ],
+     "200 W": [
+      {
+       "appliances": 0.08636683971179014,
+       "cooling": 0.19147952491251555,
+       "lighting": 0.06127344797200497,
+       "refrigeration": 0.6608801874036894,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.09238113210943652,
+       "cooling": 0.1351769142938213,
+       "lighting": 0.06554032208185276,
+       "refrigeration": 0.7069016315148894,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.0990776367126035,
+       "cooling": 0.07248779539997595,
+       "lighting": 0.07029119553937062,
+       "refrigeration": 0.7581433723480498,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.10682084421231877,
+       "cooling": 0.0,
+       "lighting": 0.07578465834816983,
+       "refrigeration": 0.8173944974395113,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.10682084421231877,
+       "cooling": 0.0,
+       "lighting": 0.07578465834816983,
+       "refrigeration": 0.8173944974395113,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.10682084421231877,
+       "cooling": 0.0,
+       "lighting": 0.07578465834816983,
+       "refrigeration": 0.8173944974395113,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.10682084421231877,
+       "cooling": 0.0,
+       "lighting": 0.07578465834816983,
+       "refrigeration": 0.8173944974395113,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.10682084421231877,
+       "cooling": 0.0,
+       "lighting": 0.07578465834816983,
+       "refrigeration": 0.8173944974395113,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.10682084421231877,
+       "cooling": 0.0,
+       "lighting": 0.07578465834816983,
+       "refrigeration": 0.8173944974395113,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.0990776367126035,
+       "cooling": 0.07248779539997595,
+       "lighting": 0.07029119553937062,
+       "refrigeration": 0.7581433723480498,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.09238113210943652,
+       "cooling": 0.1351769142938213,
+       "lighting": 0.06554032208185276,
+       "refrigeration": 0.7069016315148894,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.08636683971179014,
+       "cooling": 0.19147952491251555,
+       "lighting": 0.06127344797200497,
+       "refrigeration": 0.6608801874036894,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      }
+     ],
+     "25 W": [
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      }
+     ],
+     "50 W": [
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      }
+     ],
+     "500 W": [
+      {
+       "appliances": 0.22527750306788777,
+       "cooling": 0.23899652433490437,
+       "lighting": 0.05214469621852459,
+       "refrigeration": 0.37494649259009044,
+       "unallocated": 0.0,
+       "water heating": 0.1086347837885929
+      },
+      {
+       "appliances": 0.2423935437058404,
+       "cooling": 0.18117731807718163,
+       "lighting": 0.056106524307772375,
+       "refrigeration": 0.40343402160134656,
+       "unallocated": 0.0,
+       "water heating": 0.11688859230785911
+      },
+      {
+       "appliances": 0.2623243113705947,
+       "cooling": 0.1138497631327326,
+       "lighting": 0.06071987367079072,
+       "refrigeration": 0.43660631501173475,
+       "unallocated": 0.0,
+       "water heating": 0.12649973681414733
+      },
+      {
+       "appliances": 0.2960269043068451,
+       "cooling": 0.0,
+       "lighting": 0.06852096985884537,
+       "refrigeration": 0.4927001052950484,
+       "unallocated": 0.0,
+       "water heating": 0.1427520205392612
+      },
+      {
+       "appliances": 0.2960269043068451,
+       "cooling": 0.0,
+       "lighting": 0.06852096985884537,
+       "refrigeration": 0.4927001052950484,
+       "unallocated": 0.0,
+       "water heating": 0.1427520205392612
+      },
+      {
+       "appliances": 0.2960269043068451,
+       "cooling": 0.0,
+       "lighting": 0.06852096985884537,
+       "refrigeration": 0.4927001052950484,
+       "unallocated": 0.0,
+       "water heating": 0.1427520205392612
+      },
+      {
+       "appliances": 0.2960269043068451,
+       "cooling": 0.0,
+       "lighting": 0.06852096985884537,
+       "refrigeration": 0.4927001052950484,
+       "unallocated": 0.0,
+       "water heating": 0.1427520205392612
+      },
+      {
+       "appliances": 0.2960269043068451,
+       "cooling": 0.0,
+       "lighting": 0.06852096985884537,
+       "refrigeration": 0.4927001052950484,
+       "unallocated": 0.0,
+       "water heating": 0.1427520205392612
+      },
+      {
+       "appliances": 0.2960269043068451,
+       "cooling": 0.0,
+       "lighting": 0.06852096985884537,
+       "refrigeration": 0.4927001052950484,
+       "unallocated": 0.0,
+       "water heating": 0.1427520205392612
+      },
+      {
+       "appliances": 0.2623243113705947,
+       "cooling": 0.1138497631327326,
+       "lighting": 0.06071987367079072,
+       "refrigeration": 0.43660631501173475,
+       "unallocated": 0.0,
+       "water heating": 0.12649973681414733
+      },
+      {
+       "appliances": 0.2423935437058404,
+       "cooling": 0.18117731807718163,
+       "lighting": 0.056106524307772375,
+       "refrigeration": 0.40343402160134656,
+       "unallocated": 0.0,
+       "water heating": 0.11688859230785911
+      },
+      {
+       "appliances": 0.22527750306788777,
+       "cooling": 0.23899652433490437,
+       "lighting": 0.05214469621852459,
+       "refrigeration": 0.37494649259009044,
+       "unallocated": 0.0,
+       "water heating": 0.1086347837885929
+      }
+     ]
+    },
+    "source": "RAMP household archetypes 1.0.0, the archetypes' own RAMP inputs (inputs_ramp_legacy_py.zip: each appliance's func_time and occasional_use), Stevanato 2026, Zenodo doi 10.5281/zenodo.22832973, CC BY 4.0, retrieved 19 Nov 2026",
+    "status": "available",
+    "tag": "proxy",
+    "unallocated_reason": "An hour whose service levels carry no load leaves its households unallocated.",
+    "version": 2
+   },
+   "params": {
+    "bundles": [
+     "central"
+    ],
+    "report_scenario": null
+   }
+  },
+  "marlow": {
+   "block3": {
+    "bundles": {
+     "central": {
+      "connected_households": {
+       "band": {
+        "p10": 213.0,
+        "p50": 228.0,
+        "p90": 241.0
+       },
+       "note": null,
+       "sources": [],
+       "status": "computed",
+       "tag": "default",
+       "unit": "households",
+       "value": 228
+      },
+      "connection_share": {
+       "band": {
+        "p10": 0.529324186,
+        "p50": 0.556103643,
+        "p90": 0.585018586
+       },
+       "note": null,
+       "sources": [],
+       "status": "computed",
+       "tag": "default",
+       "unit": "share",
+       "value": 0.556104
+      },
+      "daily_by_class_kw": {
+       "year5": {
+        "households, 100 W": [
+         0.107019,
+         0.107023,
+         0.107473,
+         0.11572,
+         0.208918,
+         0.564536,
+         0.861402,
+         0.571703,
+         0.233073,
+         0.496884,
+         0.547823,
+         0.639904,
+         0.744735,
+         0.829911,
+         0.873529,
+         0.873206,
+         0.937207,
+         0.951342,
+         1.61037,
+         2.20625,
+         2.177848,
+         1.500587,
+         0.742947,
+         0.304465
+        ],
+        "households, 200 W": [
+         0.089718,
+         0.08967,
+         0.089278,
+         0.096575,
+         0.174154,
+         0.469396,
+         0.717848,
+         0.473893,
+         0.19439,
+         0.412946,
+         0.459293,
+         0.535829,
+         0.619544,
+         0.693443,
+         0.728042,
+         0.727029,
+         0.786875,
+         0.794105,
+         1.340389,
+         1.843227,
+         1.809191,
+         1.244527,
+         0.618533,
+         0.253665
+        ],
+        "households, 25 W": [
+         0.093697,
+         0.094148,
+         0.09365,
+         0.101714,
+         0.182528,
+         0.490595,
+         0.749152,
+         0.495216,
+         0.182461,
+         0.10115,
+         0.09386,
+         0.093716,
+         0.093713,
+         0.094467,
+         0.099161,
+         0.129463,
+         0.266223,
+         0.647663,
+         1.309064,
+         1.877078,
+         1.885276,
+         1.306737,
+         0.648791,
+         0.265778
+        ],
+        "households, 50 W": [
+         0.099306,
+         0.098969,
+         0.099143,
+         0.106802,
+         0.192499,
+         0.520023,
+         0.789756,
+         0.516875,
+         0.191989,
+         0.106987,
+         0.099221,
+         0.099178,
+         0.098699,
+         0.099326,
+         0.10432,
+         0.135856,
+         0.279704,
+         0.677432,
+         1.377918,
+         1.990456,
+         1.986148,
+         1.376014,
+         0.680918,
+         0.278224
+        ],
+        "households, 500 W": [
+         0.011952,
+         0.01194,
+         0.011904,
+         0.012885,
+         0.023248,
+         0.062478,
+         0.095663,
+         0.063421,
+         0.02592,
+         0.055058,
+         0.061453,
+         0.070999,
+         0.083138,
+         0.092293,
+         0.096625,
+         0.096875,
+         0.104529,
+         0.105898,
+         0.178835,
+         0.245496,
+         0.240655,
+         0.166859,
+         0.082763,
+         0.033988
+        ],
+        "public, health": [
+         0.14,
+         0.14,
+         0.14,
+         0.14,
+         0.15,
+         0.18,
+         0.24,
+         0.32,
+         0.39,
+         0.44,
+         0.47,
+         0.49,
+         0.49,
+         0.5,
+         0.49,
+         0.47,
+         0.43,
+         0.38,
+         0.33,
+         0.28,
+         0.24,
+         0.2,
+         0.17,
+         0.15
+        ]
+       }
+      },
+      "kwh_per_connection_month": {
+       "band": {
+        "p10": 6.98409557,
+        "p50": 7.74132743,
+        "p90": 8.41569751
+       },
+       "note": null,
+       "sources": [],
+       "status": "computed",
+       "tag": "default",
+       "unit": "kWh/month",
+       "value": 7.741327
+      },
+      "level_shares": {
+       "100 W": 0.1614,
+       "200 W": 0.0673,
+       "25 W": 0.5022,
+       "50 W": 0.2646,
+       "500 W": 0.0045
+      },
+      "listed_facilities": [
+       {
+        "kind": "health",
+        "kwh_day": 7.37,
+        "name": "Clinic A"
+       }
+      ],
+      "pinned_facilities": []
+     }
+    }
+   },
+   "business_cases": {
+    "kwh_by_activity": {
+     "5": [
+      {
+       "id": "candidate:agro_input_shop",
+       "key": "agro_input_shop",
+       "kind": "candidate",
+       "kwh": 186.18507479909997,
+       "name": "Agro-input shop",
+       "units": 1
+      },
+      {
+       "id": "candidate:carpentry",
+       "key": "carpentry",
+       "kind": "candidate",
+       "kwh": 1983.3972266789997,
+       "name": "Carpentry workshop",
+       "units": 9
+      },
+      {
+       "id": "candidate:cassava_grater",
+       "key": "cassava_grater",
+       "kind": "candidate",
+       "kwh": 6374.996999999999,
+       "name": "Cassava grater",
+       "units": 1
+      },
+      {
+       "id": "candidate:egg_incubator",
+       "key": "egg_incubator",
+       "kind": "candidate",
+       "kwh": 617.0382957145499,
+       "name": "Egg incubator",
+       "units": 1
+      },
+      {
+       "id": "candidate:grain_dryer",
+       "key": "grain_dryer",
+       "kind": "candidate",
+       "kwh": 299.99715000000003,
+       "name": "Grain or crop dryer",
+       "units": 1
+      },
+      {
+       "id": "candidate:hammer_mill",
+       "key": "hammer_mill",
+       "kind": "candidate",
+       "kwh": 2250.0029999999997,
+       "name": "Hammer mill (maize, sorghum)",
+       "units": 1
+      },
+      {
+       "id": "candidate:poultry_brooder",
+       "key": "poultry_brooder",
+       "kind": "candidate",
+       "kwh": 881.4763638699499,
+       "name": "Poultry brooder",
+       "units": 1
+      },
+      {
+       "id": "candidate:shop",
+       "key": "shop",
+       "kind": "candidate",
+       "kwh": 0.0,
+       "name": "Shop (fridge, lighting)",
+       "units": 0
+      },
+      {
+       "id": "candidate:thresher_sheller",
+       "key": "thresher_sheller",
+       "kind": "candidate",
+       "kwh": 27.6,
+       "name": "Thresher or sheller",
+       "units": 1
+      },
+      {
+       "id": "candidate:welding",
+       "key": "welding",
+       "kind": "candidate",
+       "kwh": 2779.1095908350003,
+       "name": "Welding and metalwork",
+       "units": 1
+      },
+      {
+       "id": "found:bar_restaurant",
+       "key": "bar_restaurant",
+       "kind": "found",
+       "kwh": 288.68512968000005,
+       "name": "Bar or restaurant",
+       "units": 1
+      },
+      {
+       "id": "found:hair_salon",
+       "key": "hair_salon",
+       "kind": "found",
+       "kwh": 230.94810374400004,
+       "name": "Hair salon or barber",
+       "units": 2
+      },
+      {
+       "id": "found:shop",
+       "key": "shop",
+       "kind": "found",
+       "kwh": 282.26786411000006,
+       "name": "Retail shop",
+       "units": 2
+      },
+      {
+       "id": "found:tailoring",
+       "key": "tailoring",
+       "kind": "found",
+       "kwh": 102.64360166400003,
+       "name": "Tailoring",
+       "units": 1
+      },
+      {
+       "id": "new_entrepreneurs",
+       "key": "new_entrepreneurs",
+       "kind": "entrepreneurs",
+       "kwh": 1688.4872473727994,
+       "name": "Household entrepreneurs (lever 2)",
+       "units": 14
+      }
+     ]
+    }
+   },
+   "connected_year5": {
+    "100 W": 36.0,
+    "200 W": 15.0,
+    "25 W": 112.0,
+    "50 W": 59.0,
+    "500 W": 1.0
+   },
+   "demand_end_uses": {
+    "allocated": true,
+    "appliances": {
+     "100 W": [
+      {
+       "appliance": "light bulb",
+       "end_use": "lighting",
+       "hours_day": 2.0,
+       "months": "all",
+       "rated_w": 20.0,
+       "units": 3
+      },
+      {
+       "appliance": "radio",
+       "end_use": "appliances",
+       "hours_day": 1.0,
+       "months": "all",
+       "rated_w": 10.0,
+       "units": 1
+      },
+      {
+       "appliance": "TV",
+       "end_use": "appliances",
+       "hours_day": 1.5,
+       "months": "all",
+       "rated_w": 70.0,
+       "units": 1
+      },
+      {
+       "appliance": "phone charger",
+       "end_use": "appliances",
+       "hours_day": 4.0,
+       "months": "all",
+       "rated_w": 7.0,
+       "units": 2
+      },
+      {
+       "appliance": "fan",
+       "end_use": "cooling",
+       "hours_day": {
+        "1": 3.75,
+        "10": 1.25,
+        "11": 2.5,
+        "12": 3.75,
+        "2": 2.5,
+        "3": 1.25
+       },
+       "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+       ],
+       "rated_w": 50.0,
+       "units": 1
+      }
+     ],
+     "200 W": [
+      {
+       "appliance": "light bulb",
+       "end_use": "lighting",
+       "hours_day": 2.0,
+       "months": "all",
+       "rated_w": 20.0,
+       "units": 4
+      },
+      {
+       "appliance": "radio",
+       "end_use": "appliances",
+       "hours_day": 1.0,
+       "months": "all",
+       "rated_w": 10.0,
+       "units": 1
+      },
+      {
+       "appliance": "stereo",
+       "end_use": "appliances",
+       "hours_day": 0.25,
+       "months": "all",
+       "rated_w": 50.0,
+       "units": 1
+      },
+      {
+       "appliance": "TV",
+       "end_use": "appliances",
+       "hours_day": 1.5,
+       "months": "all",
+       "rated_w": 70.0,
+       "units": 1
+      },
+      {
+       "appliance": "DVD",
+       "end_use": "appliances",
+       "hours_day": 0.33,
+       "months": "all",
+       "rated_w": 20.0,
+       "units": 1
+      },
+      {
+       "appliance": "decoder",
+       "end_use": "appliances",
+       "hours_day": 0.495,
+       "months": "all",
+       "rated_w": 15.0,
+       "units": 1
+      },
+      {
+       "appliance": "fridge",
+       "end_use": "refrigeration",
+       "hours_day": 12.3266,
+       "months": "all",
+       "rated_w": 140.0,
+       "units": 1
+      },
+      {
+       "appliance": "phone charger",
+       "end_use": "appliances",
+       "hours_day": 4.0,
+       "months": "all",
+       "rated_w": 7.0,
+       "units": 3
+      },
+      {
+       "appliance": "fan",
+       "end_use": "cooling",
+       "hours_day": {
+        "1": 5.0,
+        "10": 1.65,
+        "11": 3.3,
+        "12": 5.0,
+        "2": 3.3,
+        "3": 1.65
+       },
+       "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+       ],
+       "rated_w": 50.0,
+       "units": 2
+      }
+     ],
+     "25 W": [
+      {
+       "appliance": "light bulb",
+       "end_use": "lighting",
+       "hours_day": 2.0,
+       "months": "all",
+       "rated_w": 20.0,
+       "units": 2
+      },
+      {
+       "appliance": "phone charger",
+       "end_use": "appliances",
+       "hours_day": 4.0,
+       "months": "all",
+       "rated_w": 7.0,
+       "units": 2
+      }
+     ],
+     "50 W": [
+      {
+       "appliance": "light bulb",
+       "end_use": "lighting",
+       "hours_day": 2.0,
+       "months": "all",
+       "rated_w": 20.0,
+       "units": 3
+      },
+      {
+       "appliance": "radio",
+       "end_use": "appliances",
+       "hours_day": 1.0,
+       "months": "all",
+       "rated_w": 10.0,
+       "units": 1
+      },
+      {
+       "appliance": "phone charger",
+       "end_use": "appliances",
+       "hours_day": 4.0,
+       "months": "all",
+       "rated_w": 7.0,
+       "units": 2
+      }
+     ],
+     "500 W": [
+      {
+       "appliance": "light bulb",
+       "end_use": "lighting",
+       "hours_day": 2.0,
+       "months": "all",
+       "rated_w": 20.0,
+       "units": 6
+      },
+      {
+       "appliance": "radio",
+       "end_use": "appliances",
+       "hours_day": 1.0,
+       "months": "all",
+       "rated_w": 10.0,
+       "units": 1
+      },
+      {
+       "appliance": "stereo",
+       "end_use": "appliances",
+       "hours_day": 0.5,
+       "months": "all",
+       "rated_w": 50.0,
+       "units": 1
+      },
+      {
+       "appliance": "TV",
+       "end_use": "appliances",
+       "hours_day": 1.5,
+       "months": "all",
+       "rated_w": 70.0,
+       "units": 2
+      },
+      {
+       "appliance": "DVD",
+       "end_use": "appliances",
+       "hours_day": 1.0,
+       "months": "all",
+       "rated_w": 20.0,
+       "units": 1
+      },
+      {
+       "appliance": "decoder",
+       "end_use": "appliances",
+       "hours_day": 1.5,
+       "months": "all",
+       "rated_w": 15.0,
+       "units": 1
+      },
+      {
+       "appliance": "toaster",
+       "end_use": "appliances",
+       "hours_day": 0.0275,
+       "months": "all",
+       "rated_w": 1000.0,
+       "units": 1
+      },
+      {
+       "appliance": "fridge",
+       "end_use": "refrigeration",
+       "hours_day": 12.3266,
+       "months": "all",
+       "rated_w": 140.0,
+       "units": 1
+      },
+      {
+       "appliance": "phone charger",
+       "end_use": "appliances",
+       "hours_day": 4.0,
+       "months": "all",
+       "rated_w": 7.0,
+       "units": 3
+      },
+      {
+       "appliance": "PC",
+       "end_use": "appliances",
+       "hours_day": 3.0,
+       "months": "all",
+       "rated_w": 65.0,
+       "units": 1
+      },
+      {
+       "appliance": "iron",
+       "end_use": "appliances",
+       "hours_day": 0.1429,
+       "months": "all",
+       "rated_w": 1000.0,
+       "units": 1
+      },
+      {
+       "appliance": "oven",
+       "end_use": "appliances",
+       "hours_day": 0.2,
+       "months": "all",
+       "rated_w": 1500.0,
+       "units": 1
+      },
+      {
+       "appliance": "water heater",
+       "end_use": "water heating",
+       "hours_day": 1.0,
+       "months": "all",
+       "rated_w": 500.0,
+       "units": 1
+      },
+      {
+       "appliance": "fan",
+       "end_use": "cooling",
+       "hours_day": {
+        "1": 5.0,
+        "10": 2.5,
+        "11": 3.75,
+        "12": 5.0,
+        "2": 3.75,
+        "3": 2.5
+       },
+       "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+       ],
+       "rated_w": 50.0,
+       "units": 2
+      },
+      {
+       "appliance": "air conditioner",
+       "end_use": "cooling",
+       "hours_day": {
+        "1": 0.6,
+        "10": 0.2,
+        "11": 0.4,
+        "12": 0.6,
+        "2": 0.4,
+        "3": 0.2
+       },
+       "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+       ],
+       "rated_w": 1000.0,
+       "units": 1
+      }
+     ]
+    },
+    "basket_source": "RAMP household archetypes 1.0.0, household_tiers.csv (Stevanato 2026, Zenodo doi 10.5281/zenodo.22832973, CC BY 4.0)",
+    "cooling_regime": "OM",
+    "energy_kwh_year": {
+     "central": [
+      [
+       2455.8225195936443,
+       2587.3844402861614,
+       3946.8576207755013,
+       3289.0480173129176,
+       438.53973564172236
+      ],
+      [
+       3493.2221181566865,
+       3680.359017343652,
+       5614.106975608962,
+       4678.4224796741355,
+       623.7896639565514
+      ],
+      [
+       4126.48552321135,
+       4347.5472476691,
+       6631.851733732528,
+       5526.543111443773,
+       736.8724148591698
+      ],
+      [
+       4143.1652946143,
+       4365.120578254352,
+       6658.658509201556,
+       5548.882091001296,
+       739.8509454668396
+      ],
+      [
+       4159.284896937876,
+       4382.103730702405,
+       6684.565012935874,
+       5570.470844113229,
+       742.7294458817638
+      ],
+      [
+       4174.254678519577,
+       4397.875464868841,
+       6708.623590477894,
+       5590.519658731579,
+       745.4026211642105
+      ],
+      [
+       4187.245441709017,
+       4411.562161800572,
+       6729.501602746636,
+       5607.918002288863,
+       747.7224003051817
+      ],
+      [
+       4198.139256173692,
+       4423.039573468711,
+       6747.0095188505775,
+       5622.507932375482,
+       749.6677243167309
+      ],
+      [
+       4207.183038547276,
+       4432.567844183737,
+       6761.544169093838,
+       5634.620140911532,
+       751.282685454871
+      ],
+      [
+       4214.1151309045335,
+       4439.871298631562,
+       6772.68503181086,
+       5643.9041931757165,
+       752.5205590900955
+      ],
+      [
+       4218.585427570857,
+       4444.581075476439,
+       6779.86943716745,
+       5649.891197639542,
+       753.3188263519389
+      ],
+      [
+       4220.0300741439805,
+       4446.103113830265,
+       6782.191190588542,
+       5651.825992157118,
+       753.5767989542824
+      ],
+      [
+       4218.500665144373,
+       4444.491772205679,
+       6779.733211839172,
+       5649.777676532643,
+       753.3036902043525
+      ],
+      [
+       4214.395215444221,
+       4440.166387700162,
+       6773.135167678214,
+       5644.279306398512,
+       752.5705741864683
+      ],
+      [
+       4207.787431501338,
+       4433.204615331766,
+       6762.515514912866,
+       5635.429595760722,
+       751.3906127680962
+      ],
+      [
+       4198.765761065098,
+       4423.699641122156,
+       6748.016401711765,
+       5623.347001426471,
+       749.7796001901961
+      ],
+      [
+       4187.455505113782,
+       4411.78347860202,
+       6729.839204647152,
+       5608.19933720596,
+       747.7599116274613
+      ],
+      [
+       4173.8529783245,
+       4397.452245020456,
+       6707.978000878664,
+       5589.981667398886,
+       745.3308889865182
+      ],
+      [
+       4157.8992155310025,
+       4380.64381636302,
+       6682.338024960542,
+       5568.615020800451,
+       742.4820027733934
+      ],
+      [
+       4139.653181899538,
+       4361.420316644157,
+       6653.014042338546,
+       5544.178368615455,
+       739.2237824820606
+      ]
+     ]
+    },
+    "label": "estimated split by end use",
+    "levels": [
+     "25 W",
+     "50 W",
+     "100 W",
+     "200 W",
+     "500 W"
+    ],
+    "method": "Each service level's hourly load is split by the appliances of its RAMP tier, each weighed by units times rated power times its typical hours of use a day, cooling only in the months its regime cools; electric cooking keeps its own modelled load, and the public buildings and productive use keep their whole loads.",
+    "note": "Within a service level the shares are the same in every hour of a month; they are estimates, not appliance schedules. The toaster, iron and oven of tier 5 stay in appliances: electric cooking is only the separately modelled cooking load.",
+    "shares_by_month": {
+     "100 W": [
+      {
+       "appliances": 0.3573667711598746,
+       "cooling": 0.39184952978056425,
+       "lighting": 0.2507836990595611,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4110576923076923,
+       "cooling": 0.3004807692307692,
+       "lighting": 0.28846153846153844,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4837340876944837,
+       "cooling": 0.1768033946251768,
+       "lighting": 0.33946251768033947,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.5876288659793815,
+       "cooling": 0.0,
+       "lighting": 0.41237113402061853,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.5876288659793815,
+       "cooling": 0.0,
+       "lighting": 0.41237113402061853,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.5876288659793815,
+       "cooling": 0.0,
+       "lighting": 0.41237113402061853,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.5876288659793815,
+       "cooling": 0.0,
+       "lighting": 0.41237113402061853,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.5876288659793815,
+       "cooling": 0.0,
+       "lighting": 0.41237113402061853,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.5876288659793815,
+       "cooling": 0.0,
+       "lighting": 0.41237113402061853,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4837340876944837,
+       "cooling": 0.1768033946251768,
+       "lighting": 0.33946251768033947,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4110576923076923,
+       "cooling": 0.3004807692307692,
+       "lighting": 0.28846153846153844,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3573667711598746,
+       "cooling": 0.39184952978056425,
+       "lighting": 0.2507836990595611,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      }
+     ],
+     "200 W": [
+      {
+       "appliances": 0.08636683971179014,
+       "cooling": 0.19147952491251555,
+       "lighting": 0.06127344797200497,
+       "refrigeration": 0.6608801874036894,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.09238113210943652,
+       "cooling": 0.1351769142938213,
+       "lighting": 0.06554032208185276,
+       "refrigeration": 0.7069016315148894,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.0990776367126035,
+       "cooling": 0.07248779539997595,
+       "lighting": 0.07029119553937062,
+       "refrigeration": 0.7581433723480498,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.10682084421231877,
+       "cooling": 0.0,
+       "lighting": 0.07578465834816983,
+       "refrigeration": 0.8173944974395113,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.10682084421231877,
+       "cooling": 0.0,
+       "lighting": 0.07578465834816983,
+       "refrigeration": 0.8173944974395113,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.10682084421231877,
+       "cooling": 0.0,
+       "lighting": 0.07578465834816983,
+       "refrigeration": 0.8173944974395113,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.10682084421231877,
+       "cooling": 0.0,
+       "lighting": 0.07578465834816983,
+       "refrigeration": 0.8173944974395113,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.10682084421231877,
+       "cooling": 0.0,
+       "lighting": 0.07578465834816983,
+       "refrigeration": 0.8173944974395113,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.10682084421231877,
+       "cooling": 0.0,
+       "lighting": 0.07578465834816983,
+       "refrigeration": 0.8173944974395113,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.0990776367126035,
+       "cooling": 0.07248779539997595,
+       "lighting": 0.07029119553937062,
+       "refrigeration": 0.7581433723480498,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.09238113210943652,
+       "cooling": 0.1351769142938213,
+       "lighting": 0.06554032208185276,
+       "refrigeration": 0.7069016315148894,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.08636683971179014,
+       "cooling": 0.19147952491251555,
+       "lighting": 0.06127344797200497,
+       "refrigeration": 0.6608801874036894,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      }
+     ],
+     "25 W": [
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      }
+     ],
+     "50 W": [
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      }
+     ],
+     "500 W": [
+      {
+       "appliances": 0.22527750306788777,
+       "cooling": 0.23899652433490437,
+       "lighting": 0.05214469621852459,
+       "refrigeration": 0.37494649259009044,
+       "unallocated": 0.0,
+       "water heating": 0.1086347837885929
+      },
+      {
+       "appliances": 0.2423935437058404,
+       "cooling": 0.18117731807718163,
+       "lighting": 0.056106524307772375,
+       "refrigeration": 0.40343402160134656,
+       "unallocated": 0.0,
+       "water heating": 0.11688859230785911
+      },
+      {
+       "appliances": 0.2623243113705947,
+       "cooling": 0.1138497631327326,
+       "lighting": 0.06071987367079072,
+       "refrigeration": 0.43660631501173475,
+       "unallocated": 0.0,
+       "water heating": 0.12649973681414733
+      },
+      {
+       "appliances": 0.2960269043068451,
+       "cooling": 0.0,
+       "lighting": 0.06852096985884537,
+       "refrigeration": 0.4927001052950484,
+       "unallocated": 0.0,
+       "water heating": 0.1427520205392612
+      },
+      {
+       "appliances": 0.2960269043068451,
+       "cooling": 0.0,
+       "lighting": 0.06852096985884537,
+       "refrigeration": 0.4927001052950484,
+       "unallocated": 0.0,
+       "water heating": 0.1427520205392612
+      },
+      {
+       "appliances": 0.2960269043068451,
+       "cooling": 0.0,
+       "lighting": 0.06852096985884537,
+       "refrigeration": 0.4927001052950484,
+       "unallocated": 0.0,
+       "water heating": 0.1427520205392612
+      },
+      {
+       "appliances": 0.2960269043068451,
+       "cooling": 0.0,
+       "lighting": 0.06852096985884537,
+       "refrigeration": 0.4927001052950484,
+       "unallocated": 0.0,
+       "water heating": 0.1427520205392612
+      },
+      {
+       "appliances": 0.2960269043068451,
+       "cooling": 0.0,
+       "lighting": 0.06852096985884537,
+       "refrigeration": 0.4927001052950484,
+       "unallocated": 0.0,
+       "water heating": 0.1427520205392612
+      },
+      {
+       "appliances": 0.2960269043068451,
+       "cooling": 0.0,
+       "lighting": 0.06852096985884537,
+       "refrigeration": 0.4927001052950484,
+       "unallocated": 0.0,
+       "water heating": 0.1427520205392612
+      },
+      {
+       "appliances": 0.2623243113705947,
+       "cooling": 0.1138497631327326,
+       "lighting": 0.06071987367079072,
+       "refrigeration": 0.43660631501173475,
+       "unallocated": 0.0,
+       "water heating": 0.12649973681414733
+      },
+      {
+       "appliances": 0.2423935437058404,
+       "cooling": 0.18117731807718163,
+       "lighting": 0.056106524307772375,
+       "refrigeration": 0.40343402160134656,
+       "unallocated": 0.0,
+       "water heating": 0.11688859230785911
+      },
+      {
+       "appliances": 0.22527750306788777,
+       "cooling": 0.23899652433490437,
+       "lighting": 0.05214469621852459,
+       "refrigeration": 0.37494649259009044,
+       "unallocated": 0.0,
+       "water heating": 0.1086347837885929
+      }
+     ]
+    },
+    "source": "RAMP household archetypes 1.0.0, the archetypes' own RAMP inputs (inputs_ramp_legacy_py.zip: each appliance's func_time and occasional_use), Stevanato 2026, Zenodo doi 10.5281/zenodo.22832973, CC BY 4.0, retrieved 19 Nov 2026",
+    "status": "available",
+    "tag": "proxy",
+    "unallocated_reason": "An hour whose service levels carry no load leaves its households unallocated.",
+    "version": 2
+   },
+   "params": {
+    "bundles": [
+     "central"
+    ],
+    "report_scenario": null
+   }
+  },
+  "riverbend": {
+   "block3": {
+    "bundles": {
+     "central": {
+      "connected_households": {
+       "band": {
+        "p10": 213.0,
+        "p50": 228.0,
+        "p90": 241.0
+       },
+       "note": null,
+       "sources": [],
+       "status": "computed",
+       "tag": "default",
+       "unit": "households",
+       "value": 228
+      },
+      "connection_share": {
+       "band": {
+        "p10": 0.529324186,
+        "p50": 0.556103643,
+        "p90": 0.585018586
+       },
+       "note": null,
+       "sources": [],
+       "status": "computed",
+       "tag": "default",
+       "unit": "share",
+       "value": 0.556104
+      },
+      "daily_by_class_kw": {
+       "year5": {
+        "households, 100 W": [
+         0.107019,
+         0.107023,
+         0.107473,
+         0.11572,
+         0.208918,
+         0.564536,
+         0.861402,
+         0.571703,
+         0.233073,
+         0.496884,
+         0.547823,
+         0.639904,
+         0.744735,
+         0.829911,
+         0.873529,
+         0.873206,
+         0.937207,
+         0.951342,
+         1.61037,
+         2.20625,
+         2.177848,
+         1.500587,
+         0.742947,
+         0.304465
+        ],
+        "households, 200 W": [
+         0.089718,
+         0.08967,
+         0.089278,
+         0.096575,
+         0.174154,
+         0.469396,
+         0.717848,
+         0.473893,
+         0.19439,
+         0.412946,
+         0.459293,
+         0.535829,
+         0.619544,
+         0.693443,
+         0.728042,
+         0.727029,
+         0.786875,
+         0.794105,
+         1.340389,
+         1.843227,
+         1.809191,
+         1.244527,
+         0.618533,
+         0.253665
+        ],
+        "households, 25 W": [
+         0.093697,
+         0.094148,
+         0.09365,
+         0.101714,
+         0.182528,
+         0.490595,
+         0.749152,
+         0.495216,
+         0.182461,
+         0.10115,
+         0.09386,
+         0.093716,
+         0.093713,
+         0.094467,
+         0.099161,
+         0.129463,
+         0.266223,
+         0.647663,
+         1.309064,
+         1.877078,
+         1.885276,
+         1.306737,
+         0.648791,
+         0.265778
+        ],
+        "households, 50 W": [
+         0.099306,
+         0.098969,
+         0.099143,
+         0.106802,
+         0.192499,
+         0.520023,
+         0.789756,
+         0.516875,
+         0.191989,
+         0.106987,
+         0.099221,
+         0.099178,
+         0.098699,
+         0.099326,
+         0.10432,
+         0.135856,
+         0.279704,
+         0.677432,
+         1.377918,
+         1.990456,
+         1.986148,
+         1.376014,
+         0.680918,
+         0.278224
+        ],
+        "households, 500 W": [
+         0.011952,
+         0.01194,
+         0.011904,
+         0.012885,
+         0.023248,
+         0.062478,
+         0.095663,
+         0.063421,
+         0.02592,
+         0.055058,
+         0.061453,
+         0.070999,
+         0.083138,
+         0.092293,
+         0.096625,
+         0.096875,
+         0.104529,
+         0.105898,
+         0.178835,
+         0.245496,
+         0.240655,
+         0.166859,
+         0.082763,
+         0.033988
+        ],
+        "public, school": [
+         0.165207,
+         0.164187,
+         0.16471,
+         0.164568,
+         0.164797,
+         0.165127,
+         0.165873,
+         0.165202,
+         0.570092,
+         0.569898,
+         0.569186,
+         0.568499,
+         0.570094,
+         0.571345,
+         0.569122,
+         0.567219,
+         0.56886,
+         0.567983,
+         0.164944,
+         0.164693,
+         0.165404,
+         0.164721,
+         0.164155,
+         0.164112
+        ]
+       }
+      },
+      "kwh_per_connection_month": {
+       "band": {
+        "p10": 6.98409557,
+        "p50": 7.74132743,
+        "p90": 8.41569751
+       },
+       "note": null,
+       "sources": [],
+       "status": "computed",
+       "tag": "default",
+       "unit": "kWh/month",
+       "value": 7.741327
+      },
+      "level_shares": {
+       "100 W": 0.1614,
+       "200 W": 0.0673,
+       "25 W": 0.5022,
+       "50 W": 0.2646,
+       "500 W": 0.0045
+      },
+      "listed_facilities": [
+       {
+        "kind": "school",
+        "kwh_day": 8.0,
+        "name": "Escola Primária de Riverbend"
+       }
+      ],
+      "pinned_facilities": []
+     }
+    }
+   },
+   "business_cases": {
+    "kwh_by_activity": {
+     "5": [
+      {
+       "id": "candidate:agro_input_shop",
+       "key": "agro_input_shop",
+       "kind": "candidate",
+       "kwh": 186.18507479909997,
+       "name": "Agro-input shop",
+       "units": 1
+      },
+      {
+       "id": "candidate:carpentry",
+       "key": "carpentry",
+       "kind": "candidate",
+       "kwh": 1983.3972266789997,
+       "name": "Carpentry workshop",
+       "units": 9
+      },
+      {
+       "id": "candidate:cassava_grater",
+       "key": "cassava_grater",
+       "kind": "candidate",
+       "kwh": 6374.996999999999,
+       "name": "Cassava grater",
+       "units": 1
+      },
+      {
+       "id": "candidate:egg_incubator",
+       "key": "egg_incubator",
+       "kind": "candidate",
+       "kwh": 617.0382957145499,
+       "name": "Egg incubator",
+       "units": 1
+      },
+      {
+       "id": "candidate:grain_dryer",
+       "key": "grain_dryer",
+       "kind": "candidate",
+       "kwh": 299.99715000000003,
+       "name": "Grain or crop dryer",
+       "units": 1
+      },
+      {
+       "id": "candidate:hammer_mill",
+       "key": "hammer_mill",
+       "kind": "candidate",
+       "kwh": 2250.0029999999997,
+       "name": "Hammer mill (maize, sorghum)",
+       "units": 1
+      },
+      {
+       "id": "candidate:poultry_brooder",
+       "key": "poultry_brooder",
+       "kind": "candidate",
+       "kwh": 881.4763638699499,
+       "name": "Poultry brooder",
+       "units": 1
+      },
+      {
+       "id": "candidate:shop",
+       "key": "shop",
+       "kind": "candidate",
+       "kwh": 0.0,
+       "name": "Shop (fridge, lighting)",
+       "units": 0
+      },
+      {
+       "id": "candidate:thresher_sheller",
+       "key": "thresher_sheller",
+       "kind": "candidate",
+       "kwh": 27.6,
+       "name": "Thresher or sheller",
+       "units": 1
+      },
+      {
+       "id": "candidate:welding",
+       "key": "welding",
+       "kind": "candidate",
+       "kwh": 2779.1095908350003,
+       "name": "Welding and metalwork",
+       "units": 1
+      },
+      {
+       "id": "found:bar_restaurant",
+       "key": "bar_restaurant",
+       "kind": "found",
+       "kwh": 288.68512968000005,
+       "name": "Bar or restaurant",
+       "units": 1
+      },
+      {
+       "id": "found:hair_salon",
+       "key": "hair_salon",
+       "kind": "found",
+       "kwh": 230.94810374400004,
+       "name": "Hair salon or barber",
+       "units": 2
+      },
+      {
+       "id": "found:shop",
+       "key": "shop",
+       "kind": "found",
+       "kwh": 282.26786411000006,
+       "name": "Retail shop",
+       "units": 2
+      },
+      {
+       "id": "found:tailoring",
+       "key": "tailoring",
+       "kind": "found",
+       "kwh": 102.64360166400003,
+       "name": "Tailoring",
+       "units": 1
+      },
+      {
+       "id": "new_entrepreneurs",
+       "key": "new_entrepreneurs",
+       "kind": "entrepreneurs",
+       "kwh": 1688.4872473727994,
+       "name": "Household entrepreneurs (lever 2)",
+       "units": 14
+      }
+     ]
+    }
+   },
+   "connected_year5": {
+    "100 W": 36.0,
+    "200 W": 15.0,
+    "25 W": 112.0,
+    "50 W": 59.0,
+    "500 W": 1.0
+   },
+   "demand_end_uses": {
+    "allocated": true,
+    "appliances": {
+     "100 W": [
+      {
+       "appliance": "light bulb",
+       "end_use": "lighting",
+       "hours_day": 2.0,
+       "months": "all",
+       "rated_w": 20.0,
+       "units": 3
+      },
+      {
+       "appliance": "radio",
+       "end_use": "appliances",
+       "hours_day": 1.0,
+       "months": "all",
+       "rated_w": 10.0,
+       "units": 1
+      },
+      {
+       "appliance": "TV",
+       "end_use": "appliances",
+       "hours_day": 1.5,
+       "months": "all",
+       "rated_w": 70.0,
+       "units": 1
+      },
+      {
+       "appliance": "phone charger",
+       "end_use": "appliances",
+       "hours_day": 4.0,
+       "months": "all",
+       "rated_w": 7.0,
+       "units": 2
+      },
+      {
+       "appliance": "fan",
+       "end_use": "cooling",
+       "hours_day": {
+        "1": 3.75,
+        "10": 1.25,
+        "11": 2.5,
+        "12": 3.75,
+        "2": 2.5,
+        "3": 1.25
+       },
+       "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+       ],
+       "rated_w": 50.0,
+       "units": 1
+      }
+     ],
+     "200 W": [
+      {
+       "appliance": "light bulb",
+       "end_use": "lighting",
+       "hours_day": 2.0,
+       "months": "all",
+       "rated_w": 20.0,
+       "units": 4
+      },
+      {
+       "appliance": "radio",
+       "end_use": "appliances",
+       "hours_day": 1.0,
+       "months": "all",
+       "rated_w": 10.0,
+       "units": 1
+      },
+      {
+       "appliance": "stereo",
+       "end_use": "appliances",
+       "hours_day": 0.25,
+       "months": "all",
+       "rated_w": 50.0,
+       "units": 1
+      },
+      {
+       "appliance": "TV",
+       "end_use": "appliances",
+       "hours_day": 1.5,
+       "months": "all",
+       "rated_w": 70.0,
+       "units": 1
+      },
+      {
+       "appliance": "DVD",
+       "end_use": "appliances",
+       "hours_day": 0.33,
+       "months": "all",
+       "rated_w": 20.0,
+       "units": 1
+      },
+      {
+       "appliance": "decoder",
+       "end_use": "appliances",
+       "hours_day": 0.495,
+       "months": "all",
+       "rated_w": 15.0,
+       "units": 1
+      },
+      {
+       "appliance": "fridge",
+       "end_use": "refrigeration",
+       "hours_day": 12.3266,
+       "months": "all",
+       "rated_w": 140.0,
+       "units": 1
+      },
+      {
+       "appliance": "phone charger",
+       "end_use": "appliances",
+       "hours_day": 4.0,
+       "months": "all",
+       "rated_w": 7.0,
+       "units": 3
+      },
+      {
+       "appliance": "fan",
+       "end_use": "cooling",
+       "hours_day": {
+        "1": 5.0,
+        "10": 1.65,
+        "11": 3.3,
+        "12": 5.0,
+        "2": 3.3,
+        "3": 1.65
+       },
+       "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+       ],
+       "rated_w": 50.0,
+       "units": 2
+      }
+     ],
+     "25 W": [
+      {
+       "appliance": "light bulb",
+       "end_use": "lighting",
+       "hours_day": 2.0,
+       "months": "all",
+       "rated_w": 20.0,
+       "units": 2
+      },
+      {
+       "appliance": "phone charger",
+       "end_use": "appliances",
+       "hours_day": 4.0,
+       "months": "all",
+       "rated_w": 7.0,
+       "units": 2
+      }
+     ],
+     "50 W": [
+      {
+       "appliance": "light bulb",
+       "end_use": "lighting",
+       "hours_day": 2.0,
+       "months": "all",
+       "rated_w": 20.0,
+       "units": 3
+      },
+      {
+       "appliance": "radio",
+       "end_use": "appliances",
+       "hours_day": 1.0,
+       "months": "all",
+       "rated_w": 10.0,
+       "units": 1
+      },
+      {
+       "appliance": "phone charger",
+       "end_use": "appliances",
+       "hours_day": 4.0,
+       "months": "all",
+       "rated_w": 7.0,
+       "units": 2
+      }
+     ],
+     "500 W": [
+      {
+       "appliance": "light bulb",
+       "end_use": "lighting",
+       "hours_day": 2.0,
+       "months": "all",
+       "rated_w": 20.0,
+       "units": 6
+      },
+      {
+       "appliance": "radio",
+       "end_use": "appliances",
+       "hours_day": 1.0,
+       "months": "all",
+       "rated_w": 10.0,
+       "units": 1
+      },
+      {
+       "appliance": "stereo",
+       "end_use": "appliances",
+       "hours_day": 0.5,
+       "months": "all",
+       "rated_w": 50.0,
+       "units": 1
+      },
+      {
+       "appliance": "TV",
+       "end_use": "appliances",
+       "hours_day": 1.5,
+       "months": "all",
+       "rated_w": 70.0,
+       "units": 2
+      },
+      {
+       "appliance": "DVD",
+       "end_use": "appliances",
+       "hours_day": 1.0,
+       "months": "all",
+       "rated_w": 20.0,
+       "units": 1
+      },
+      {
+       "appliance": "decoder",
+       "end_use": "appliances",
+       "hours_day": 1.5,
+       "months": "all",
+       "rated_w": 15.0,
+       "units": 1
+      },
+      {
+       "appliance": "toaster",
+       "end_use": "appliances",
+       "hours_day": 0.0275,
+       "months": "all",
+       "rated_w": 1000.0,
+       "units": 1
+      },
+      {
+       "appliance": "fridge",
+       "end_use": "refrigeration",
+       "hours_day": 12.3266,
+       "months": "all",
+       "rated_w": 140.0,
+       "units": 1
+      },
+      {
+       "appliance": "phone charger",
+       "end_use": "appliances",
+       "hours_day": 4.0,
+       "months": "all",
+       "rated_w": 7.0,
+       "units": 3
+      },
+      {
+       "appliance": "PC",
+       "end_use": "appliances",
+       "hours_day": 3.0,
+       "months": "all",
+       "rated_w": 65.0,
+       "units": 1
+      },
+      {
+       "appliance": "iron",
+       "end_use": "appliances",
+       "hours_day": 0.1429,
+       "months": "all",
+       "rated_w": 1000.0,
+       "units": 1
+      },
+      {
+       "appliance": "oven",
+       "end_use": "appliances",
+       "hours_day": 0.2,
+       "months": "all",
+       "rated_w": 1500.0,
+       "units": 1
+      },
+      {
+       "appliance": "water heater",
+       "end_use": "water heating",
+       "hours_day": 1.0,
+       "months": "all",
+       "rated_w": 500.0,
+       "units": 1
+      },
+      {
+       "appliance": "fan",
+       "end_use": "cooling",
+       "hours_day": {
+        "1": 5.0,
+        "10": 2.5,
+        "11": 3.75,
+        "12": 5.0,
+        "2": 3.75,
+        "3": 2.5
+       },
+       "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+       ],
+       "rated_w": 50.0,
+       "units": 2
+      },
+      {
+       "appliance": "air conditioner",
+       "end_use": "cooling",
+       "hours_day": {
+        "1": 0.6,
+        "10": 0.2,
+        "11": 0.4,
+        "12": 0.6,
+        "2": 0.4,
+        "3": 0.2
+       },
+       "months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+       ],
+       "rated_w": 1000.0,
+       "units": 1
+      }
+     ]
+    },
+    "basket_source": "RAMP household archetypes 1.0.0, household_tiers.csv (Stevanato 2026, Zenodo doi 10.5281/zenodo.22832973, CC BY 4.0)",
+    "cooling_regime": "OM",
+    "energy_kwh_year": {
+     "central": [
+      [
+       2455.8225195936443,
+       2587.3844402861614,
+       3946.8576207755013,
+       3289.0480173129176,
+       438.53973564172236
+      ],
+      [
+       3493.2221181566865,
+       3680.359017343652,
+       5614.106975608962,
+       4678.4224796741355,
+       623.7896639565514
+      ],
+      [
+       4126.48552321135,
+       4347.5472476691,
+       6631.851733732528,
+       5526.543111443773,
+       736.8724148591698
+      ],
+      [
+       4143.1652946143,
+       4365.120578254352,
+       6658.658509201556,
+       5548.882091001296,
+       739.8509454668396
+      ],
+      [
+       4159.284896937876,
+       4382.103730702405,
+       6684.565012935874,
+       5570.470844113229,
+       742.7294458817638
+      ],
+      [
+       4174.254678519577,
+       4397.875464868841,
+       6708.623590477894,
+       5590.519658731579,
+       745.4026211642105
+      ],
+      [
+       4187.245441709017,
+       4411.562161800572,
+       6729.501602746636,
+       5607.918002288863,
+       747.7224003051817
+      ],
+      [
+       4198.139256173692,
+       4423.039573468711,
+       6747.0095188505775,
+       5622.507932375482,
+       749.6677243167309
+      ],
+      [
+       4207.183038547276,
+       4432.567844183737,
+       6761.544169093838,
+       5634.620140911532,
+       751.282685454871
+      ],
+      [
+       4214.1151309045335,
+       4439.871298631562,
+       6772.68503181086,
+       5643.9041931757165,
+       752.5205590900955
+      ],
+      [
+       4218.585427570857,
+       4444.581075476439,
+       6779.86943716745,
+       5649.891197639542,
+       753.3188263519389
+      ],
+      [
+       4220.0300741439805,
+       4446.103113830265,
+       6782.191190588542,
+       5651.825992157118,
+       753.5767989542824
+      ],
+      [
+       4218.500665144373,
+       4444.491772205679,
+       6779.733211839172,
+       5649.777676532643,
+       753.3036902043525
+      ],
+      [
+       4214.395215444221,
+       4440.166387700162,
+       6773.135167678214,
+       5644.279306398512,
+       752.5705741864683
+      ],
+      [
+       4207.787431501338,
+       4433.204615331766,
+       6762.515514912866,
+       5635.429595760722,
+       751.3906127680962
+      ],
+      [
+       4198.765761065098,
+       4423.699641122156,
+       6748.016401711765,
+       5623.347001426471,
+       749.7796001901961
+      ],
+      [
+       4187.455505113782,
+       4411.78347860202,
+       6729.839204647152,
+       5608.19933720596,
+       747.7599116274613
+      ],
+      [
+       4173.8529783245,
+       4397.452245020456,
+       6707.978000878664,
+       5589.981667398886,
+       745.3308889865182
+      ],
+      [
+       4157.8992155310025,
+       4380.64381636302,
+       6682.338024960542,
+       5568.615020800451,
+       742.4820027733934
+      ],
+      [
+       4139.653181899538,
+       4361.420316644157,
+       6653.014042338546,
+       5544.178368615455,
+       739.2237824820606
+      ]
+     ]
+    },
+    "label": "estimated split by end use",
+    "levels": [
+     "25 W",
+     "50 W",
+     "100 W",
+     "200 W",
+     "500 W"
+    ],
+    "method": "Each service level's hourly load is split by the appliances of its RAMP tier, each weighed by units times rated power times its typical hours of use a day, cooling only in the months its regime cools; electric cooking keeps its own modelled load, and the public buildings and productive use keep their whole loads.",
+    "note": "Within a service level the shares are the same in every hour of a month; they are estimates, not appliance schedules. The toaster, iron and oven of tier 5 stay in appliances: electric cooking is only the separately modelled cooking load.",
+    "shares_by_month": {
+     "100 W": [
+      {
+       "appliances": 0.3573667711598746,
+       "cooling": 0.39184952978056425,
+       "lighting": 0.2507836990595611,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4110576923076923,
+       "cooling": 0.3004807692307692,
+       "lighting": 0.28846153846153844,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4837340876944837,
+       "cooling": 0.1768033946251768,
+       "lighting": 0.33946251768033947,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.5876288659793815,
+       "cooling": 0.0,
+       "lighting": 0.41237113402061853,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.5876288659793815,
+       "cooling": 0.0,
+       "lighting": 0.41237113402061853,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.5876288659793815,
+       "cooling": 0.0,
+       "lighting": 0.41237113402061853,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.5876288659793815,
+       "cooling": 0.0,
+       "lighting": 0.41237113402061853,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.5876288659793815,
+       "cooling": 0.0,
+       "lighting": 0.41237113402061853,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.5876288659793815,
+       "cooling": 0.0,
+       "lighting": 0.41237113402061853,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4837340876944837,
+       "cooling": 0.1768033946251768,
+       "lighting": 0.33946251768033947,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4110576923076923,
+       "cooling": 0.3004807692307692,
+       "lighting": 0.28846153846153844,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3573667711598746,
+       "cooling": 0.39184952978056425,
+       "lighting": 0.2507836990595611,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      }
+     ],
+     "200 W": [
+      {
+       "appliances": 0.08636683971179014,
+       "cooling": 0.19147952491251555,
+       "lighting": 0.06127344797200497,
+       "refrigeration": 0.6608801874036894,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.09238113210943652,
+       "cooling": 0.1351769142938213,
+       "lighting": 0.06554032208185276,
+       "refrigeration": 0.7069016315148894,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.0990776367126035,
+       "cooling": 0.07248779539997595,
+       "lighting": 0.07029119553937062,
+       "refrigeration": 0.7581433723480498,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.10682084421231877,
+       "cooling": 0.0,
+       "lighting": 0.07578465834816983,
+       "refrigeration": 0.8173944974395113,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.10682084421231877,
+       "cooling": 0.0,
+       "lighting": 0.07578465834816983,
+       "refrigeration": 0.8173944974395113,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.10682084421231877,
+       "cooling": 0.0,
+       "lighting": 0.07578465834816983,
+       "refrigeration": 0.8173944974395113,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.10682084421231877,
+       "cooling": 0.0,
+       "lighting": 0.07578465834816983,
+       "refrigeration": 0.8173944974395113,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.10682084421231877,
+       "cooling": 0.0,
+       "lighting": 0.07578465834816983,
+       "refrigeration": 0.8173944974395113,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.10682084421231877,
+       "cooling": 0.0,
+       "lighting": 0.07578465834816983,
+       "refrigeration": 0.8173944974395113,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.0990776367126035,
+       "cooling": 0.07248779539997595,
+       "lighting": 0.07029119553937062,
+       "refrigeration": 0.7581433723480498,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.09238113210943652,
+       "cooling": 0.1351769142938213,
+       "lighting": 0.06554032208185276,
+       "refrigeration": 0.7069016315148894,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.08636683971179014,
+       "cooling": 0.19147952491251555,
+       "lighting": 0.06127344797200497,
+       "refrigeration": 0.6608801874036894,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      }
+     ],
+     "25 W": [
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.4117647058823529,
+       "cooling": 0.0,
+       "lighting": 0.5882352941176471,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      }
+     ],
+     "50 W": [
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      },
+      {
+       "appliances": 0.3548387096774194,
+       "cooling": 0.0,
+       "lighting": 0.6451612903225806,
+       "refrigeration": 0.0,
+       "unallocated": 0.0,
+       "water heating": 0.0
+      }
+     ],
+     "500 W": [
+      {
+       "appliances": 0.22527750306788777,
+       "cooling": 0.23899652433490437,
+       "lighting": 0.05214469621852459,
+       "refrigeration": 0.37494649259009044,
+       "unallocated": 0.0,
+       "water heating": 0.1086347837885929
+      },
+      {
+       "appliances": 0.2423935437058404,
+       "cooling": 0.18117731807718163,
+       "lighting": 0.056106524307772375,
+       "refrigeration": 0.40343402160134656,
+       "unallocated": 0.0,
+       "water heating": 0.11688859230785911
+      },
+      {
+       "appliances": 0.2623243113705947,
+       "cooling": 0.1138497631327326,
+       "lighting": 0.06071987367079072,
+       "refrigeration": 0.43660631501173475,
+       "unallocated": 0.0,
+       "water heating": 0.12649973681414733
+      },
+      {
+       "appliances": 0.2960269043068451,
+       "cooling": 0.0,
+       "lighting": 0.06852096985884537,
+       "refrigeration": 0.4927001052950484,
+       "unallocated": 0.0,
+       "water heating": 0.1427520205392612
+      },
+      {
+       "appliances": 0.2960269043068451,
+       "cooling": 0.0,
+       "lighting": 0.06852096985884537,
+       "refrigeration": 0.4927001052950484,
+       "unallocated": 0.0,
+       "water heating": 0.1427520205392612
+      },
+      {
+       "appliances": 0.2960269043068451,
+       "cooling": 0.0,
+       "lighting": 0.06852096985884537,
+       "refrigeration": 0.4927001052950484,
+       "unallocated": 0.0,
+       "water heating": 0.1427520205392612
+      },
+      {
+       "appliances": 0.2960269043068451,
+       "cooling": 0.0,
+       "lighting": 0.06852096985884537,
+       "refrigeration": 0.4927001052950484,
+       "unallocated": 0.0,
+       "water heating": 0.1427520205392612
+      },
+      {
+       "appliances": 0.2960269043068451,
+       "cooling": 0.0,
+       "lighting": 0.06852096985884537,
+       "refrigeration": 0.4927001052950484,
+       "unallocated": 0.0,
+       "water heating": 0.1427520205392612
+      },
+      {
+       "appliances": 0.2960269043068451,
+       "cooling": 0.0,
+       "lighting": 0.06852096985884537,
+       "refrigeration": 0.4927001052950484,
+       "unallocated": 0.0,
+       "water heating": 0.1427520205392612
+      },
+      {
+       "appliances": 0.2623243113705947,
+       "cooling": 0.1138497631327326,
+       "lighting": 0.06071987367079072,
+       "refrigeration": 0.43660631501173475,
+       "unallocated": 0.0,
+       "water heating": 0.12649973681414733
+      },
+      {
+       "appliances": 0.2423935437058404,
+       "cooling": 0.18117731807718163,
+       "lighting": 0.056106524307772375,
+       "refrigeration": 0.40343402160134656,
+       "unallocated": 0.0,
+       "water heating": 0.11688859230785911
+      },
+      {
+       "appliances": 0.22527750306788777,
+       "cooling": 0.23899652433490437,
+       "lighting": 0.05214469621852459,
+       "refrigeration": 0.37494649259009044,
+       "unallocated": 0.0,
+       "water heating": 0.1086347837885929
+      }
+     ]
+    },
+    "source": "RAMP household archetypes 1.0.0, the archetypes' own RAMP inputs (inputs_ramp_legacy_py.zip: each appliance's func_time and occasional_use), Stevanato 2026, Zenodo doi 10.5281/zenodo.22832973, CC BY 4.0, retrieved 19 Nov 2026",
+    "status": "available",
+    "tag": "proxy",
+    "unallocated_reason": "An hour whose service levels carry no load leaves its households unallocated.",
+    "version": 2
+   },
+   "params": {
+    "bundles": [
+     "central"
+    ],
+    "report_scenario": null
+   }
+  }
+ }
+}

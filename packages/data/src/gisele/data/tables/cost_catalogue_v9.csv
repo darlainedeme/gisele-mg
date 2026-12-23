@@ -1,0 +1,113 @@
+id,category,item,unit,bought,low,central,high,status,source_to_check,notes
+pv_module,generation,PV modules landed at port,USD/Wp,imported,0.18,0.25,0.35,placeholder,IRENA 2025; supplier quotes,landed price not ex-works
+pv_mounting,generation,PV mounting structure,USD/Wp,imported,0.08,0.12,0.18,placeholder,IRENA 2025; AMDA 2024,ground-mounted
+pv_dc_bos,generation,DC cabling and combiner boxes,USD/Wp,imported,0.03,0.05,0.08,placeholder,IRENA 2025,
+inverter_pv,generation,PV or hybrid inverter,USD/kW,imported,120,180,260,placeholder,IRENA 2025; supplier quotes,
+battery_inverter,storage,Battery inverter-charger,USD/kW,imported,200,300,450,placeholder,supplier quotes,
+battery_lfp,storage,LFP battery,USD/kWh usable,imported,200,300,420,placeholder,IRENA 2025; BNEF,default chemistry
+battery_leadacid,storage,Lead-acid battery,USD/kWh usable,imported,150,220,300,placeholder,supplier quotes,selectable alternative
+battery_bms_enclosure,storage,BMS and enclosure,% of battery cost,imported,5,8,12,placeholder,supplier quotes,
+genset,generation,Diesel generator,USD/kW,imported,250,400,600,placeholder,supplier quotes,size-class curve later
+wind_small,generation,Small wind turbine,USD/kW,imported,2500,3500,5000,placeholder,IRENA 2025,only when block 5 flag is on
+monitoring,generation,Monitoring and remote control,USD/site,imported,2000,5000,10000,placeholder,AMDA 2024; operator quotes,
+earthing_protection,generation,Earthing and protection at power house,USD/site,imported,1500,3000,6000,placeholder,EPC quotes,
+powerhouse,site,Power house building,USD/m2,local,150,250,400,placeholder,local quotes,
+fencing,site,Fencing,USD/m,local,15,25,40,placeholder,local quotes,
+civil_works,site,Civil works on the plot,USD/site,local,3000,8000,15000,placeholder,local quotes,"re-scoped in v9: works on the plot only; the track from the nearest mapped road to the plot is access_track"
+access_track,site,Access track from the nearest mapped road to the plot,USD/km,local,10907,19088,27268,placeholder,"Lebo and Schelling 2001, World Bank Technical Paper 496, Box B.8, printed p.58","added in v9: a new single-lane earth road in flat or hilly terrain, without embankment, design and supervision included, bridges excluded, USD 6,000 to 15,000 per km, the midpoint as central, inflated to USD 2025 with US CPI (177.1 to 321.943); price year assumed 2001, the edition year; no data period stated; low confidence; the default; comparator only, not merged into the range: TRH24 (South Africa, October 2024, Table 10, p.2-23), forming a natural-earth track 7 m wide, VAT included, ZAR 112,720 / 210,581 / 284,739 per km (USD 6,310 / 11,788 / 15,939, USD 2025); one activity, not a whole track"
+land_lease,site,Land lease,USD/ha/yr,local,100,500,1500,placeholder,field plan,block 11 collects
+lv_abc_4x16,network,LV aerial bundled cable 4x16,USD/m,imported,3,5,8,placeholder,supplier quotes; Aleks catalogue,
+lv_abc_4x35,network,LV aerial bundled cable 4x35,USD/m,imported,5,8,12,placeholder,supplier quotes; Aleks catalogue,
+lv_abc_4x50,network,LV aerial bundled cable 4x50,USD/m,imported,6,10,15,placeholder,supplier quotes; Aleks catalogue,
+lv_abc_4x70,network,LV aerial bundled cable 4x70,USD/m,imported,8,13,19,placeholder,supplier quotes; Aleks catalogue,
+lv_abc_4x95,network,LV aerial bundled cable 4x95,USD/m,imported,10,16,24,placeholder,supplier quotes; Aleks catalogue,
+lv_ug_nayy_4x50,network,LV underground cable NAYY 4x50,USD/m,imported,5.168182173,7.951,11.926574245,sourced,"zaehlerschrank2026nayy50, product page (NAYY-O 4x50 SE, 0.6/1 kV)","a public product listing, read October 2026"
+lv_ug_nayy_4x120,network,LV underground cable NAYY 4x120,USD/m,imported,10.722319607,16.4959,24.743814477,sourced,"zaehlerschrank2026nayy120, product page","a public product listing, read October 2026"
+lv_ug_navy_4x70,network,LV underground cable NAVY 4x70,USD/m,imported,6.054673164,9.3149,13.972322686,sourced,"zaehlerschrank2026nayy70, product page","a public product listing, read October 2026"
+lv_ug_nayy_4x150,network,LV underground cable NAYY 4x150,USD/m,imported,12.115376879,18.639,27.958562028,sourced,"zaehlerschrank2026nayy150, product page","a public product listing, read October 2026"
+trenching,network,Trenching and backfill,USD/m,local,5,10,20,placeholder,local quotes,by surface type later
+pole_wood_9m,network,Wooden pole 9 m,USD/each,local,80,150,250,placeholder,local quotes,
+pole_concrete_9m,network,Concrete pole 9 m,USD/each,local,150,280,450,placeholder,local quotes,
+pole_hardware,network,Pole hardware and insulators,USD/pole,imported,20,40,70,placeholder,supplier quotes,
+stay,network,Stay set,USD/each,local,30,50,80,placeholder,supplier quotes,
+earthing_pole,network,Earthing set per pole,USD/each,local,20,40,70,placeholder,supplier quotes,
+switch_sectionaliser,network,Sectionalising switch,USD/each,imported,300,600,1200,placeholder,supplier quotes,
+breaker_feeder,network,Feeder breaker,USD/each,imported,200,400,800,placeholder,supplier quotes,
+transformer,network,Distribution transformer,USD/kVA,imported,50,80,120,placeholder,supplier quotes,MV option only
+transformer_fixed,network,Pole-mounted transformer fixed cost (structure; fuse cutouts; surge arresters; earthing; LV board),USD/each,imported,1500,2500,4000,placeholder,supplier quotes; utility price lists,MV option: one per transformer on top of its USD/kVA
+transformer_1ph_5kva,network,Single-phase pole transformer 5 kVA installed (one or two fuse cutouts; surge arrester; earthing; 230 V LV fuse board),USD/each,imported,1200,1800,2600,placeholder,supplier quotes; utility price lists,added in v4: a small cluster's unit in a three-phase MV design; across two MV phases with a 230 V LV network
+transformer_1ph_10kva,network,Single-phase pole transformer 10 kVA installed (one or two fuse cutouts; surge arrester; earthing; 230 V LV fuse board),USD/each,imported,1500,2200,3100,placeholder,supplier quotes; utility price lists,added in v4
+transformer_1ph_16kva,network,Single-phase pole transformer 16 kVA installed (one or two fuse cutouts; surge arrester; earthing; 230 V LV fuse board),USD/each,imported,1800,2600,3600,placeholder,supplier quotes; utility price lists,added in v4
+transformer_3ph_10kva,network,Three-phase pole transformer 10 kVA installed (three fuse cutouts; surge arresters; earthing; LV board),USD/each,imported,2200,3300,4600,placeholder,supplier quotes; utility price lists,added in v5: the small three-phase unit; central at the per-kVA and fixed rows' 80 x 10 + 2500
+transformer_3ph_16kva,network,Three-phase pole transformer 16 kVA installed (three fuse cutouts; surge arresters; earthing; LV board),USD/each,imported,2500,3800,5200,placeholder,supplier quotes; utility price lists,added in v5; central about the per-kVA and fixed rows' 80 x 16 + 2500
+step_up_transformer,network,Step-up transformer at the power house (LV to MV) with its MV switchgear,USD/kVA,imported,60,100,150,placeholder,supplier quotes,MV option; the SWER isolating transformer on the same row
+mv_recloser,network,MV recloser (feeder protection at the power house),USD/each,imported,8000,15000,25000,placeholder,supplier quotes,MV option: one per MV feeder
+mv_conductor_acsr_25,network,ACSR 25 mm2 (Gopher) MV conductor,USD/km,imported,900,1500,2200,placeholder,supplier quotes,three conductors; the per-km MV line rows include this size
+mv_conductor_acsr_50,network,ACSR 50 mm2 (Rabbit) MV conductor,USD/km,imported,1500,2500,3600,placeholder,supplier quotes,three conductors; priced as its difference over ACSR 25
+mv_conductor_acsr_100,network,ACSR 100 mm2 (Dog) MV conductor,USD/km,imported,2800,4500,6500,placeholder,supplier quotes,three conductors; priced as its difference over ACSR 25
+mv_line_single_phase,network,MV line single-phase (two wires) overhead,USD/km,imported,5000,9000,14000,placeholder,ESMAP ESM227 (between SWER and three-phase); to check,MV option where the country builds single-phase MV
+mv_line,network,MV overhead line,USD/km,imported,8000,15000,25000,placeholder,ESMAP 2022; utility unit costs,not used by block 7 since v2: the MV option prices its line on the grid-extension rows
+meter_1ph,connections,Prepaid meter single-phase,USD/each,imported,50,80,130,placeholder,AMDA 2024; supplier quotes,
+meter_3ph,connections,Prepaid meter three-phase,USD/each,imported,150,250,400,placeholder,supplier quotes,
+meter_anchor,connections,Anchor meter with CTs,USD/each,imported,400,700,1200,placeholder,supplier quotes,
+drop_cable,connections,Service drop cable,USD/m,imported,1.0,1.8,3.0,placeholder,supplier quotes,
+drop_fittings,connections,Service drop fittings,USD/drop,imported,15,30,50,placeholder,supplier quotes,
+indoor_readyboard,connections,Household ready-board or indoor wiring,USD/household,local,25,45,80,placeholder,AMDA 2024; operator quotes,
+indoor_commercial,connections,Commercial installation,USD/each,local,80,150,300,placeholder,local quotes,
+design_engineering,soft,Design and engineering,% of hardware,imported,3,5,8,placeholder,ESMAP 2022,
+permitting,soft,Permits and licence,USD/site,local,500,2000,5000,placeholder,country table,country rule overrides
+community_engagement,soft,Community engagement,USD/site,local,1000,3000,6000,placeholder,ESMAP 2022,
+project_development,soft,Project development,% of hardware,imported,3,6,10,placeholder,AMDA 2024,
+installation_labour,soft,Installation labour,% of hardware,local,8,12,18,placeholder,AMDA 2024; local rates,
+transport_rate,soft,Transport,USD/tonne-km,local,0.08,0.15,0.30,placeholder,freight quotes,needs component weights
+transport_minimum,soft,Transport minimum,USD/site,local,1000,2500,5000,placeholder,freight quotes,
+transport_share,soft,Transport of equipment to site,% of hardware,local,3,5,10,placeholder,ESMAP 2022; freight quotes,added in v1: the placeholder share until tonnage along the AfTS-Db route prices it
+insurance,soft,Insurance,% of capex/yr,imported,0.5,1.0,2.0,placeholder,operator data,
+spare_parts,soft,Spare parts,% of hardware,imported,1,2,4,placeholder,ESMAP 2022,
+contingency,soft,Contingency,% of capex,imported,5,10,15,placeholder,convention,
+staff_technician,opex,Technician,USD/month,local,150,300,500,placeholder,country labour rates,
+staff_sales,opex,Sales and collection agent,USD/month,local,100,200,350,placeholder,country labour rates,
+staff_guard,opex,Guard,USD/month,local,60,120,200,placeholder,country labour rates,
+staff_manager,opex,Manager or administrator,USD/month,local,300,600,1000,placeholder,country labour rates,
+om_pv,opex,PV maintenance,% of PV capex/yr,imported,0.5,1.0,1.5,placeholder,IRENA 2025,
+om_battery,opex,Battery maintenance,% of battery capex/yr,imported,1,2,3,placeholder,supplier data,
+om_genset,opex,Generator maintenance,USD/operating hour,imported,0.5,1.0,2.0,placeholder,supplier data,
+om_network,opex,Network maintenance,% of network capex/yr,local,1,2,3,placeholder,ESMAP 2022,
+communication,opex,Communication and data,USD/month,local,20,50,100,placeholder,operator data,
+transport_opex,opex,Operating transport,USD/month,local,50,150,300,placeholder,operator data (AMDA benchmarking),
+collection_fees,opex,Mobile money and bank fees,% of revenue,local,1,2,3,placeholder,AMDA 2024,
+life_pv,lifetime,PV modules,years,n/a,20,25,30,placeholder,IRENA 2025,
+life_inverter,lifetime,Inverters,years,n/a,8,10,15,placeholder,supplier data,
+life_battery_lfp,lifetime,LFP battery,years or cycles,n/a,8 or 3000,10 or 4500,15 or 6000,placeholder,supplier data,earlier of the two
+life_battery_leadacid,lifetime,Lead-acid battery,years or cycles,n/a,3 or 800,5 or 1200,7 or 1800,placeholder,supplier data,earlier of the two
+life_genset,lifetime,Diesel generator,operating hours,n/a,15000,20000,30000,placeholder,supplier data,
+life_meter,lifetime,Meters,years,n/a,8,10,15,placeholder,supplier data,
+life_poles,lifetime,Poles,years,n/a,15,25,40,placeholder,supplier data,wood lower
+life_cable,lifetime,Cables,years,n/a,25,30,40,placeholder,supplier data,
+shs_kit_50,alternative,Solar home system kit 50 W (panel + battery + lights + phone charging) cash retail,USD/kit,imported,120,180,260,placeholder,GOGLA sales data; Lighting Global; retail scan,for the solar-home-system benchmark in block 9
+shs_kit_100,alternative,Solar home system kit 100 W (TV-capable) cash retail,USD/kit,imported,250,400,600,placeholder,GOGLA; Lighting Global,
+shs_kit_200,alternative,Solar home system kit 200 W (fridge-capable) cash retail,USD/kit,imported,600,900,1400,placeholder,GOGLA; d.light and Sun King price lists,
+shs_payg_uplift,alternative,PAYG total payments over cash price,ratio,n/a,1.3,1.6,2.0,placeholder,GOGLA PAYG reports; 60 Decibels,applies when the household buys on PAYG
+life_shs,lifetime,Solar home system kit,years,n/a,3,5,8,placeholder,GOGLA; Lighting Global quality assurance,battery sets the life
+freight_road_paved,soft,Road freight on paved roads,USD/tonne-km,local,0.05,0.09,0.15,placeholder,AfDB and World Bank corridor freight studies; freight quotes,rate applied on the AfTS-Db paved segments of the route
+freight_road_unpaved,soft,Road freight on unpaved roads and tracks,USD/tonne-km,local,0.10,0.20,0.40,placeholder,freight quotes,rate applied on unpaved segments and the last mile
+freight_inland_water,soft,Inland waterway freight (lake or river),USD/tonne-km,local,0.03,0.06,0.12,placeholder,freight quotes; Lake Victoria operators,for island and lakeshore sites
+freight_rail,soft,Rail freight,USD/tonne-km,local,0.03,0.05,0.10,placeholder,AfTS-Db rail cost table; national railway tariffs,only where the route uses a rail corridor
+port_handling,soft,Port handling and clearing,USD/tonne,local,20,40,80,placeholder,port tariff schedules; freight forwarders,charged once at the port of entry
+grid_mv_line_33kv,grid_extension,MV line 33 kV overhead,USD/km,imported,8000,15000,25000,placeholder,ESMAP ESM227; OnSSET defaults; country utility,routed length along roads
+grid_mv_line_11kv,grid_extension,MV line 11 kV overhead,USD/km,imported,6000,11000,18000,placeholder,ESMAP ESM227; OnSSET defaults,
+grid_swer_line,grid_extension,Single-wire earth return line,USD/km,imported,3000,6000,9000,placeholder,ESMAP ESM227,where the country uses SWER
+grid_transformer,grid_extension,MV/LV transformer incl. installation,USD/kVA,imported,40,70,120,placeholder,utility price lists; OnSSET defaults,
+new_substation_hv_mv,grid_extension,New HV/MV substation to tap an HV corridor,USD/each,imported,1000000,2230000,4000000,placeholder,Maqelepo Williams and Taneja 2022 Table 1 (Kenya: USD 2.23 million from a 2010 transmission appraisal report); utility price lists,added in v3: block 9's HV corridor sensitivity; low and high are placeholders
+grid_terrain_multiplier,grid_extension,Terrain and crossing multiplier on line cost,factor,local,1.0,1.2,1.6,placeholder,block 7 cost surface,
+grid_line_om,grid_extension,MV line O&M,% capex/yr,local,1,2,3,placeholder,OnSSET defaults,
+grid_cost_of_supply,grid_extension,Utility cost of supply at MV,USD/kWh,local,0.06,0.10,0.16,placeholder,utility tariff filings (EDM for MOZ),not the retail tariff
+grid_td_losses,grid_extension,T&D losses to the MV point,%,local,10,15,25,placeholder,utility annual reports; World Bank WDI,
+grid_outage_hours,grid_extension,Grid outage hours,h/yr,local,100,500,1500,placeholder,World Bank Enterprise Surveys,valued at the cost of lost load
+grid_connection_fee,grid_extension,Utility connection fee paid by the household,USD/connection,local,10,50,150,placeholder,utility connection policy,
+meter_box_outside,connections,Outside individual prepaid meter box,USD/each,imported,15,30,60,placeholder,D: a documented choice recorded 2026-10-20; ARENE consumer rule Art 17(5),"one a meter, outside the dwelling and reachable from the public road; allowance not a supplier quote"
+rcd_feeder,network,RCD or relay on a feeder that fails the islanded protection screen,USD/each,imported,50,150,500,placeholder,D: a documented choice recorded 2026-10-20,one a failed feeder; allowance not a supplier quote
+minigrid_mv_line_33kv,network,Mini-grid MV line 33 kV overhead,USD/km,imported,8000,15000,25000,placeholder,held at grid_mv_line_33kv's v6 value for block 7 until a mini-grid's own MV line price is sourced,block 7's MV backbone and the connection cost cap's spurs; block 9's grid extension reads grid_mv_line_33kv
+minigrid_mv_line_11kv,network,Mini-grid MV line 11 kV overhead,USD/km,imported,6000,11000,18000,placeholder,held at grid_mv_line_11kv's v6 value for block 7 until a mini-grid's own MV line price is sourced,block 7's MV backbone and the connection cost cap's spurs; block 9's grid extension reads grid_mv_line_11kv
+minigrid_mv_line_single_phase,network,Mini-grid MV line single-phase (two wires) overhead,USD/km,imported,5000,9000,14000,placeholder,held at mv_line_single_phase's v6 value for block 7 until a mini-grid's own MV line price is sourced,block 7's MV backbone and the connection cost cap's spurs; block 9's grid extension reads mv_line_single_phase
+minigrid_swer_line,network,Mini-grid single-wire earth return line,USD/km,imported,3000,6000,9000,placeholder,held at grid_swer_line's v6 value for block 7 until a mini-grid's own MV line price is sourced,block 7's MV backbone and the connection cost cap's spurs; block 9's grid extension reads grid_swer_line

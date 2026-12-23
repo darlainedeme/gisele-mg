@@ -1,0 +1,176 @@
+.risk-content {
+  padding: 12px 14px;
+}
+.risk-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.risk-list > li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.risk-list h3 {
+  font: 600 15px var(--body);
+  margin: 0 0 6px;
+}
+.risk-content p,
+.risk-register p {
+  margin: 6px 0;
+  overflow-wrap: anywhere;
+}
+.panel .risks-content .later {
+  margin: 0;
+  padding: 8px 10px;
+  border: 1px dashed var(--planned);
+  border-radius: 8px;
+  background: var(--planned-bg);
+}
+.risk-reading,
+.risk-threshold .tag {
+  cursor: help;
+}
+table.risk-register {
+  table-layout: fixed;
+  width: 100%;
+}
+.risk-register th:first-child {
+  width: 32%;
+}
+/* at Narrow, wide enough for the field plan's choice, "Check in the field", in full (a width
+   written as max() would be taken as auto by a fixed table) */
+main.canvas.w-narrow .risk-register th:first-child {
+  width: 48%;
+}
+.risk-register tbody th {
+  text-align: left;
+  vertical-align: top;
+  font-weight: 400;
+  padding: 10px;
+  border-bottom: 1px solid var(--line);
+}
+/* a row's label wraps in its own column: table.t th keeps a head on one line, and loads after
+   this file, so the rule names the table's class as well */
+table.t.risk-register tbody th {
+  white-space: normal;
+}
+.risk-register tbody th > b {
+  display: block;
+  margin-bottom: 8px;
+}
+.risk-register td {
+  vertical-align: top;
+}
+.risk-field-choice {
+  display: grid;
+  gap: 4px;
+  margin-top: 10px;
+  font-size: 12px;
+}
+.risk-field-choice select {
+  width: 100%;
+  min-width: 0;
+}
+.risk-frameworks {
+  flex-wrap: wrap;
+}
+.risk-frameworks button {
+  white-space: normal;
+}
+.risk-map-controls {
+  display: grid;
+  gap: 6px;
+}
+.risk-map-controls label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.risk-map-controls select,
+.risk-field-choice select,
+.risk-threshold input {
+  min-height: 32px;
+}
+.risk-threshold {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 6em minmax(0, 1fr);
+  gap: 8px;
+  align-items: center;
+}
+.risk-threshold input {
+  width: 100%;
+  min-width: 0;
+}
+.risk-costs td {
+  overflow-wrap: anywhere;
+}
+/* the country background behind a register row: a link, opened in the drawer */
+.risk-background {
+  margin: 4px 0 0;
+}
+.risk-bg-link {
+  margin: 0;
+  padding: 0 4px 0 0;
+  min-width: 24px;
+  min-height: 24px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--accent-ink);
+  background: none;
+  border: 0;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.country-background {
+  display: grid;
+  gap: 8px;
+  max-width: 68ch;
+}
+.country-background p {
+  margin: 0;
+  line-height: 1.5;
+}
+.country-background h3 {
+  margin: 6px 0 0;
+  font-size: 14px;
+}
+.country-background ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+@media (max-width: 600px) {
+  .risk-register thead {
+    display: none;
+  }
+  .risk-register tr,
+  .risk-register tbody,
+  .risk-register tbody th,
+  .risk-register tbody td {
+    display: block;
+    width: 100%;
+  }
+  .risk-register tbody th {
+    border-bottom: 0;
+  }
+  .risk-register tbody td {
+    padding: 0 10px 12px;
+  }
+  .risk-field-choice select {
+    width: max-content;
+    max-width: 100%;
+  }
+  .risk-frameworks {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .risk-frameworks button,
+  .risk-map-controls select,
+  .risk-field-choice select,
+  .risk-threshold input {
+    min-height: 44px;
+  }
+}

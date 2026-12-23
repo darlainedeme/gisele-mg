@@ -1,0 +1,79 @@
+[
+ {
+  "activity_id": "feed_mill",
+  "name": "Feed mill",
+  "score": 0.965,
+  "components": {
+   "demand": 1.0,
+   "market": 0.9,
+   "resource": 1.0
+  },
+  "weights": {
+   "demand": 0.2,
+   "market": 0.35,
+   "resource": 0.45
+  },
+  "criteria": [
+   {
+    "component": "resource",
+    "criterion_id": "staple",
+    "feature": "maize_processed_t",
+    "function": "ramp(60, 240)",
+    "gate": "min",
+    "passed": true,
+    "quality": "ASSUMPTION",
+    "score": 1.0,
+    "source": "ASSUMPTION: maize for feed, the oil press's structure",
+    "threshold": 60.0,
+    "unknown": false,
+    "value": 500.0,
+    "weight": 1.0
+   },
+   {
+    "component": "market",
+    "criterion_id": "town_20k",
+    "feature": "tt_20k_h",
+    "function": "decay(half 3)",
+    "gate": "",
+    "passed": null,
+    "quality": "ASSUMPTION",
+    "score": 0.9,
+    "source": "ASSUMPTION, as the oil press",
+    "threshold": null,
+    "unknown": false,
+    "value": 0.456,
+    "weight": 1.0
+   },
+   {
+    "component": "demand",
+    "criterion_id": "households",
+    "feature": "households",
+    "function": "ramp(300, 1000)",
+    "gate": "",
+    "passed": null,
+    "quality": "ASSUMPTION",
+    "score": 1.0,
+    "source": "ASSUMPTION",
+    "threshold": null,
+    "unknown": false,
+    "value": 1100.0,
+    "weight": 1.0
+   },
+   {
+    "component": "constraint",
+    "criterion_id": "protected",
+    "feature": "protected_share",
+    "function": "flag",
+    "gate": "max",
+    "passed": true,
+    "quality": "ASSUMPTION",
+    "score": 1.0,
+    "source": "a polygon wholly inside a protected area supports no new activity; placement also moves out of protected land",
+    "threshold": 0.99,
+    "unknown": false,
+    "value": 0.0,
+    "weight": 1.0
+   }
+  ]
+ }
+]

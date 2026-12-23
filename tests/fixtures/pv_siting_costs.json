@@ -1,0 +1,92 @@
+{
+ "note": "Three invented plots and what each costs at the default catalogue. No real place.",
+ "cases": [
+  {
+   "candidate_id": "A",
+   "inputs": {
+    "line_m": 420.0,
+    "access_m": 120.0,
+    "fence_m": 165.0,
+    "area_m2": 1500.0,
+    "crop_m2": 0.0,
+    "mean_slope_degrees": 3.0,
+    "minimum_hand_m": 3.7,
+    "crowns": 0,
+    "canopy_m2": 0.0,
+    "load_kw": 40.0,
+    "wet_allowance_usd": 0
+   },
+   "total_usd": 18509.247059845988,
+   "breakdown_usd": {
+    "seasonal_water_allowance": 0,
+    "connection_line": 3954.5826694826665,
+    "transformers": 0.0,
+    "access_track": 2290.56,
+    "tree_crowns": 0,
+    "canopy_area": 0.0,
+    "cropland_lease_pv": 0.0,
+    "fence": 4125.0,
+    "earthworks": 3805.771057029988,
+    "flood_margin_penalty": 4333.333333333333
+   }
+  },
+  {
+   "candidate_id": "B",
+   "inputs": {
+    "line_m": 950.0,
+    "access_m": 25.0,
+    "fence_m": 168.0,
+    "area_m2": 1450.0,
+    "crop_m2": 0.0,
+    "mean_slope_degrees": 1.9,
+    "minimum_hand_m": 7.0,
+    "crowns": 0,
+    "canopy_m2": 0.0,
+    "load_kw": 40.0,
+    "wet_allowance_usd": 0
+   },
+   "total_usd": 45370.31850190557,
+   "breakdown_usd": {
+    "seasonal_water_allowance": 0,
+    "connection_line": 17903.5575,
+    "transformers": 20500.0,
+    "access_track": 477.20000000000005,
+    "tree_crowns": 0,
+    "canopy_area": 0.0,
+    "cropland_lease_pv": 0.0,
+    "fence": 4200.0,
+    "earthworks": 2289.5610019055666,
+    "flood_margin_penalty": 0
+   }
+  },
+  {
+   "candidate_id": "C",
+   "inputs": {
+    "line_m": 1300.0,
+    "access_m": 15.0,
+    "fence_m": 180.0,
+    "area_m2": 1420.0,
+    "crop_m2": 440.0,
+    "mean_slope_degrees": 1.2,
+    "minimum_hand_m": 5.5,
+    "crowns": 0,
+    "canopy_m2": 0.0,
+    "load_kw": 40.0,
+    "wet_allowance_usd": 0
+   },
+   "total_usd": 51403.009782162015,
+   "breakdown_usd": {
+    "seasonal_water_allowance": 0,
+    "connection_line": 24499.605,
+    "transformers": 20500.0,
+    "access_track": 286.32,
+    "tree_crowns": 0,
+    "canopy_area": 0.0,
+    "cropland_lease_pv": 215.99924296388446,
+    "fence": 4500.0,
+    "earthworks": 1401.085539198129,
+    "flood_margin_penalty": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+/* Business model, Bankability (docs/bankability-spec.md): A to E as cards, two to a row on a
+   wide panel and one on a phone; the tables at the page's own type, each with its CSV link */
+.bank-columns { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.bank-columns .seg button:disabled { opacity: 0.55; cursor: not-allowed; }
+.bank-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; }
+.bank-card { border: 1px solid var(--line, #ddd); border-radius: 6px; padding: 8px 10px; min-width: 0; }
+.bank-card h3 { margin: 0 0 2px; font-size: 15px; }
+.bank-card p { margin: 3px 0; }
+.bank-sub { margin: 0 0 4px; }
+.bank-fig b { font-size: 15px; }
+.bank-benches { margin: 4px 0 0; padding-left: 16px; font-size: 13px; color: var(--ink-2); }
+.bank-bench { cursor: help; }
+.bank-terms { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: end; margin: 4px 0; font-size: 13px; }
+.bank-term { display: flex; flex-direction: column; gap: 1px; }
+.bank-term input { width: 70px; }
+.bank-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.bank-t { width: 100%; margin: 2px 0; }
+.bank-t td, .bank-t th { white-space: normal; overflow-wrap: break-word; vertical-align: top; }
+/* a word breaks only where it can't fit its column whole ("review", "placeholder" stay whole);
+   in a source, only a raw link breaks anywhere, on its own span, so the table keeps to its card
+   and the source's prose keeps its words */
+.bank-t .url { overflow-wrap: anywhere; }
+a.csv { font-size: 13px; }
+/* on a phone, as Business model's other tabs (business.css): the panel first and no map, where
+   the tab has none */
+@media (max-width: 900px) {
+  main.canvas:has(.bankability-page) > .floatpanel { order: -1; }
+  main.canvas.w-full:has(.bankability-page) > .mapwrap:not(.full) { display: none; }
+}

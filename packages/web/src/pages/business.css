@@ -1,0 +1,68 @@
+.business-page { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.business-page .block, .business-page .tiles, .business-page .planned { margin: 0; }
+.business-page .planned { padding: 10px 12px; }
+.business-page h2 { margin: 0 0 6px; }
+.business-page h3 { margin: 0 0 5px; font-size: 15px; }
+.business-page p { margin: 4px 0; }
+.business-two-charts, .business-offers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+.business-gap-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.business-span { grid-column: 1 / -1; }
+.business-offers article, .business-flow-list article { border: 1px solid var(--line); border-radius: 8px; padding: 12px; min-width: 0; }
+.business-offers article:first-child { border-top: 3px solid var(--oi-blue); }
+.business-offers article:last-child { border-top: 3px solid var(--oi-orange); }
+.business-offers strong { display: block; margin: 10px 0; font-size: 21px; }
+.business-flow-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 8px; }
+.business-flow-list p { font-size: 13px; color: var(--ink-2); }
+.business-instruments { padding-left: 18px; margin: 8px 0; }
+.business-instruments li { margin-bottom: 8px; }
+.business-page .t { table-layout: auto; }
+.business-page .t td, .business-page .t th { white-space: normal; overflow-wrap: normal; }
+.business-page .tw { max-width: 100%; }
+.business-page .note { line-height: 1.35; }
+.business-page[data-tab="the-verdict"] { gap: 8px; }
+.business-page[data-tab="the-verdict"] .answer { margin: 0; }
+.business-page[data-tab="the-verdict"] .grid23 .cell, .business-page[data-tab="the-verdict"] .grid23 .rl { padding: 6px 10px; }
+@media (max-width: 700px) {
+  .business-two-charts, .business-offers, .business-flow-list { grid-template-columns: minmax(0, 1fr); }
+  .business-page .tiles { grid-template-columns: minmax(0, 1fr); }
+  .business-page .grid23 { display: flex; flex-direction: column; }
+  .business-page .grid23 .gh:empty { display: none; }
+  .business-page .grid23 .cell, .business-page .grid23 .rl { border-bottom: 1px solid var(--line); }
+  .business-page .grid23 .rl { background: var(--paper); }
+  .business-page .grid23 .cell::before { display: block; font-size: 13px; color: var(--ink-2); }
+  .business-page .grid23 .cell[data-col="affordable"]::before { content: "At the affordable tariff"; }
+  .business-page .grid23 .cell.alt::before { content: "Against the alternatives"; }
+}
+
+/* Put the saved verdict before its explanation, without duplicating narrative bindings. */
+.panel[data-page="business"][data-tab="the-verdict"] { display: flex; flex-direction: column; gap: 4px; }
+.business-page[data-tab="the-verdict"] { display: contents; }
+.business-page[data-tab="the-verdict"] > .business-verdict { order: -1; }
+.business-verdict h2 {
+  font-family: var(--display);
+  font-size: clamp(22px, 3vw, 34px);
+  line-height: 1.15;
+  margin-bottom: 4px;
+}
+.business-page[data-tab="the-verdict"] .grid23 {
+  grid-template-columns: minmax(72px, 0.68fr) minmax(0, 1fr) minmax(0, 0.9fr) minmax(0, 1.7fr);
+}
+.business-page[data-tab="the-verdict"] .grid23 .money { white-space: normal; }
+.grid23 > .grid-route-note { grid-column: 1 / -1; }
+@media (max-width: 900px) {
+  main.canvas:has(.business-page) > .floatpanel { order: -1; }
+  main.canvas.w-full:has(.business-page) > .mapwrap:not(.full) { display: none; }
+}
+
+@media (max-width: 700px) {
+  .business-page [data-testid="currency-bundles"] thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .business-page [data-testid="currency-bundles"] tbody { display: grid; gap: 12px; }
+  .business-page [data-testid="currency-bundles"] tr { display: block; border: 1px solid var(--line); }
+  .business-page [data-testid="currency-bundles"] td { display: flex; gap: 12px; justify-content: space-between; }
+  .business-page [data-testid="currency-bundles"] td:first-child { justify-content: start; font-weight: 600; }
+  .business-page [data-testid="currency-bundles"] td[data-label]::before { content: attr(data-label); text-align: left; font-family: var(--sans); color: var(--ink-2); }
+}
+
+.business-page[data-tab="the-verdict"] .planned,
+.business-page[data-tab="the-verdict"] .tiles .tile { padding: 6px 10px; }
+.panel[data-page="business"][data-tab="the-verdict"] > .fillpanel { display: contents; }

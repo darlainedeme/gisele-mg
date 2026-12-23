@@ -1,0 +1,569 @@
+activity_id,parameter,low,central,high,unit,source,quality
+hammer_mill,rated_kw,5,7.5,10,kW,HB22 Table 3.4 p.121,reported industry
+hammer_mill,throughput_kg_h,120,135,150,kg/h maize,EFA21 Table 1; E4I20 Table 1,reported industry
+hammer_mill,sec_kwh_t,25,50,85,kWh/t grain,CrossBoundary 2024 p.14 and p.22; NREL/E4I 2018 Tables 7 and 9 (RMI24 metered 39.1),measured SSA
+hammer_mill,hours_day,2,4.3,8,h/day,E4I20 Annex 2,reported industry
+hammer_mill,window,,07-13;15-19,,local time,E4I20 (demand peaks before meals); RMI24 (measured peak at 17:00),measured SSA
+hammer_mill,duty_cycle,0.6,0.75,0.9,fraction of rated,ASSUMPTION: grain fed in batches,ASSUMPTION
+hammer_mill,days_year,250,300,312,days/yr,ASSUMPTION; NREL/E4I 24 to 26 days/month p.25,ASSUMPTION
+hammer_mill,capex_usd,700,1279,2000,USD 2020 to 2023,HB22 Table 3.4; RMI24 pilot; E4I20 Table 1,reported industry
+hammer_mill,lifetime_years,10,12,15,years,E4I20 Annex 2 (10); RMI20 appendix (15),reported industry
+hammer_mill,payback_ref_months,6,,12,months,HB22 Table 3.4 p.121 (the sanity range),reported industry
+hammer_mill,offseason_factor,0.8,0.825,0.85,share of the harvest months' throughput,E4I20 Annex 2 seasonality factor 80 to 85%; harvest months from FEWS NET's Mozambique seasonal calendar,reported industry
+hammer_mill,labour_persons,1,1,2,persons,E4I20 Annex 2; PRO13 Benin Table 21,reported industry
+hammer_mill,maturity,,emerging,,,"EFA21 Box 1; PURE26 p.26: diesel incumbent mature, electric on mini-grids emerging",reported industry
+hammer_mill,three_phase,,yes,,,NREL18 Table 5,reported industry
+hammer_mill,fee_usd_kg,0.034,0.045,0.06,USD/kg,"NREL/E4I 2018 Table 7 p.27, generic East Africa (Mozambique placeholder); low CrossBoundary 2024 p.15 Kenya",reported industry
+hammer_mill,observed_kg_day,50,100,240,"kg/day, annual average","CrossBoundary 2024 p.15 and p.22, 25 Kenyan diesel mills",measured SSA
+hammer_mill,households_per_mill,80,250,300,households,CrossBoundary 2024 p.4; PRODUSE Benin s4.1,measured SSA
+hammer_mill,staple_t_per_household,0.25,0.36,0.45,t/household/yr,"Tegemeo Policy Brief 23, Kenya",measured SSA
+hammer_mill,share_mill_ground,0.3,0.5,0.74,share,ASSUMPTION for Mozambique; high is Kenya's 74% (Tegemeo 2015),ASSUMPTION
+hammer_mill,share_processed_locally,0.2,0.4,0.6,share of production,ASSUMPTION; Farthing et al. 2023 SI Table SI-1,ASSUMPTION
+hammer_mill,catchment_km,2,3,5,km,Barrett and Browne 1993 (30 minutes on foot),measured SSA
+hammer_mill,labour_share_revenue,,0.05,,share of revenue,CrossBoundary 2024 p.15,reported industry
+hammer_mill,maintenance_share_capex,,0.02,,share of capex per year,ASSUMPTION,ASSUMPTION
+hammer_mill,diesel_parity_usd_kwh,0.32,0.32,0.55,USD/kWh,Handbook p.124 (Jumeme); CrossBoundary 2021 p.21,reported industry
+hammer_mill,breakeven_tariff_ref_usd_kwh,,0.38,,USD/kWh,NREL/E4I 2018 Table 9 p.29,reported industry
+hammer_mill,export_max,,0.3,,share,ASSUMPTION,ASSUMPTION
+hammer_mill,genset_probability,,0.9,,share,CrossBoundary 2024 p.4,reported industry
+hammer_mill,diesel_l_day,,2,,litres/day,"derived: 100 kg/day at 50 kg per litre, CrossBoundary 2024 p.5 and p.15",reported industry
+cassava_grater,rated_kw,3.7,5,7.5,kW,RMI20 appendix,reported industry
+cassava_grater,throughput_kg_h,600,1000,3300,kg/h fresh roots,RMI20 appendix,reported industry
+cassava_grater,sec_kwh_t,4,8.5,12,kWh/t fresh roots,Olutayo et al. 2025; Esteves et al. 2019,other region
+cassava_grater,hours_day,1,2.5,4,h/day,"RMI20 (2,500 kg/day at 1,000 kg/h); range ASSUMPTION",reported industry
+cassava_grater,window,,08-16,,local time,ASSUMPTION: daytime batch,ASSUMPTION
+cassava_grater,duty_cycle,0.5,0.7,0.9,fraction,ASSUMPTION,ASSUMPTION
+cassava_grater,days_year,250,300,312,days/yr,"ASSUMPTION, as the mill",ASSUMPTION
+cassava_grater,capex_usd,1100,1930,3940,USD 2020,RMI20 appendix and Table 5,reported industry
+cassava_grater,lifetime_years,,15,,years,RMI20 appendix,reported industry
+cassava_grater,payback_ref_months,24,,38,months,RMI20 Table 5,reported industry
+cassava_grater,labour_persons,2,3,5,persons,ASSUMPTION,ASSUMPTION
+cassava_grater,maturity,,emerging,,,RMI20; RMI24,reported industry
+cassava_grater,three_phase,,yes,,,RMI20 appendix,reported industry
+cassava_grater,fee_usd_kg,0.005,0.01,0.02,USD/kg roots,ASSUMPTION scaled from the maize fee,ASSUMPTION
+cassava_grater,share_processed_locally,0.2,0.4,0.6,share of production,"ASSUMPTION, as the mill",ASSUMPTION
+cassava_grater,catchment_km,2,3,5,km,as the mill,measured SSA
+cassava_grater,labour_share_revenue,,0.05,,share of revenue,as the mill (CrossBoundary 2024 p.15),reported industry
+cassava_grater,maintenance_share_capex,,0.02,,share of capex per year,"ASSUMPTION, as the mill",ASSUMPTION
+cassava_grater,export_max,,0.3,,share,ASSUMPTION,ASSUMPTION
+rice_huller,rated_kw,0.375,2.2,11.2,kW,A2EI20 (375 W); RMI24 pilot (2.2 kW); RMI20 (11.2 kW),measured SSA
+rice_huller,throughput_kg_h,70,200,1000,kg/h paddy,A2EI20; RMI24 measured 200; RMI20,measured SSA
+rice_huller,sec_kwh_t,14,25,39,kWh/t paddy,"Goyal et al. 2008 (India); RMI24 25 stated, 39 implied",measured SSA
+rice_huller,hours_day,1,3,6,h/day,ASSUMPTION,ASSUMPTION
+rice_huller,window,,08-17,,local time,ASSUMPTION,ASSUMPTION
+rice_huller,duty_cycle,0.6,0.75,0.9,fraction,ASSUMPTION,ASSUMPTION
+rice_huller,days_year,150,200,250,days/yr,"ASSUMPTION: paddy stored, milling spread over 4 to 8 months",ASSUMPTION
+rice_huller,capex_usd,500,1023,1800,USD 2020 to 2022,A2EI20; RMI24; RMI20 Table 5,measured SSA
+rice_huller,lifetime_years,3,15,15,years,A2EI20; RMI20,reported industry
+rice_huller,payback_ref_months,3,,8,months,RMI24 (fee-for-service 0.25 yr); RMI20 (0.7 yr),measured SSA
+rice_huller,labour_persons,1,2,3,persons,ASSUMPTION,ASSUMPTION
+rice_huller,maturity,,emerging,,,RMI24; RMI20,reported industry
+rice_huller,three_phase,,no,,,"yes above 5 kW, RMI20; the central 2.2 kW huller is single-phase",reported industry
+rice_huller,fee_usd_kg,,0.019,,USD/kg paddy,RMI24 (USD 1.35 per 70 kg bag),measured SSA
+rice_huller,share_processed_locally,0.5,0.9,0.9,share of production,Farthing et al. 2023 SI 1.2 (90% of rice hulled),reported industry
+rice_huller,catchment_km,2,3,5,km,as the mill,measured SSA
+rice_huller,labour_share_revenue,,0.05,,share of revenue,as the mill,reported industry
+rice_huller,maintenance_share_capex,,0.02,,share of capex per year,"ASSUMPTION, as the mill",ASSUMPTION
+rice_huller,export_max,,0.3,,share,ASSUMPTION,ASSUMPTION
+oil_expeller,rated_kw,1.5,6,20,kW,A2EI20; HB22 Table 3.4 (6 kW); GIS24,reported industry
+oil_expeller,throughput_kg_h,5,28,200,kg seed/h,A2EI20; FAR23 SI Table SI-4,reported industry
+oil_expeller,sec_kwh_t,50,80,150,kWh/t seed,ASSUMPTION derived from 6 kW at 40 to 100 kg/h (Hussain 2013; Ojomo 2011),ASSUMPTION
+oil_expeller,hours_day,4,6,8,h/day,GIS24 (unsourced); ASSUMPTION,ASSUMPTION
+oil_expeller,window,,08-17,,local time,"GIS24 08:20 to 16:40, unsourced",ASSUMPTION
+oil_expeller,duty_cycle,0.7,0.8,0.9,fraction,ASSUMPTION,ASSUMPTION
+oil_expeller,days_year,100,150,210,days/yr,ASSUMPTION: 4 to 7 months a year,ASSUMPTION
+oil_expeller,capex_usd,800,2000,5000,USD 2020 to 2022,HB22 Table 3.4; A2EI20,reported industry
+oil_expeller,lifetime_years,5,10,15,years,ASSUMPTION,ASSUMPTION
+oil_expeller,payback_ref_months,3,,6,months,HB22 Table 3.4 p.121,reported industry
+oil_expeller,labour_persons,1,2,3,persons,ASSUMPTION,ASSUMPTION
+oil_expeller,maturity,,emerging,,,PURE26 p.26,reported industry
+oil_expeller,three_phase,,yes,,,NREL18 Table 5,reported industry
+oil_expeller,toll_fee_usd_kg,,0.065,,USD/kg seed,"A2EI20 (150 TZS/kg, Tanzania)",reported industry
+oil_expeller,oil_yield,0.2,0.3,0.35,share of seed mass,Lazaro et al. 2014 (Tanzania),measured SSA
+oil_expeller,cake_yield,0.55,0.64,0.7,share of seed mass,HAPA/AGRA 2022 p.11,reported industry
+oil_expeller,seed_price_usd_kg,0.3,0.41,0.52,USD/kg,"HAPA/AGRA 2022 p.13, Tanzania",measured SSA
+oil_expeller,oil_price_usd_l,,2.3,,USD/L,"FAO GIEWS FPMA, Uganda national average, Aug 2025 to Jul 2026",measured SSA
+oil_expeller,cake_price_usd_kg,0.1,0.15,0.25,USD/kg,ASSUMPTION: no cake price in the annexes (gap),ASSUMPTION
+oil_expeller,oil_density_kg_l,,0.92,,kg/L,physics: vegetable oil at 20 C,reported industry
+oil_expeller,share_processed_locally,0.2,0.3,0.5,share of production,ASSUMPTION (prototype s1: oilseed pressed locally 0.30),ASSUMPTION
+oil_expeller,catchment_km,3,5,10,km,"Farthing et al. 2023 p.6, a convention",ASSUMPTION
+oil_expeller,labour_share_revenue,,0.05,,share of revenue,as the mill,reported industry
+oil_expeller,maintenance_share_capex,,0.02,,share of capex per year,"ASSUMPTION, as the mill",ASSUMPTION
+oil_expeller,export_max,,0.5,,share,ASSUMPTION,ASSUMPTION
+grain_dryer,rated_kw,0.5,1,6,kW,A2EI20; NREL18 Table 5; HB22 Table 3.4 read as 1 to 6 kW,reported industry
+grain_dryer,hours_day,6,10,16,h/day,ASSUMPTION,ASSUMPTION
+grain_dryer,window,,07-19,,local time,"ASSUMPTION: daylight drying, heater assisted",ASSUMPTION
+grain_dryer,duty_cycle,,0.5,,fraction,A2EI20 (heater duty),reported industry
+grain_dryer,days_year,30,60,90,days/yr,ASSUMPTION: harvest weeks only,ASSUMPTION
+grain_dryer,capex_usd,400,1000,5000,USD 2020 to 2022,A2EI20; HB22 Table 3.4,reported industry
+grain_dryer,lifetime_years,5,8,10,years,ASSUMPTION,ASSUMPTION
+grain_dryer,payback_ref_months,12,,18,months,HB22 Table 3.4,reported industry
+grain_dryer,labour_persons,,1,,persons,ASSUMPTION,ASSUMPTION
+grain_dryer,maturity,,nascent,,,PURE26 p.29,reported industry
+grain_dryer,three_phase,,no,,,NREL18 Table 5,reported industry
+thresher_sheller,rated_kw,0.5,1.8,14,kW,A2EI20; RMI20; HB22 Table 3.4,reported industry
+thresher_sheller,throughput_kg_h,90,400,3000,kg grain/h,A2EI20; RMI20; FAR23 SI Table 6,reported industry
+thresher_sheller,sec_kwh_t,0.33,0.46,4.85,kWh/t grain,"FAR23 Table 3 and SI Table 6: 206 to 3,000 kg/kWh, central 2,177",reported industry
+thresher_sheller,hours_day,1,3,8,h/day,ASSUMPTION,ASSUMPTION
+thresher_sheller,window,,08-17,,local time,ASSUMPTION,ASSUMPTION
+thresher_sheller,duty_cycle,0.6,0.75,0.9,fraction,"ASSUMPTION, as the mill",ASSUMPTION
+thresher_sheller,days_year,30,50,70,days/yr,ASSUMPTION: 4 to 10 harvest weeks per season,ASSUMPTION
+thresher_sheller,capex_usd,150,750,1000,USD 2020 to 2022,A2EI20; HB22 Table 3.4,reported industry
+thresher_sheller,lifetime_years,3,7,10,years,A2EI20; ASSUMPTION,ASSUMPTION
+thresher_sheller,payback_ref_months,3,,6,months,HB22 Table 3.4,reported industry
+thresher_sheller,labour_persons,1,1.5,2,persons,ASSUMPTION,ASSUMPTION
+thresher_sheller,maturity,,emerging,,,A2EI20,reported industry
+thresher_sheller,three_phase,,no,,,RMI20: no at 1.8 kW,reported industry
+thresher_sheller,fee_usd_kg,,0.0049,,USD/kg grain,"A2EI20 (USD 0.44 per 90 kg sack, Tanzania)",reported industry
+thresher_sheller,share_processed_locally,0.2,0.4,0.6,share of production,"ASSUMPTION, as the mill",ASSUMPTION
+thresher_sheller,catchment_km,2,3,5,km,as the mill,measured SSA
+thresher_sheller,labour_share_revenue,,0.05,,share of revenue,as the mill,reported industry
+thresher_sheller,maintenance_share_capex,,0.02,,share of capex per year,"ASSUMPTION, as the mill",ASSUMPTION
+thresher_sheller,export_max,,0.05,,share,ASSUMPTION: a service,ASSUMPTION
+feed_mill,rated_kw,7.5,11,22,kW,RMI20 (18.6 kW multipurpose mill); ASSUMPTION for the mixer,ASSUMPTION
+feed_mill,throughput_kg_h,200,500,2000,kg/h,RMI20; ASSUMPTION central,ASSUMPTION
+feed_mill,hours_day,2,4,8,h/day,ASSUMPTION,ASSUMPTION
+feed_mill,window,,08-16,,local time,ASSUMPTION,ASSUMPTION
+feed_mill,duty_cycle,0.6,0.75,0.9,fraction,"ASSUMPTION, as the mill",ASSUMPTION
+feed_mill,days_year,150,250,300,days/yr,ASSUMPTION,ASSUMPTION
+feed_mill,capex_usd,2000,6000,15000,USD,ASSUMPTION,ASSUMPTION
+feed_mill,lifetime_years,10,12,15,years,ASSUMPTION,ASSUMPTION
+feed_mill,payback_ref_months,6,,24,months,ASSUMPTION anchored on HB22 hammer mill,ASSUMPTION
+feed_mill,labour_persons,2,3,4,persons,ASSUMPTION,ASSUMPTION
+feed_mill,maturity,,emerging,,,ASSUMPTION,ASSUMPTION
+feed_mill,three_phase,,yes,,,NREL18 Table 5,reported industry
+cold_room,rated_kw,1.5,3,7,kW electrical,"ASSUMPTION consistent with 34 kWh/day on a 3 kW input; monoblocs 1.5 to 22 kW cooling, IIR23",ASSUMPTION
+cold_room,daily_kwh,20,34,48,kWh/day,RMI24 measured average (34); IIR23 worked example (48),measured SSA
+cold_room,storage_t,0.5,3,10,t,IIR23; RMI24; SDZ21,reported industry
+cold_room,sec_kwh_t_day,3,5,8,kWh per t stored per day,IIR23 Table 5.6 over an assumed 5 t load,reported industry
+cold_room,window,,00-24;09-17,,local time,"24 h load, compressor shifted to 09:00 to 17:00 on solar mini-grids, RMI24",measured SSA
+cold_room,duty_cycle,0.4,0.5,0.7,fraction of rated over 24 h,ASSUMPTION,ASSUMPTION
+cold_room,days_year,300,365,365,days/yr,ASSUMPTION,ASSUMPTION
+cold_room,capex_usd,10000,27094,40000,USD 2021 to 2023,SDZ21; RMI24 3 t unit,measured SSA
+cold_room,lifetime_years,10,12,15,years,ASSUMPTION,ASSUMPTION
+cold_room,payback_ref_months,54,,120,months,"RMI24 (7.83 yr at 8%, 4.5 yr at 45%); SDZ21",measured SSA
+cold_room,fee_usd_kg_day,0.005,0.013,0.034,USD per kg per day,SDZ21 Table 1; IIR23 ColdHubs; RMI24,measured SSA
+cold_room,utilisation,0.08,0.3,0.45,share of capacity,"RMI24 (8% measured, 45% modelled); central ASSUMPTION",measured SSA
+cold_room,days_held,1,3,7,days,ASSUMPTION,ASSUMPTION
+cold_room,labour_persons,2,2,29,persons,IIR23 ColdHubs; RMI24,measured SSA
+cold_room,maturity,,nascent,,,PURE26 p.29,reported industry
+cold_room,three_phase,,no,,,ASSUMPTION: single-phase at 3 t,ASSUMPTION
+cold_room,maintenance_share_capex,,0.02,,share of capex per year,ASSUMPTION,ASSUMPTION
+cold_room,export_max,,0.9,,share,ASSUMPTION: fish at a gazetted site,ASSUMPTION
+ice_maker,rated_kw,0.18,4.5,4.5,kW,"low: NREL18 Table 6, a 90 L freezer making 25 kg a day (180 W); central and high: PLACEHOLDER, not a source: a vendor listing, unverified, needs an installed-cost source (docs/parameters.md). A 1,000 kg a day, 4.5 kW machine listed at USD 6,700 ex-works, carried to a landed cost with a default factor of 1.35 for freight, import duty and VAT, tagged default; installation and an insulated ice store are not in it",ASSUMPTION
+ice_maker,capacity_kg_day,25,1000,1000,kg ice/day,"low: NREL18 Table 6; central and high: PLACEHOLDER, not a source: a vendor listing, unverified, needs an installed-cost source (docs/parameters.md). A 1,000 kg a day, 4.5 kW machine listed at USD 6,700 ex-works, carried to a landed cost with a default factor of 1.35 for freight, import duty and VAT, tagged default; installation and an insulated ice store are not in it",ASSUMPTION
+ice_maker,sec_kwh_t,55,85,140,kWh/t ice,Myers 1981 FAO Fish. Circ. 735 s.4 Table 8; high from HB22,reported industry
+ice_maker,hours_day,,24,,h/day,NREL18 Table 6,reported industry
+ice_maker,window,,00-24,,local time,NREL18 Table 6,reported industry
+ice_maker,duty_cycle,0.6,0.8,1,fraction,ASSUMPTION,ASSUMPTION
+ice_maker,days_year,,300,,days/yr,NREL18 Table 6 (25 days/month),reported industry
+ice_maker,capex_usd,200,9045,9045,USD,"low: NREL18 Table 6, USD 200 for the 25 kg a day freezer; central and high: PLACEHOLDER, not a source: a vendor listing, unverified, needs an installed-cost source (docs/parameters.md). A 1,000 kg a day, 4.5 kW machine listed at USD 6,700 ex-works, carried to a landed cost with a default factor of 1.35 for freight, import duty and VAT, tagged default; installation and an insulated ice store are not in it. HB22 Table 3.4's USD 500 to 1,500 is dropped: its revenue after payback (USD 146 a month) is about 40 kg a day at USD 0.12, a small unit, not a 1,000 kg a day machine",ASSUMPTION
+ice_maker,lifetime_years,8,10,12,years,ASSUMPTION,ASSUMPTION
+ice_maker,payback_ref_months,6,,12,months,HB22 Table 3.4,reported industry
+ice_maker,ice_price_usd_kg,0.05,0.12,0.2,USD/kg,NREL/E4I 2018 p.24; Uganda Radio Network 2015; central ASSUMPTION,reported industry
+ice_maker,ice_per_kg_fish,0.34,1,1.5,kg ice/kg fish,Myers 1981 s.6,reported industry
+ice_maker,labour_persons,1,1,2,persons,ASSUMPTION,ASSUMPTION
+ice_maker,maturity,,nascent,,,PURE26 p.29,reported industry
+ice_maker,three_phase,,yes,,,"default rule, 4 to 6 kW",reported industry
+ice_maker,labour_share_revenue,,0.05,,share of revenue,"ASSUMPTION, as the mill",ASSUMPTION
+ice_maker,maintenance_share_capex,,0.02,,share of capex per year,ASSUMPTION,ASSUMPTION
+ice_maker,export_max,,0.9,,share,ASSUMPTION,ASSUMPTION
+chest_freezer,rated_kw,0.06,0.1,0.2,kW,LUK21 Table 1; HB22 Table 3.4,measured SSA
+chest_freezer,daily_kwh,0.74,1.25,2.5,kWh/day,"EFA18 (0.74 at 32 C, 1.25 at 43 C); high ASSUMPTION",reported industry
+chest_freezer,window,,00-24,,local time,physics,reported industry
+chest_freezer,duty_cycle,0.3,0.45,0.6,fraction,ASSUMPTION,ASSUMPTION
+chest_freezer,capex_usd,150,207,800,USD 2018 to 2022,HB22 Table 3.4; LUK21 fn.9; EFA18,measured SSA
+chest_freezer,lifetime_years,5,8,10,years,ASSUMPTION,ASSUMPTION
+chest_freezer,payback_ref_months,1,,3,months,HB22 Table 3.4 (fridge for cold drinks),reported industry
+chest_freezer,labour_persons,0,1,1,persons,ASSUMPTION,ASSUMPTION
+chest_freezer,maturity,,emerging,,,PURE26 p.29,reported industry
+chest_freezer,three_phase,,no,,,NREL18 Table 3,reported industry
+chest_freezer,revenue_usd_month,,110,,USD/month,"NREL/E4I 2018 Table 6 p.25 (90 L freezer, ice and cold drinks)",reported industry
+fish_dryer,rated_kw,0.5,1,3,kW,A2EI20; high ASSUMPTION,reported industry
+fish_dryer,sec_kwh_kg,0.3,0.9,1.5,kWh per kg fresh fish,ASSUMPTION from latent heat and dryer efficiency,ASSUMPTION
+fish_dryer,hours_day,6,8,10,h/day,ASSUMPTION: solar hours,ASSUMPTION
+fish_dryer,window,,08-18,,local time,ASSUMPTION,ASSUMPTION
+fish_dryer,duty_cycle,,0.5,,fraction,A2EI20 (heater duty),reported industry
+fish_dryer,days_year,100,150,250,days/yr,ASSUMPTION: catch season,ASSUMPTION
+fish_dryer,capex_usd,400,1500,5000,USD,A2EI20; HB22 Table 3.4 crop dryer,reported industry
+fish_dryer,lifetime_years,5,8,10,years,ASSUMPTION,ASSUMPTION
+fish_dryer,payback_ref_months,12,,36,months,ASSUMPTION anchored on HB22 crop dryer,ASSUMPTION
+fish_dryer,labour_persons,1,2,3,persons,ASSUMPTION,ASSUMPTION
+fish_dryer,maturity,,nascent,,,ASSUMPTION; no SSA data found,ASSUMPTION
+fish_dryer,three_phase,,no,,,default rule,ASSUMPTION
+milk_chiller,rated_kw,0.8,3,7.5,kW,NREL18 Table 5; high ASSUMPTION,reported industry
+milk_chiller,capacity_l_day,200,1000,5000,litres/day,"ASSUMPTION; 200 L/day is Muzzamal 2017 as cited by Farthing; vendor tanks 500 to 5,000 L",ASSUMPTION
+milk_chiller,sec_kwh_l,0.024,0.038,0.05,kWh/L,FAR23 eq.4 (0.024); FAO APH Paper 39 (0.035 to 0.040); high ASSUMPTION,reported industry
+milk_chiller,window,,07-11;17-20;00-24,,local time,"FAR23 (chill within 2 h, then hold); FOS15",reported industry
+milk_chiller,duty_cycle,0.3,0.5,0.7,fraction over 24 h,ASSUMPTION,ASSUMPTION
+milk_chiller,days_year,,365,,days/yr,milk every day,reported industry
+milk_chiller,capex_usd,8000,20000,40000,"USD, 1,000 to 5,000 L tank","ASSUMPTION: no verified SSA price, flagged as a gap",ASSUMPTION
+milk_chiller,lifetime_years,10,15,20,years,ASSUMPTION,ASSUMPTION
+milk_chiller,payback_ref_months,12,,36,months,FOS15 (farm cooler return 1 to 3 years),measured SSA
+milk_chiller,labour_persons,1,2,3,persons,ASSUMPTION,ASSUMPTION
+milk_chiller,maturity,,emerging,,,PURE26 p.29,reported industry
+milk_chiller,three_phase,,yes,,,"ASSUMPTION: above about 1,000 L",ASSUMPTION
+milk_chiller,yield_l_cow_day,1.3,1.6,5,L/cow in milk/day,"indigenous 1.3 to 1.8, crossbred 3 to 8; high is the crossbred central",measured SSA
+milk_chiller,share_cows_in_milk,0.1,0.18,0.25,share of cattle head,ASSUMPTION,ASSUMPTION
+milk_chiller,share_marketed,0.1,0.3,0.7,share of production,Ndambi 2007; Nakiganda 2017,measured SSA
+milk_chiller,share_to_centre,0.2,0.3,0.5,share of marketed milk,ASSUMPTION,ASSUMPTION
+milk_chiller,loss_avoided,0.05,0.15,0.3,share of marketed milk,ZEF WP 172; low and central ASSUMPTION,reported industry
+milk_chiller,price_uplift,0,0.05,0.15,share of farmgate price,ASSUMPTION,ASSUMPTION
+milk_chiller,farmgate_usd_l,0.07,0.29,0.57,USD/L,"Nakiganda 2017, Uganda",measured SSA
+milk_chiller,catchment_km,3,5,10,km,Draaijer 2002 (collect within four hours); radii ASSUMPTION,ASSUMPTION
+milk_chiller,maintenance_share_capex,,0.02,,share of capex per year,ASSUMPTION,ASSUMPTION
+milk_chiller,export_max,,0.8,,share,ASSUMPTION,ASSUMPTION
+egg_incubator,rated_kw,0.06,0.1,0.16,kW,LUK21 Table 1; NREL18 Table 12; HB22 Table 3.4 read as 80 to 160 W,measured SSA
+egg_incubator,daily_kwh,,2.4,,kWh/day per 100 eggs,NREL18 Table 12,reported industry
+egg_incubator,window,,00-24,,local time,NREL18 Table 12; FAR23 Fig.2,reported industry
+egg_incubator,duty_cycle,0.4,0.6,1,fraction,ASSUMPTION,ASSUMPTION
+egg_incubator,capex_usd,50,122,500,USD 2018 to 2022,HB22 Table 3.4; NREL18 Table 12,reported industry
+egg_incubator,lifetime_years,3,5,8,years,ASSUMPTION,ASSUMPTION
+egg_incubator,payback_ref_months,1,,3,months,HB22 Table 3.4,reported industry
+egg_incubator,labour_persons,,0.5,,persons (part time),ASSUMPTION,ASSUMPTION
+egg_incubator,maturity,,emerging,,,PURE26 p.29,reported industry
+egg_incubator,three_phase,,no,,,NREL18 Table 5,reported industry
+egg_incubator,revenue_usd_month,,125,,USD/month,NREL/E4I 2018 Table 12 p.31,reported industry
+poultry_brooder,rated_kw,0.1,0.25,1,kW,ASSUMPTION,ASSUMPTION
+poultry_brooder,hours_day,12,24,24,h/day,ASSUMPTION,ASSUMPTION
+poultry_brooder,window,,00-24,,local time,ASSUMPTION,ASSUMPTION
+poultry_brooder,duty_cycle,0.5,0.8,1,fraction,ASSUMPTION,ASSUMPTION
+poultry_brooder,days_year,120,180,240,days/yr,"ASSUMPTION: 2 to 4 weeks per batch, several batches",ASSUMPTION
+poultry_brooder,capex_usd,20,60,300,USD,ASSUMPTION,ASSUMPTION
+poultry_brooder,lifetime_years,1,3,5,years,ASSUMPTION,ASSUMPTION
+poultry_brooder,payback_ref_months,1,,6,months,ASSUMPTION,ASSUMPTION
+poultry_brooder,labour_persons,,0.5,,persons (part time),ASSUMPTION,ASSUMPTION
+poultry_brooder,maturity,,mature,,,ASSUMPTION,ASSUMPTION
+poultry_brooder,three_phase,,no,,,default rule,ASSUMPTION
+irrigation_pump,rated_kw,0.075,0.75,3.7,kW,SWP19; FAR23; HB22 Table 3.4,reported industry
+irrigation_pump,flow_m3_h,2.5,5.4,31,m3/h,SARR21; FAR23,reported industry
+irrigation_pump,area_ha_per_pump,0.4,0.6,1.9,ha,SWP19; FAR23; SARR21,reported industry
+irrigation_pump,water_m3_ha_day,40,50,70,m3/ha/day,"Burney et al. 2010 (Benin, measured 50); range FAO-56",measured SSA
+irrigation_pump,head_m,5,10,30,m,Burney 2010; Diarra 2021; Sakouvogui 2024,measured SSA
+irrigation_pump,wire_to_water,0.25,0.4,0.55,fraction,ASSUMPTION,ASSUMPTION
+irrigation_pump,hours_day,4,6,8,h/day,FAR23 (6 h/day),reported industry
+irrigation_pump,window,,08-12;13-17,,local time,"FAR23 Fig.2, 08:00 to 17:00 with a midday dip",reported industry
+irrigation_pump,duty_cycle,0.8,0.9,1,fraction,ASSUMPTION,ASSUMPTION
+irrigation_pump,days_year,90,150,210,days/yr,ASSUMPTION: dry season and rainy-season gaps,ASSUMPTION
+irrigation_pump,capex_usd,200,700,3500,USD 2019 to 2022,HB22 Table 3.4; SWP19,reported industry
+irrigation_pump,lifetime_years,5,8,15,years,ASSUMPTION,ASSUMPTION
+irrigation_pump,payback_ref_months,3,,6,months,HB22 Table 3.4,reported industry
+irrigation_pump,net_margin_usd_ha_yr,500,2000,20000,USD/ha/yr,high Burney 2010; low and central ASSUMPTION,ASSUMPTION
+irrigation_pump,share_irrigated,0.05,0.1,0.2,share of qualifying cropland,ASSUMPTION,ASSUMPTION
+irrigation_pump,labour_persons,,1,,persons per farm,ASSUMPTION,ASSUMPTION
+irrigation_pump,maturity,,mature,,,PURE26 p.8 and p.25,reported industry
+irrigation_pump,three_phase,,no,,,"yes above 1 to 2 kW, NREL18 Table 5; the central 0.75 kW pump is single-phase",reported industry
+irrigation_pump,maintenance_share_capex,,0.02,,share of capex per year,ASSUMPTION,ASSUMPTION
+irrigation_pump,export_max,,0.5,,share,ASSUMPTION: horticulture,ASSUMPTION
+water_kiosk,rated_kw,0.5,1.5,3,kW,GIS24 (unsourced); ASSUMPTION,ASSUMPTION
+water_kiosk,capacity_m3_day,1,5,20,m3/day,RICH09; ASSUMPTION,ASSUMPTION
+water_kiosk,sec_treatment_kwh_m3,0.15,0.22,0.4,kWh/m3,NREL/E4I 2018 Table 13 p.32 (UF kiosk),reported industry
+water_kiosk,head_m,5,10,30,m,as the irrigation pump,measured SSA
+water_kiosk,wire_to_water,0.25,0.4,0.55,fraction,ASSUMPTION,ASSUMPTION
+water_kiosk,hours_day,3,6,10,h/day,ASSUMPTION,ASSUMPTION
+water_kiosk,window,,08-16,,local time,ASSUMPTION: fill the tank in daylight,ASSUMPTION
+water_kiosk,duty_cycle,0.6,0.8,1,fraction,ASSUMPTION,ASSUMPTION
+water_kiosk,days_year,,365,,days/yr,water every day,ASSUMPTION
+water_kiosk,capex_usd,3000,10000,30000,USD,ASSUMPTION,ASSUMPTION
+water_kiosk,lifetime_years,8,10,15,years,ASSUMPTION,ASSUMPTION
+water_kiosk,payback_ref_months,24,,96,months,ASSUMPTION,ASSUMPTION
+water_kiosk,lpcd,8,15,20,L/person/day,"measured rural use: Mellor 2012 (15.4, Uganda), Kithuki 2021 (13.3, Kitui), Sugita 2006 (7.87, Mbale); the central 15 is also the Sphere Handbook 2018 minimum, water supply standard 2.1 (at least 15 L per person per day for drinking and domestic hygiene)",measured SSA
+water_kiosk,share_buying,0.1,0.2,0.4,share of households,"ASSUMPTION: the share of households that buy their water at a kiosk; no source for rural Mozambique (sourced, or tagged default)",ASSUMPTION
+water_kiosk,price_mzn_20l,0.99,2.48,3.5,MZN (2026-07) per 20 L,"URBAN PROXY for a rural kiosk. Price year 2014: World Bank (2018), Findings of the Mozambique Water Supply, Sanitation, and Hygiene Poverty Diagnostic, p.58 (PDF p.68), citing Jimenez-Redal, Parker and Jeffrey (2014), mostly FIPAG urban standpipe and resale data from peri-urban Maputo: low the regulator's tariff, MZN 22/m3, MZN 0.44 per 20 L; central standpipes, MZN 50 to 60/m3, MZN 1.1 per 20 L; high neighbourhood resale, MZN 75 to 80/m3, MZN 1.55 per 20 L. Carried to 2026-07: MZN 0.44 (2014) x Mozambique CPI 2026-07/2014 2.2566 = MZN 0.99 (2026-07) / 63.24 MZN per USD (2026-07) = USD 0.0157; MZN 1.1 (2014) x Mozambique CPI 2026-07/2014 2.2566 = MZN 2.48 (2026-07) / 63.24 MZN per USD (2026-07) = USD 0.0393; MZN 1.55 (2014) x Mozambique CPI 2026-07/2014 2.2566 = MZN 3.50 (2026-07) / 63.24 MZN per USD (2026-07) = USD 0.0553 (World Bank Global Economic Monitor, CPTOTNSXN and DPANUSSPB, retrieved 29 Sept 2026)",measured SSA
+water_kiosk,price_usd_20l,0.0157,0.0393,0.0553,USD (2026-07) per 20 L,"URBAN PROXY for a rural kiosk. Price year 2014: World Bank (2018), Findings of the Mozambique Water Supply, Sanitation, and Hygiene Poverty Diagnostic, p.58 (PDF p.68), citing Jimenez-Redal, Parker and Jeffrey (2014), mostly FIPAG urban standpipe and resale data from peri-urban Maputo: low the regulator's tariff, MZN 22/m3, MZN 0.44 per 20 L; central standpipes, MZN 50 to 60/m3, MZN 1.1 per 20 L; high neighbourhood resale, MZN 75 to 80/m3, MZN 1.55 per 20 L. Carried to 2026-07: MZN 0.44 (2014) x Mozambique CPI 2026-07/2014 2.2566 = MZN 0.99 (2026-07) / 63.24 MZN per USD (2026-07) = USD 0.0157; MZN 1.1 (2014) x Mozambique CPI 2026-07/2014 2.2566 = MZN 2.48 (2026-07) / 63.24 MZN per USD (2026-07) = USD 0.0393; MZN 1.55 (2014) x Mozambique CPI 2026-07/2014 2.2566 = MZN 3.50 (2026-07) / 63.24 MZN per USD (2026-07) = USD 0.0553 (World Bank Global Economic Monitor, CPTOTNSXN and DPANUSSPB, retrieved 29 Sept 2026)",measured SSA
+water_kiosk,bill_cap_share,,0.03,,share of household spending,UNDP Human Development Report 2006: water should cost no more than 3% of household income; tagged default,ASSUMPTION
+water_kiosk,household_spending_mzn_month,,6320.1,,MZN (2026-07) per household per month,"World Bank PIP, release 20260922_2017_01_02_PROD, Mozambique IOF 2022, consumption: the median person's 1.3501 USD 2017 PPP a day (pip-quantiles@v1, as the wealth step reads it) times PIP's PPP factor 21.988 MZN per dollar and 365.25 / 12 days, in 2017 meticais, times 4.4 persons per household (_common.persons_per_household); the national median household, tagged default until 0b's site median household. Carried to 2026-07: MZN 3975.7 (2017) x Mozambique CPI 2026-07/2017 1.5897 = MZN 6320.10 (2026-07) / 63.24 MZN per USD (2026-07) = USD 99.9345 (World Bank Global Economic Monitor, CPTOTNSXN and DPANUSSPB, retrieved 29 Sept 2026)",measured SSA
+water_kiosk,household_spending_usd_month,,99.9345,,USD (2026-07) per household per month,"World Bank PIP, release 20260922_2017_01_02_PROD, Mozambique IOF 2022, consumption: the median person's 1.3501 USD 2017 PPP a day (pip-quantiles@v1, as the wealth step reads it) times PIP's PPP factor 21.988 MZN per dollar and 365.25 / 12 days, in 2017 meticais, times 4.4 persons per household (_common.persons_per_household); the national median household, tagged default until 0b's site median household. Carried to 2026-07: MZN 3975.7 (2017) x Mozambique CPI 2026-07/2017 1.5897 = MZN 6320.10 (2026-07) / 63.24 MZN per USD (2026-07) = USD 99.9345 (World Bank Global Economic Monitor, CPTOTNSXN and DPANUSSPB, retrieved 29 Sept 2026)",measured SSA
+water_kiosk,labour_persons,1,1,2,persons,ASSUMPTION,ASSUMPTION
+water_kiosk,labour_share_revenue,,0.1,,share of revenue,ASSUMPTION,ASSUMPTION
+water_kiosk,maintenance_share_capex,,0.03,,share of capex per year,ASSUMPTION: membranes 2 to 5 years,ASSUMPTION
+water_kiosk,maturity,,emerging,,,ASSUMPTION,ASSUMPTION
+water_kiosk,three_phase,,no,,,default rule,ASSUMPTION
+water_kiosk,export_max,,0,,share,a local service,ASSUMPTION
+welding,rated_kw,1.04,3.5,7.5,kW,NREL18 Table 4; HB22 Table 3.4; LUK21 Table 1,reported industry
+welding,hours_day,1,3,5,h/day arc-on,ASSUMPTION consistent with PRO13,ASSUMPTION
+welding,window,,08-18,,local time,ASSUMPTION,ASSUMPTION
+welding,duty_cycle,0.2,0.35,0.6,fraction,ASSUMPTION,ASSUMPTION
+welding,capex_usd,200,250,1000,USD 2022,HB22 Table 3.4,reported industry
+welding,lifetime_years,5,7,10,years,ASSUMPTION,ASSUMPTION
+welding,payback_ref_months,6,,12,months,HB22 Table 3.4,reported industry
+welding,labour_persons,1,2,3,persons,PRO13 Benin Table 21,measured SSA
+welding,maturity,,mature,,,PRO13,measured SSA
+welding,three_phase,,yes,,,NREL18 Table 4; single-phase inverters common below 4 kW,reported industry
+welding,kwh_month_observed,,227,,kWh/month,PRO13 Benin Table 20 p.61,measured SSA
+welding,bill_usd_month,,45,,USD/month,"PRO13 Table 20 (20,000 FCFA)",measured SSA
+carpentry,rated_kw,1,2.5,3,kW,NREL18 Tables 4 and 11; HB22 Table 3.4,reported industry
+carpentry,hours_day,4,6,10,h/day,NREL18 Table 11,reported industry
+carpentry,window,,08-17,,local time,ASSUMPTION,ASSUMPTION
+carpentry,duty_cycle,0.3,0.5,1,fraction,ASSUMPTION,ASSUMPTION
+carpentry,capex_usd,500,1500,3500,USD 2018 to 2022,HB22 Table 3.4; NREL18 Table 11,reported industry
+carpentry,lifetime_years,5,7,10,years,ASSUMPTION,ASSUMPTION
+carpentry,payback_ref_months,3,,15,months,HB22 Table 3.4; NREL18 Table 11,reported industry
+carpentry,labour_persons,1,2,3,persons,PRO13 Benin Table 21,measured SSA
+carpentry,maturity,,mature,,,PRO13 Uganda,measured SSA
+carpentry,three_phase,,yes,,,NREL18 Table 4: table saw three-phase,reported industry
+carpentry,kwh_month_observed,15,18,450,kWh/month,"PRO13 Table 20 (15, lighting only); NREL/E4I Table 11 p.30 (18); the high end reads the same table as 15 kWh/day (450 a month)",measured SSA
+carpentry,revenue_usd_month,,245,,USD/month,NREL/E4I 2018 Table 11 p.30,reported industry
+sawmill,rated_kw,1.5,7.5,22,kW,HB22 Table 3.4 (small bench unit); central and high ASSUMPTION,ASSUMPTION
+sawmill,hours_day,3,5,8,h/day,ASSUMPTION consistent with PRO13,ASSUMPTION
+sawmill,window,,08-17,,local time,ASSUMPTION,ASSUMPTION
+sawmill,duty_cycle,0.4,0.6,0.8,fraction,ASSUMPTION,ASSUMPTION
+sawmill,capex_usd,500,5000,15000,USD,HB22 Table 3.4; ASSUMPTION,ASSUMPTION
+sawmill,lifetime_years,10,12,15,years,ASSUMPTION,ASSUMPTION
+sawmill,payback_ref_months,12,,24,months,HB22 Table 3.4,reported industry
+sawmill,labour_persons,2,4,6,persons,ASSUMPTION,ASSUMPTION
+sawmill,maturity,,mature,,,PRO13 Benin,measured SSA
+sawmill,three_phase,,yes,,,default rule,ASSUMPTION
+sawmill,kwh_month_observed,570,855,1140,kWh/month,"PRO13 Benin, two sawmills",measured SSA
+brick_press,rated_kw,,9,,kW,HB22 Table 3.4 (C-brick maker),reported industry
+brick_press,hours_day,4,6,8,h/day,ASSUMPTION,ASSUMPTION
+brick_press,window,,08-16,,local time,ASSUMPTION,ASSUMPTION
+brick_press,duty_cycle,0.5,0.7,0.9,fraction,ASSUMPTION,ASSUMPTION
+brick_press,capex_usd,2000,3500,5000,USD 2022,HB22 Table 3.4,reported industry
+brick_press,lifetime_years,8,10,12,years,ASSUMPTION,ASSUMPTION
+brick_press,payback_ref_months,3,,6,months,HB22 Table 3.4,reported industry
+brick_press,labour_persons,3,4,6,persons,ASSUMPTION,ASSUMPTION
+brick_press,maturity,,emerging,,,ASSUMPTION,ASSUMPTION
+brick_press,three_phase,,yes,,,default rule,reported industry
+soap_making,rated_kw,0.5,1,3,kW,ASSUMPTION: no source found,ASSUMPTION
+soap_making,hours_day,2,4,6,h/day,ASSUMPTION,ASSUMPTION
+soap_making,window,,08-16,,local time,ASSUMPTION,ASSUMPTION
+soap_making,duty_cycle,0.5,0.7,0.9,fraction,ASSUMPTION,ASSUMPTION
+soap_making,capex_usd,300,1000,3000,USD,ASSUMPTION,ASSUMPTION
+soap_making,lifetime_years,5,7,10,years,ASSUMPTION,ASSUMPTION
+soap_making,payback_ref_months,3,,12,months,ASSUMPTION,ASSUMPTION
+soap_making,labour_persons,2,3,5,persons,ASSUMPTION,ASSUMPTION
+soap_making,maturity,,nascent,,,ASSUMPTION,ASSUMPTION
+soap_making,three_phase,,no,,,default rule,ASSUMPTION
+bakery,rated_kw,1,3,5,kW,NREL18 Table 3; HB22 Table 3.4; GIS24,reported industry
+bakery,hours_day,3,5,8,h/day,GIS24; ASSUMPTION,ASSUMPTION
+bakery,window,,04-10,,local time,ASSUMPTION: bread baked before morning sales; GIS24's 00:00 to 08:00 replaced,ASSUMPTION
+bakery,duty_cycle,0.5,0.6,0.8,fraction,ASSUMPTION,ASSUMPTION
+bakery,capex_usd,1000,3500,6500,USD 2022,HB22 Table 3.4 (biscuit maker); low ASSUMPTION,reported industry
+bakery,lifetime_years,8,10,12,years,ASSUMPTION,ASSUMPTION
+bakery,payback_ref_months,6,,12,months,HB22 Table 3.4 (biscuit maker),reported industry
+bakery,labour_persons,2,3,5,persons,ASSUMPTION,ASSUMPTION
+bakery,maturity,,emerging,,,ASSUMPTION,ASSUMPTION
+bakery,three_phase,,yes,,,NREL18 Table 3: above about 3 kW,reported industry
+barber,rated_kw,0.06,0.15,0.3,kW,"2 clippers at 11 W (LUK21 Table 1), 2 LED lights, TV or radio, phone charging: the set is ASSUMPTION",ASSUMPTION
+barber,hours_day,6,9,12,h/day,ASSUMPTION,ASSUMPTION
+barber,window,,10-21,,local time,ASSUMPTION; PRO13 (service firms work after sunset),ASSUMPTION
+barber,duty_cycle,0.3,0.5,0.7,fraction,ASSUMPTION,ASSUMPTION
+barber,capex_usd,15,30,100,USD 2022,HB22 Table 3.4 (clipper),reported industry
+barber,lifetime_years,1,2,3,years,ASSUMPTION,ASSUMPTION
+barber,payback_ref_months,1,,3,months,HB22 Table 3.4,reported industry
+barber,labour_persons,1,1,2,persons,ASSUMPTION,ASSUMPTION
+barber,maturity,,mature,,,PURE26 p.26,reported industry
+barber,three_phase,,no,,,NREL18 Table 3,reported industry
+hair_salon,rated_kw,0.5,1.5,2.5,kW per dryer,NREL18 Table 3; HB22 Table 3.4,reported industry
+hair_salon,hours_day,1,2,4,h/day dryer on,ASSUMPTION,ASSUMPTION
+hair_salon,window,,09-20,,local time,ASSUMPTION,ASSUMPTION
+hair_salon,duty_cycle,0.3,0.5,0.8,fraction,ASSUMPTION,ASSUMPTION
+hair_salon,capex_usd,40,50,60,USD 2022 per dryer,HB22 Table 3.4,reported industry
+hair_salon,lifetime_years,1,2,4,years,ASSUMPTION,ASSUMPTION
+hair_salon,payback_ref_months,1,,3,months,HB22 Table 3.4,reported industry
+hair_salon,labour_persons,1,2,3,persons,ASSUMPTION,ASSUMPTION
+hair_salon,maturity,,mature,,,ASSUMPTION,ASSUMPTION
+hair_salon,three_phase,,no,,,"NREL18 Table 3 lists the blow dryer three-phase, a flag only",reported industry
+hair_salon,kwh_month_observed,,30,,kWh/month,PRO13 Benin Table 20 (hairdresser),measured SSA
+hair_salon,bill_usd_month,,6,,USD/month,PRO13 Table 20,measured SSA
+tailoring,rated_kw,0.1,0.2,0.6,kW,HB22 Table 3.4; NREL18 Table 4; iron 1.1 kW companion (LUK21),reported industry
+tailoring,hours_day,3,6,9,h/day,ASSUMPTION,ASSUMPTION
+tailoring,window,,08-19,,local time,ASSUMPTION,ASSUMPTION
+tailoring,duty_cycle,0.2,0.4,0.6,fraction,ASSUMPTION,ASSUMPTION
+tailoring,capex_usd,30,65,100,USD 2022,HB22 Table 3.4,reported industry
+tailoring,lifetime_years,5,8,10,years,ASSUMPTION,ASSUMPTION
+tailoring,payback_ref_months,3,,6,months,HB22 Table 3.4,reported industry
+tailoring,labour_persons,1,1,3,persons,ASSUMPTION,ASSUMPTION
+tailoring,maturity,,mature,,,PRO13 Benin,measured SSA
+tailoring,three_phase,,no,,,NREL18 Table 4,reported industry
+tailoring,kwh_month_observed,,26,,kWh/month,PRO13 Benin Table 20,measured SSA
+tailoring,bill_usd_month,,5,,USD/month,PRO13 Table 20,measured SSA
+phone_charging,rated_kw,0.0375,0.1125,0.3,kW,"5 to 10 W per charger (HB22 Table 3.4) times 5, 15 or 30 ports (ASSUMPTION)",reported industry
+phone_charging,hours_day,6,10,14,h/day,ASSUMPTION,ASSUMPTION
+phone_charging,window,,07-21,,local time,ASSUMPTION,ASSUMPTION
+phone_charging,duty_cycle,0.3,0.5,0.7,fraction of ports in use,ASSUMPTION,ASSUMPTION
+phone_charging,capex_usd,10,150,300,USD 2022,HB22 Table 3.4; ASSUMPTION,reported industry
+phone_charging,lifetime_years,2,3,5,years,ASSUMPTION,ASSUMPTION
+phone_charging,payback_ref_months,1,,3,months,HB22 Table 3.4,reported industry
+phone_charging,labour_persons,,1,,"persons, often a side activity",ASSUMPTION,ASSUMPTION
+phone_charging,maturity,,mature,,,PURE26 p.25,reported industry
+phone_charging,three_phase,,no,,,default rule,ASSUMPTION
+mobile_money,rated_kw,0.02,0.04,0.1,kW,ASSUMPTION,ASSUMPTION
+mobile_money,window,,07-20,,local time,ASSUMPTION,ASSUMPTION
+mobile_money,capex_usd,20,100,800,USD,ASSUMPTION,ASSUMPTION
+mobile_money,lifetime_years,2,3,5,years,ASSUMPTION,ASSUMPTION
+mobile_money,payback_ref_months,1,,6,months,ASSUMPTION,ASSUMPTION
+mobile_money,labour_persons,,1,,"persons, often inside a shop",ASSUMPTION,ASSUMPTION
+mobile_money,maturity,,mature,,,ASSUMPTION,ASSUMPTION
+mobile_money,three_phase,,no,,,default rule,ASSUMPTION
+mobile_money,daily_kwh,0.1,0.3,0.6,kWh/day,ASSUMPTION,ASSUMPTION
+bar_restaurant,rated_kw,0.3,0.6,2.5,kW peak,"derived from the appliance set, HB22 Table 3.4; NREL18 Table 3",reported industry
+bar_restaurant,window,,00-24;17-23,,local time,"fridge 24 h; lights and TV 17:00 to 23:00, ASSUMPTION",ASSUMPTION
+bar_restaurant,capex_usd,300,700,1500,USD,HB22 Table 3.4,reported industry
+bar_restaurant,lifetime_years,5,7,10,years,ASSUMPTION,ASSUMPTION
+bar_restaurant,payback_ref_months,1,,12,months,HB22 Table 3.4 (fridge 1 to 3; fryer 6 to 12),reported industry
+bar_restaurant,labour_persons,1,2,4,persons,ASSUMPTION,ASSUMPTION
+bar_restaurant,maturity,,mature,,,PRO13,measured SSA
+bar_restaurant,three_phase,,no,,,NREL18 Table 3,reported industry
+bar_restaurant,kwh_month_observed,,219,,kWh/month,PRO13 Benin Table 20; above the assumed 1.5 to 6 kWh/day,measured SSA
+bar_restaurant,daily_kwh,1.5,3,6,kWh/day,ASSUMPTION: fridge 1 to 2.5 kWh plus 4 to 6 h TV and lights,ASSUMPTION
+bar_restaurant,bill_usd_month,,43,,USD/month,PRO13 Table 20,measured SSA
+shop,rated_kw,0.05,0.15,0.3,kW peak,derived,ASSUMPTION
+shop,window,,00-24;07-21;18-21,,local time,"fridge 24 h, open 07:00 to 21:00, lights 18:00 to 21:00, ASSUMPTION",ASSUMPTION
+shop,capex_usd,50,250,500,USD,HB22 Table 3.4 (fridge); ASSUMPTION lights,reported industry
+shop,lifetime_years,5,7,10,years,ASSUMPTION,ASSUMPTION
+shop,payback_ref_months,1,,6,months,HB22 Table 3.4,reported industry
+shop,labour_persons,1,1,2,persons,ASSUMPTION,ASSUMPTION
+shop,maturity,,mature,,,PRO13 Uganda,measured SSA
+shop,three_phase,,no,,,default rule,ASSUMPTION
+shop,daily_kwh,0.2,1.2,3,kWh/day,ASSUMPTION: lights only to lights plus fridge; GIS24's 3 kW for 8 h is not credible for a village shop,ASSUMPTION
+agro_input_shop,rated_kw,0.05,0.15,0.3,kW peak,ASSUMPTION: as a shop (no source found),ASSUMPTION
+agro_input_shop,window,,07-18,,local time,ASSUMPTION: daytime trade,ASSUMPTION
+agro_input_shop,capex_usd,50,250,500,USD,ASSUMPTION: as a shop,ASSUMPTION
+agro_input_shop,lifetime_years,5,7,10,years,ASSUMPTION,ASSUMPTION
+agro_input_shop,payback_ref_months,1,,6,months,ASSUMPTION: as a shop,ASSUMPTION
+agro_input_shop,labour_persons,1,1,2,persons,ASSUMPTION,ASSUMPTION
+agro_input_shop,maturity,,mature,,,ASSUMPTION,ASSUMPTION
+agro_input_shop,three_phase,,no,,,default rule,ASSUMPTION
+agro_input_shop,daily_kwh,0.1,0.5,1.5,kWh/day,"ASSUMPTION: lights, a phone and sometimes a fridge",ASSUMPTION
+cinema_tv,rated_kw,0.1,0.3,0.7,kW peak,derived from HB22 Table 3.4,reported industry
+cinema_tv,hours_day,3,5,8,h/day,ASSUMPTION,ASSUMPTION
+cinema_tv,window,,18-23,,local time,ASSUMPTION,ASSUMPTION
+cinema_tv,duty_cycle,0.7,0.8,1,fraction,ASSUMPTION,ASSUMPTION
+cinema_tv,capex_usd,120,300,400,USD 2022,HB22 Table 3.4,reported industry
+cinema_tv,lifetime_years,3,5,7,years,ASSUMPTION,ASSUMPTION
+cinema_tv,payback_ref_months,1,,3,months,HB22 Table 3.4 (TV),reported industry
+cinema_tv,labour_persons,,1,,persons,ASSUMPTION,ASSUMPTION
+cinema_tv,maturity,,mature,,,PURE26 p.25,reported industry
+cinema_tv,three_phase,,no,,,default rule,ASSUMPTION
+guest_house,rated_kw,0.5,1,2,kW peak,"ASSUMPTION: lights, fridge, fans and TV for about ten rooms; no source found",ASSUMPTION
+guest_house,window,,00-24;18-23;05-08,,local time,"ASSUMPTION: fridge 24 h, evening and early-morning use",ASSUMPTION
+guest_house,capex_usd,500,1500,3000,USD,ASSUMPTION,ASSUMPTION
+guest_house,lifetime_years,5,8,10,years,ASSUMPTION,ASSUMPTION
+guest_house,payback_ref_months,6,,24,months,ASSUMPTION,ASSUMPTION
+guest_house,labour_persons,1,2,4,persons,ASSUMPTION,ASSUMPTION
+guest_house,maturity,,mature,,,ASSUMPTION,ASSUMPTION
+guest_house,three_phase,,no,,,default rule,ASSUMPTION
+guest_house,daily_kwh,2,4,8,kWh/day,ASSUMPTION,ASSUMPTION
+tailoring,units_per_1000_households,6,12,24,"units per 1,000 households","PRODUSE 2013 Benin village counts per 1,000 households: 12 tailors, 10 carpenters, 8 hairdressers, 2 bars; the band halves and doubles it, ASSUMPTION",measured SSA
+carpentry,units_per_1000_households,5,10,20,"units per 1,000 households","PRODUSE 2013 Benin village counts per 1,000 households: 12 tailors, 10 carpenters, 8 hairdressers, 2 bars; the band halves and doubles it, ASSUMPTION",measured SSA
+hair_salon,units_per_1000_households,4,8,16,"units per 1,000 households","PRODUSE 2013 Benin village counts per 1,000 households: 12 tailors, 10 carpenters, 8 hairdressers, 2 bars; hairdressers, shared with the barber; band ASSUMPTION",measured SSA
+barber,units_per_1000_households,4,8,16,"units per 1,000 households","PRODUSE 2013 Benin village counts per 1,000 households: 12 tailors, 10 carpenters, 8 hairdressers, 2 bars; hairdressers, shared with the salon; band ASSUMPTION",measured SSA
+bar_restaurant,units_per_1000_households,1,2,4,"units per 1,000 households","PRODUSE 2013 Benin village counts per 1,000 households: 12 tailors, 10 carpenters, 8 hairdressers, 2 bars; the band halves and doubles it, ASSUMPTION",measured SSA
+shop,units_per_1000_households,25,75,175,"units per 1,000 households","derived: AMDA 2024 p.61: 5 / 15 / 35 commercial users per 100 households, times half of them reselling goods (PRODUSE 2013 Uganda: more than half of firms resell goods)",measured SSA
+phone_charging,units_per_1000_households,5,15,35,"units per 1,000 households","derived: AMDA 2024 p.61: 5 / 15 / 35 commercial users per 100 households, times block 4's placeholder share of phone charging, 10%; ASSUMPTION",ASSUMPTION
+welding,units_per_1000_households,1,2,5,"units per 1,000 households","ASSUMPTION: one per 500 households, the PRODUSE Benin bar count; no count found for this type",ASSUMPTION
+cinema_tv,units_per_1000_households,1,2,5,"units per 1,000 households","ASSUMPTION: one per 500 households, the PRODUSE Benin bar count; no count found for this type",ASSUMPTION
+chest_freezer,units_per_1000_households,1,2,5,"units per 1,000 households","ASSUMPTION: one per 500 households, the PRODUSE Benin bar count; no count found for this type",ASSUMPTION
+egg_incubator,units_per_1000_households,1,2,5,"units per 1,000 households","ASSUMPTION: one per 500 households, the PRODUSE Benin bar count; no count found for this type",ASSUMPTION
+poultry_brooder,units_per_1000_households,1,2,5,"units per 1,000 households","ASSUMPTION: one per 500 households, the PRODUSE Benin bar count; no count found for this type",ASSUMPTION
+brick_press,units_per_1000_households,1,2,5,"units per 1,000 households","ASSUMPTION: one per 500 households, the PRODUSE Benin bar count; no count found for this type",ASSUMPTION
+soap_making,units_per_1000_households,1,2,5,"units per 1,000 households","ASSUMPTION: one per 500 households, the PRODUSE Benin bar count; no count found for this type",ASSUMPTION
+bakery,units_per_1000_households,1,2,5,"units per 1,000 households","ASSUMPTION: one per 500 households, the PRODUSE Benin bar count; no count found for this type",ASSUMPTION
+agro_input_shop,units_per_1000_households,1,2,5,"units per 1,000 households","ASSUMPTION: one per 500 households, the PRODUSE Benin bar count; no count found for this type",ASSUMPTION
+mobile_money,units_per_1000_households,1,2,5,"units per 1,000 households","ASSUMPTION: one per 500 households, the PRODUSE Benin bar count; no count found for this type",ASSUMPTION
+school_ict,rated_kw,0.3,1,3,kW peak,derived: 15 to 150 W per computer (HB22 Table 3.4; NREL18 Table 3; LUK21),ASSUMPTION
+school_ict,hours_day,2,3.5,6,h/day,GIS24; ASSUMPTION,ASSUMPTION
+school_ict,window,,08-16,,local time,"ASSUMPTION, weekdays",ASSUMPTION
+school_ict,duty_cycle,0.5,0.7,0.9,fraction,ASSUMPTION,ASSUMPTION
+school_ict,days_year,180,200,220,days/yr,ASSUMPTION: school terms,ASSUMPTION
+school_ict,capex_usd,250,500,800,"USD per computer, 2022",HB22 Table 3.4,reported industry
+school_ict,lifetime_years,3,5,7,years,ASSUMPTION,ASSUMPTION
+school_ict,labour_persons,,1,,teacher,ASSUMPTION,ASSUMPTION
+school_ict,maturity,,mature,,,ASSUMPTION,ASSUMPTION
+school_ict,three_phase,,no,,,default rule,ASSUMPTION
+school_ict,density_per_1000_people,,0.4,,"schools per 1,000 people","FAR23 Table 4 (Kafita, Zambia)",measured SSA
+vaccine_fridge,rated_kw,0.05,0.1,0.15,kW,ASSUMPTION; GIS24 150 W,ASSUMPTION
+vaccine_fridge,daily_kwh,,0.51,,kWh/24 h at +43 C,WHO-PQS E003/058 (Dulas VC110SDD),reported industry
+vaccine_fridge,window,,00-24,,local time,WHO-PQS,reported industry
+vaccine_fridge,duty_cycle,0.15,0.3,0.5,fraction,ASSUMPTION,ASSUMPTION
+vaccine_fridge,capex_usd,1870,3500,5704,USD 2026 LTA,UNI26 (solar direct drive),reported industry
+vaccine_fridge,lifetime_years,8,10,12,years,ASSUMPTION,ASSUMPTION
+vaccine_fridge,maturity,,mature,,,UNI19,reported industry
+vaccine_fridge,three_phase,,no,,,default rule,ASSUMPTION
+vaccine_fridge,density_per_1000_people,0.23,0.3,0.4,"clinics per 1,000 people",FAR23 Table 4,measured SSA
+street_lighting,rated_kw,0.02,0.04,0.15,kW per lamp,GIS24 (unsourced); ASSUMPTION,ASSUMPTION
+street_lighting,hours_day,,11,,h/day,"GIS24 windows, dusk to dawn",ASSUMPTION
+street_lighting,window,,18-24;00-06,,local time,GIS24 (18:30 to 05:36),ASSUMPTION
+street_lighting,duty_cycle,,1,,fraction,GIS24,ASSUMPTION
+street_lighting,capex_usd,150,300,600,USD per lamp and bracket,ASSUMPTION,ASSUMPTION
+street_lighting,lifetime_years,8,10,15,years,ASSUMPTION,ASSUMPTION
+street_lighting,maturity,,mature,,,ASSUMPTION,ASSUMPTION
+street_lighting,three_phase,,no,,,ASSUMPTION,ASSUMPTION
+street_lighting,density_per_1000_people,,3.7,,"lamps per 1,000 people",FAR23 Table 4,reported industry
+telecom_tower,rated_kw,1,1.5,3,kW continuous,GSMA14 (1 kW DC example); central and high ASSUMPTION,reported industry
+telecom_tower,window,,00-24,,local time,GSMA14,reported industry
+telecom_tower,duty_cycle,0.8,0.9,1,fraction,ASSUMPTION,ASSUMPTION
+telecom_tower,diesel_l_year,6700,,13000,litres/yr,GSMA14 Executive Summary,reported industry
+telecom_tower,energy_opex_usd_year,,21000,,USD/yr,GSMA14 Executive Summary,reported industry
+telecom_tower,maturity,,mature,,,GSMA14,reported industry
+telecom_tower,three_phase,,no,,,ASSUMPTION: 48 V DC rectifier,ASSUMPTION
+telecom_tower,contract,,energy PPA per kWh,,,GSMA14,reported industry
+mine_anchor,rated_kw,,,,kW,user pin only: the user gives the load,ASSUMPTION
+mine_anchor,window,,00-24,,local time,ASSUMPTION until the user gives the hours,ASSUMPTION
+mine_anchor,maturity,,mature,,,ASSUMPTION,ASSUMPTION
+mine_anchor,three_phase,,yes,,,ASSUMPTION,ASSUMPTION
+mine_anchor,contract,,anchor contract,,,to settle with the user,ASSUMPTION
+hammer_mill,payment_models,,PAYGo; MFI,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+cassava_grater,payment_models,,PAYGo; MFI,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+rice_huller,payment_models,,PAYGo; MFI,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+oil_expeller,payment_models,,PAYGo; MFI,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+grain_dryer,payment_models,,PAYGo; MFI,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+thresher_sheller,payment_models,,PAYGo; MFI,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+feed_mill,payment_models,,MFI; operator-owned,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+cold_room,payment_models,,MFI; operator-owned,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+ice_maker,payment_models,,MFI; operator-owned,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+chest_freezer,payment_models,,cash; PAYGo,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+fish_dryer,payment_models,,PAYGo; MFI,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+milk_chiller,payment_models,,MFI; operator-owned,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+egg_incubator,payment_models,,cash; PAYGo,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+poultry_brooder,payment_models,,cash; PAYGo,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+irrigation_pump,payment_models,,PAYGo; MFI,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+water_kiosk,payment_models,,MFI; operator-owned,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+welding,payment_models,,cash; PAYGo,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+carpentry,payment_models,,PAYGo; MFI,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+sawmill,payment_models,,PAYGo; MFI,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+brick_press,payment_models,,PAYGo; MFI,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+soap_making,payment_models,,PAYGo; MFI,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+bakery,payment_models,,PAYGo; MFI,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+barber,payment_models,,cash; PAYGo,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+hair_salon,payment_models,,cash; PAYGo,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+tailoring,payment_models,,cash; PAYGo,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+phone_charging,payment_models,,cash; PAYGo,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+mobile_money,payment_models,,cash; PAYGo,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+bar_restaurant,payment_models,,PAYGo; MFI,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+shop,payment_models,,cash; PAYGo,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+agro_input_shop,payment_models,,cash; PAYGo,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+cinema_tv,payment_models,,PAYGo; MFI,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+guest_house,payment_models,,PAYGo; MFI,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+school_ict,payment_models,,public budget,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+vaccine_fridge,payment_models,,public budget,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+street_lighting,payment_models,,public budget,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+telecom_tower,payment_models,,contract or PPA,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+mine_anchor,payment_models,,contract or PPA,,,"ASSUMPTION: a rule on the central capex (under USD 300 cash or PAYGo, to USD 5,000 PAYGo or MFI, above MFI or operator-owned); PURE Kenya 2026 not readable here",ASSUMPTION
+_fish,people_per_vessel,20,42,100,people per boat,"Medard et al. (Ihale, Lake Victoria, Tanzania): about 120 boats and 5,000 people, 42 people a boat, one landing community, measured SSA; the band ASSUMPTION. For scale: Mozambique's 2022 artisanal census counts nearly 400,000 people in artisanal fishing and 42,723 vessels, 9.4 fishers a vessel",measured SSA
+_fish,vessels_per_centre,10,27,60,vessels,"derived: 42,723 vessels over 1,600 fishing centres, 2022 artisanal census (MIMAIP, IDEPA, INE)",reported industry
+_fish,catch_t_per_vessel,5,9.6,15,t/vessel/yr,"derived: about 411,000 t artisanal (2021) over 42,723 vessels",reported industry
+_fish,share_fresh,0.3,0.5,0.7,share of catch,ASSUMPTION: the rest dried or smoked,ASSUMPTION
+_fish,share_iced_potential,0.2,0.5,0.8,share of fresh landings,ASSUMPTION; 5% today (Mungai 2014),ASSUMPTION
+_fish,share_stored,0.1,0.3,0.5,share of fresh landings,ASSUMPTION,ASSUMPTION
+_fish,post_harvest_loss,0.1,0.25,0.59,share,LVFO FMP III; Mungai 2014; Ibengwe 2012,measured SSA
+_fish,share_dried,0.1,0.3,0.5,share of catch,ASSUMPTION,ASSUMPTION
+_fallback,yield_t_ha_maize,,0.9,,t/ha,ASSUMPTION (prototype s1); backup crop model only,ASSUMPTION
+_fallback,yield_t_ha_cassava,,9,,t/ha,"ASSUMPTION (prototype s1, fresh roots); backup crop model only",ASSUMPTION
+_fallback,yield_t_ha_groundnut,,0.6,,t/ha,ASSUMPTION (prototype s1); backup crop model only,ASSUMPTION
+_fallback,yield_t_ha_cowpea,,0.5,,t/ha,ASSUMPTION (prototype s1); backup crop model only,ASSUMPTION
+_fallback,yield_t_ha_sesame,,0.5,,t/ha,ASSUMPTION (prototype s1); backup crop model only,ASSUMPTION
+_fallback,yield_t_ha_rice,,1,,t/ha,ASSUMPTION (no source); backup crop model only,ASSUMPTION
+_fallback,yield_t_ha_sorghum,,0.7,,t/ha,ASSUMPTION (no source); backup crop model only,ASSUMPTION
+_fallback,yield_t_ha_millet,,0.6,,t/ha,ASSUMPTION (no source); backup crop model only,ASSUMPTION
+_fallback,yield_t_ha_sunflower,,0.7,,t/ha,ASSUMPTION (no source); backup crop model only,ASSUMPTION
+_fallback,yield_t_ha_soybean,,0.8,,t/ha,ASSUMPTION (no source); backup crop model only,ASSUMPTION
+_fallback,cassava_dry_share,,0.35,,dry mass per fresh,ASSUMPTION (prototype s1),ASSUMPTION
+_common,export_half_life_h,1,2,4,"hours to a town of 50,000 or more",ASSUMPTION anchored on Dorosh 2012,ASSUMPTION
+_common,export_min,,0,,share,ASSUMPTION: s_min of the export split,ASSUMPTION
+_common,labour_usd_day,,3,,USD/day,ASSUMPTION: a rural wage where the labour share does not apply,ASSUMPTION
+_common,generator_spend_usd_month,45,75,100,USD/month,"PRODUSE Table 56 p.101 (USD 46 diesel, 75 all energy, Uganda 2008); Babatunde 2020 (USD 100, Nigeria)",measured SSA
+_common,persons_per_household,4,4.4,5,persons,"the prototype's WorldPop divisor (pu-scoring-prototype s1), ASSUMPTION until block 2's own figure is read",ASSUMPTION
+_common,hydraulic_kwh_m3_m,,0.002725,,kWh/(m3 m),"physics, rho g H / 3.6e6",reported industry

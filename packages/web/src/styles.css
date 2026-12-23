@@ -1,0 +1,4798 @@
+/* GISEle-L web app, design v2. Okabe-Ito on a warm paper ground, Source Serif 4 for titles and
+   headline numbers, Source Sans 3 for text, Source Code Pro for figures that line up. */
+
+:root {
+  --oi-orange: #e69f00;
+  --oi-blue: #0072b2;
+  --oi-green: #009e73;
+  --oi-purple: #cc79a7;
+  --oi-vermillion: #d55e00;
+  --oi-sky: #56b4e9;
+  --oi-yellow: #f0e442;
+  --oi-grey: #999999;
+  --bg: #f7f2ea;
+  --panel: #fffdf9;
+  --ink: #2a2420;
+  --ink-2: #5a4f46;
+  /* darker than before for WCAG 1.4.3 (UX review, change 6): 5.73:1 on --panel */
+  --ink-3: #6f6359;
+  --line: #e6dccd;
+  --accent: #e69f00;
+  /* 5.99:1 on --accent-soft */
+  --accent-ink: #7a5000;
+  --accent-soft: #fbebc8;
+  --map: #efe7da;
+  /* provenance tags; U is the user's own, in the ink so it never reads as a source */
+  --measured: var(--oi-green);
+  --proxy: var(--oi-blue);
+  --default: var(--oi-purple);
+  --user: #5a4f46;
+  --reference: var(--oi-orange);
+  --notyet: #b3a797;
+  /* map classes */
+  --res: #cdb08a;
+  --com: var(--oi-blue);
+  --pub: var(--oi-purple);
+  --anc: #bdb2a5;
+  --lit: var(--oi-orange);
+  --good: var(--oi-green);
+  --warn: var(--oi-vermillion);
+  --bad: var(--oi-vermillion);
+  /* the good and warning colours as text, dark enough to read at 4.5:1 */
+  --good-ink: #00704f;
+  --warn-ink: #a64500;
+  --radius: 10px;
+  --display: "Source Serif 4", Georgia, serif;
+  --body: "Source Sans 3", system-ui, sans-serif;
+  --mono: "Source Code Pro", ui-monospace, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #1b1815;
+    --panel: #24201c;
+    --ink: #efe7dc;
+    --ink-2: #c9bcad;
+    --ink-3: #978a7c;
+    --line: #3a332c;
+    --accent: #f0b03a;
+    --accent-ink: #f0b03a;
+    --accent-soft: #3b2e16;
+    --map: #2a251f;
+    --measured: #2dbe93;
+    --proxy: #4aa3e0;
+    --default: #dd95be;
+    --user: #c9bcad;
+    --reference: #e69f00;
+    --notyet: #6f655a;
+    --res: #8c7456;
+    --com: #4aa3e0;
+    --pub: #dd95be;
+    --anc: #5e554b;
+    --lit: #f0b03a;
+    --good: #2dbe93;
+    --warn: #ee7a33;
+    --bad: #ee7a33;
+    --good-ink: #2dbe93;
+    --warn-ink: #ee7a33;
+    --planned: #8d9cc0;
+    --planned-bg: #262a33;
+    --planned-ink: #b9c4de;
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #1b1815;
+  --panel: #24201c;
+  --ink: #efe7dc;
+  --ink-2: #c9bcad;
+  --ink-3: #978a7c;
+  --line: #3a332c;
+  --accent: #f0b03a;
+  --accent-ink: #f0b03a;
+  --accent-soft: #3b2e16;
+  --map: #2a251f;
+  --measured: #2dbe93;
+  --proxy: #4aa3e0;
+  --default: #dd95be;
+  --user: #c9bcad;
+  --reference: #e69f00;
+  --notyet: #6f655a;
+  --res: #8c7456;
+  --com: #4aa3e0;
+  --pub: #dd95be;
+  --anc: #5e554b;
+  --lit: #f0b03a;
+  --good: #2dbe93;
+  --warn: #ee7a33;
+  --bad: #ee7a33;
+  --good-ink: #2dbe93;
+  --warn-ink: #ee7a33;
+  --planned: #8d9cc0;
+  --planned-bg: #262a33;
+  --planned-ink: #b9c4de;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 14.5px;
+  line-height: 1.45;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--display);
+  margin: 0;
+  text-wrap: balance;
+}
+
+a {
+  color: var(--accent-ink);
+}
+
+.num,
+.mono {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+button:disabled {
+  cursor: not-allowed;
+  color: var(--ink-3);
+  opacity: 0.7;
+}
+
+button:focus-visible,
+[tabindex]:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+button.primary {
+  background: var(--accent);
+  color: #2a2420;
+  border-color: var(--accent);
+  font-weight: 600;
+}
+
+button.on,
+button.active {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+/* "What's next" in a page's header: small, beside the title */
+button.whatsnext {
+  font-size: 12px;
+  padding: 2px 8px;
+  align-self: center;
+}
+
+button.link {
+  border: 0;
+  padding: 0;
+  color: var(--accent-ink);
+  font-weight: 600;
+  font-size: 12px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="search"],
+select,
+textarea {
+  font-family: var(--mono);
+  padding: 4px 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--ink);
+  min-width: 0;
+}
+
+input[type="search"],
+textarea {
+  font-family: var(--body);
+}
+
+.serve-everyone-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 12px;
+}
+
+.serve-everyone-fields > label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.serve-everyone-fields select,
+.serve-everyone-fields input {
+  width: 100%;
+}
+
+.serve-everyone.compact > .note {
+  margin: 0 0 4px;
+}
+
+.serve-everyone.compact .serve-everyone-fields > label {
+  flex-direction: row;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.serve-everyone.compact .serve-everyone-fields :is(select, input) {
+  flex: 1;
+}
+
+/* ------------------------------------------------------------------ the frame */
+
+.app {
+  max-width: 1500px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  gap: 12px;
+  min-height: 100vh;
+  padding: 12px 16px;
+}
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+}
+
+.brand {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 19px;
+}
+
+.brand small {
+  font-family: var(--body);
+  font-weight: 400;
+  color: var(--ink-3);
+  margin-left: 8px;
+  font-size: 13px;
+}
+
+.seg {
+  display: flex;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.seg button {
+  border: 0;
+  border-radius: 0;
+  padding: 5px 10px;
+}
+
+.seg button.on {
+  background: var(--accent);
+  color: #2a2420;
+  font-weight: 600;
+}
+
+/* the twelve months of MicroGridsPy's typical days: compact, wrapping on a narrow panel */
+.seg.months {
+  flex-wrap: wrap;
+  width: fit-content;
+  max-width: 100%;
+}
+
+.seg.months button {
+  padding: 3px 7px;
+}
+
+/* a row of choices that wraps on a narrow panel rather than clip its last button (Find
+   sites' presets at a phone's width) */
+.seg.wraps {
+  flex-wrap: wrap;
+  width: fit-content;
+  max-width: 100%;
+}
+
+/* a checkbox and its words on one line: a long label wraps beside the box, not below it */
+.row.filter-label {
+  flex-wrap: nowrap;
+  align-items: flex-start;
+}
+
+.row.filter-label > input {
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+/* Policy and regulation's sourced lists: a heading, its sentence, then its sources */
+.policy-references section + section {
+  margin-top: 10px;
+}
+
+.policy-references h4 {
+  margin: 0 0 4px;
+}
+
+.policy-references ul {
+  margin: 4px 0 0;
+  padding-left: 18px;
+}
+
+.policy-references li + li {
+  margin-top: 3px;
+}
+
+/* Land cover's every distance in one view: a row a place, its label then a thin stacked bar for
+   each year */
+.land-places {
+  display: grid;
+  gap: 6px;
+}
+
+.land-place {
+  display: grid;
+  grid-template-columns: 9.5em 1fr;
+  column-gap: 8px;
+  align-items: center;
+}
+
+.land-place-label {
+  grid-row: span 2;
+}
+
+.land-place-bar {
+  display: grid;
+  grid-template-columns: 3em 1fr;
+  gap: 6px;
+  align-items: center;
+}
+
+.land-place-bar .stack {
+  height: 10px;
+}
+
+/* a chart's choice of year: as wide as its buttons */
+.seg.years {
+  width: fit-content;
+}
+
+/* a long tab's parts, one at a time: pills that wrap on a narrow panel, the chosen one filled */
+.seg.parts {
+  flex-wrap: wrap;
+  gap: 4px;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+}
+.seg.parts button {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 3px 11px;
+  font-size: 13px;
+}
+
+/* the sub-pages of a page (page 7: the preview LP and MicroGridsPy) */
+.seg.subtabs {
+  display: inline-flex;
+  margin: 4px 0 10px;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.legend {
+  display: flex;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--ink-2);
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.legend > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* a figure's tag: one letter in a 16 px circle (TagChip). It grows into a pill with its content
+   rather than spill over what stands beside it, and in a table it keeps a gap after the figure's
+   unit */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 2px;
+  box-sizing: border-box;
+  border-radius: 8px;
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 600;
+  font-style: normal;
+  color: #fff;
+  vertical-align: middle;
+  flex: none;
+  cursor: help;
+}
+
+.tag.measured {
+  background: var(--measured);
+}
+
+.tag.proxy {
+  background: var(--proxy);
+}
+
+.tag.default {
+  background: var(--default);
+}
+
+.tag.user {
+  background: var(--user);
+  color: var(--panel);
+}
+
+.tag.reference {
+  background: var(--reference);
+}
+
+/* the relative wealth index's licence mark beside a figure's tag: a pill, not a dot */
+.tag.nc {
+  box-sizing: content-box;
+  width: auto;
+  padding: 0 4px;
+  margin-left: 4px;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ink-2);
+  border: 1px solid var(--line);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.tag.none {
+  box-sizing: content-box;
+  padding: 0;
+  background: transparent;
+  border: 1.5px dashed var(--notyet);
+  color: var(--ink-3);
+}
+
+/* the progress rail (s2): the run's blocks as chips, fed by their real timings */
+.rail {
+  display: grid;
+  grid-template-columns: minmax(200px, 1fr) auto;
+  gap: 8px 14px;
+  align-items: center;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+}
+
+.rail .now {
+  font-size: 13px;
+  color: var(--ink-2);
+}
+
+.rail .now b {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.rail .steps {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.rail .t {
+  font-size: 12px;
+  color: var(--ink-3);
+}
+
+.chipstep {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  font-size: 12px;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+
+.chipstep .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--line);
+}
+
+/* computing: the rail's pulsing ring, never amber */
+.chipstep.running {
+  border-color: var(--ink-2);
+  color: var(--ink);
+}
+
+.chipstep.running .dot {
+  background: var(--ink-2);
+  animation: pulse 1s ease-in-out infinite;
+}
+
+.chipstep.done {
+  border-color: var(--measured);
+  color: var(--ink-2);
+}
+
+.chipstep.done .dot {
+  background: var(--measured);
+}
+
+.chipstep.failed {
+  border-color: var(--bad);
+  color: var(--bad);
+}
+
+.chipstep.failed .dot {
+  background: var(--bad);
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(0.7);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+}
+
+/* body: nav, map, panel */
+.main {
+  display: grid;
+  grid-template-columns: 196px minmax(0, 1fr) 440px;
+  gap: 12px;
+  min-height: 640px;
+  align-items: start;
+}
+
+.nav {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  position: sticky;
+  top: 12px;
+}
+
+.nav .h {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  padding: 8px 10px 4px;
+}
+
+.nav button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  border: 0;
+  padding: 7px 10px;
+  border-radius: 8px;
+  width: 100%;
+}
+
+.nav button .i {
+  width: 18px;
+  color: var(--ink-3);
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+.nav button .s {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1.5px solid var(--line);
+  flex: none;
+}
+
+.nav button .s.ready {
+  background: var(--measured);
+  border-color: var(--measured);
+}
+
+.nav button .s.running,
+.nav button .s.stale {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.nav button .s.failed {
+  border-color: var(--bad);
+  background: var(--bad);
+}
+
+.nav button.on {
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  font-weight: 600;
+}
+
+.nav button:disabled {
+  color: var(--ink-3);
+}
+
+.mapwrap {
+  position: sticky;
+  top: 12px;
+  height: calc(100vh - 200px);
+  min-height: 420px;
+  max-height: 900px;
+  background: var(--map);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.map {
+  position: absolute;
+  inset: 0;
+}
+
+/* a page's own canvas over the map: the map stays mounted beneath */
+.mapscene {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: rgb(240, 240, 237);
+}
+
+.mapscene .village3d {
+  position: absolute;
+  inset: 0;
+}
+
+/* the map's own controls and attribution belong to the map, not to the scene over it */
+.mapwrap.scene .maplibregl-control-container {
+  display: none;
+}
+
+.mapscene .sceneattr {
+  position: absolute;
+  right: 6px;
+  top: 4px;
+  max-width: 55%;
+  padding: 1px 6px;
+  font-size: 10px;
+  line-height: 1.4;
+  color: #444;
+  background: rgba(255, 255, 255, 0.75);
+  border-radius: 3px;
+  text-align: right;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.panel h2 {
+  font-size: 23px;
+  font-weight: 600;
+}
+
+.panel .q {
+  color: var(--ink-3);
+  font-size: 13px;
+  margin-top: 2px;
+}
+
+.foot {
+  font-size: 11.5px;
+  color: var(--ink-3);
+  text-align: center;
+  padding-block: 4px;
+}
+
+/* ------------------------------------------------------------------ panel parts */
+
+/* the narrative strip (s3) */
+.story {
+  border-left: 3px solid var(--accent);
+  padding: 6px 12px;
+  color: var(--ink-2);
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
+.story b {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* callouts (s4) */
+.callout {
+  border: 1px solid var(--warn);
+  background: color-mix(in srgb, var(--warn) 10%, var(--panel));
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 13px;
+  color: var(--ink);
+}
+
+.callout b {
+  font-weight: 600;
+}
+
+.callout.info {
+  border-color: var(--proxy);
+  background: color-mix(in srgb, var(--proxy) 8%, var(--panel));
+}
+
+/* a site fixed with no run yet: the first run's switches and its button */
+.callout.firstrun {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.callout.firstrun p {
+  margin: 0;
+}
+
+.firstrun-switch {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.firstrun-switch input {
+  margin-top: 3px;
+  flex: none;
+}
+
+.firstrun-key {
+  font-family: var(--mono, ui-monospace, monospace);
+  font-size: 11.5px;
+}
+
+/* tiles (s8) */
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(122px, 1fr));
+  gap: 8px;
+}
+
+.tile {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 9px 11px;
+  min-width: 0;
+}
+
+.tile .l {
+  font-size: 11.5px;
+  color: var(--ink-3);
+}
+
+.tile .v {
+  font-family: var(--display);
+  font-size: 22px;
+  font-weight: 600;
+  display: flex;
+  align-items: baseline;
+  gap: 0 5px;
+  flex-wrap: wrap;
+}
+
+.tile .v > * {
+  white-space: nowrap;
+}
+
+.tile .v .tag {
+  align-self: center;
+}
+
+.tile .v small {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-3);
+  font-family: var(--body);
+}
+
+.tile .v.ny {
+  color: var(--ink-3);
+  font-size: 16px;
+}
+
+.tile .sub {
+  font-size: 11.5px;
+  color: var(--ink-3);
+}
+
+/* a page's answer: one sentence, then three headline tiles, the value first and its label under
+   it, as the boards draw them */
+.answer {
+  font-family: var(--display);
+  font-size: 16.5px;
+  line-height: 1.4;
+  color: var(--ink);
+  margin: 0;
+}
+
+.answer b {
+  font-weight: 600;
+}
+
+.tiles.t3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.tiles.t3 .tile {
+  display: flex;
+  flex-direction: column;
+}
+
+.tiles.t3 .tile .l {
+  order: 2;
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--ink-2);
+}
+
+.tiles.t3 .tile .sub {
+  order: 3;
+}
+
+/* a titled block with its "how" link (s6) */
+.block {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.block > h2,
+.block > h3 {
+  font-family: var(--body);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.block > h2 .why,
+.block > h3 .why {
+  margin-left: auto;
+  font-size: 11px;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--accent-ink);
+  font-weight: 600;
+  background: none;
+  border: 0;
+  padding: 0 4px;
+  /* a 24 px target at the least (WCAG 2.5.8) */
+  min-width: 24px;
+  min-height: 24px;
+}
+
+/* a block's own control on its title's line (Demand's by class or by end use) */
+.block > h2 .aside {
+  margin-left: auto;
+  font-size: 13px;
+  letter-spacing: 0;
+  text-transform: none;
+  font-weight: 400;
+  color: var(--ink);
+}
+
+.block > h2 .aside + .why {
+  margin-left: 0;
+}
+
+.why-box {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 12.5px;
+  color: var(--ink-2);
+}
+
+/* collapsible sections (s1) */
+details.more {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  min-width: 0;
+}
+
+details.more > summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+details.more > summary::-webkit-details-marker {
+  display: none;
+}
+
+details.more > summary::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-right: 2px solid var(--ink-3);
+  border-bottom: 2px solid var(--ink-3);
+  transform: rotate(-45deg);
+  transition: transform 0.15s;
+  flex: none;
+}
+
+details.more[open] > summary::before {
+  transform: rotate(45deg);
+}
+
+details.more > summary .cnt {
+  margin-left: auto;
+  font-weight: 400;
+  color: var(--ink-3);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+details.more > .inner {
+  padding: 0 12px 10px;
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+
+details.more details.more {
+  border-style: dashed;
+}
+
+.kv {
+  display: grid;
+  grid-template-columns: minmax(40%, 1fr) minmax(0, max-content);
+  font-size: 12.5px;
+}
+
+.kv > div {
+  padding: 5px 0;
+  border-top: 1px solid var(--line);
+  min-width: 0;
+}
+
+.kv .k {
+  color: var(--ink-2);
+  padding-right: 12px;
+  overflow-wrap: anywhere;
+}
+
+.kv .k .band,
+.kv .k .note {
+  display: block;
+}
+
+.kv .v {
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.kv .k.full {
+  grid-column: 1 / -1;
+}
+
+.kv .v.wrap {
+  white-space: normal;
+  text-align: left;
+  grid-column: 1 / -1;
+  padding-top: 0;
+  border-top: 0;
+  color: var(--ink);
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.ny {
+  color: var(--ink-3);
+}
+
+.sub-h {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--ink-3);
+  display: flex;
+  justify-content: space-between;
+  padding-top: 4px;
+}
+
+.tw {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+table.t {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+}
+
+table.t th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--ink-3);
+  font-size: 11.5px;
+  padding: 5px 6px;
+  border-bottom: 1px solid var(--line);
+  white-space: nowrap;
+}
+
+table.t td {
+  padding: 5px 6px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+table.t td.n,
+table.t th.n {
+  text-align: right;
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* a tag after a figure in a table stands apart from its unit */
+table.t td .tag {
+  margin-left: 4px;
+}
+
+/* Built on the DRE Atlas: a settlement's record id on its own line under its name */
+table.t td .dre-id {
+  display: block;
+}
+
+/* a table's figures take only the width their values need, and its words the rest, so a text
+   column (a fuel, a reason, a check) is never squeezed by figures that could sit closer. A
+   figure's cell keeps its unit on its line. Two kinds of table keep the shared width: one whose
+   figure heads wrap (fit-narrow, the MV route's), which would wrap them a word a line over a
+   narrow figure, and one with notes under its figures, which need the width to stay in two lines
+   (measured on every tab of both recordings) */
+table.t:not(.fit-narrow):not(.route-table):not(:has(td.n .note)) td.n,
+table.t:not(.fit-narrow):not(.route-table):not(:has(td.n .note)) th.n {
+  width: 1%;
+}
+
+/* one resource's Study options switch as a sentence under its heading, in the table text's size,
+   with no paragraph margins: it takes the height of its words */
+.switch-line {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+
+/* a table that scrolls in its own box (the Portfolio's batch and country tables): a short label
+   keeps to one line, and a longer phrase to two at the width set beside it, so no cell stacks one
+   word a line */
+table.t td.nw {
+  white-space: nowrap;
+}
+
+table.t .two {
+  display: inline-block;
+  white-space: normal;
+}
+
+/* a link that names its action keeps to its line */
+.link.nw {
+  white-space: nowrap;
+}
+
+/* a figure column's head is words, in the text's own face: narrower than the figures' face, so it
+   keeps to one line where it can */
+table.t th.n {
+  font-family: inherit;
+}
+
+/* a head held to its two lines, each whole */
+table.t th .nw {
+  white-space: nowrap;
+}
+
+/* a unit under a figure wraps and reads as text, the figure stays on one line */
+table.t td.n .note {
+  white-space: normal;
+  font-family: var(--body);
+  font-size: 11px;
+}
+
+/* a table that fits a phone: its figures' headers wrap, in balanced lines */
+table.t.fit-narrow th.n {
+  white-space: normal;
+  text-wrap: balance;
+}
+
+table.t td.bad {
+  color: var(--bad);
+  background: color-mix(in srgb, var(--bad) 10%, transparent);
+  font-weight: 600;
+}
+
+table.t tr.hi td {
+  background: var(--accent-soft);
+}
+
+/* a row's method or its own input on a line across the table, under the row it belongs to, so the
+   row's figures keep their width */
+table.t tr.lead td {
+  border-bottom: none;
+  padding-bottom: 2px;
+}
+
+/* the line under a row sits close to it, so the pair reads as one row and a page of Water's
+   reaches keeps within its two screens (b1-splits) */
+table.t tr.follow td {
+  padding-top: 0;
+  padding-bottom: 4px;
+}
+
+table.t tr.method td {
+  color: var(--ink-3);
+  font-size: 11px;
+}
+
+/* the proposed river reach: its own colour, the map's orange */
+table.t tr.proposed td {
+  background: rgba(230, 159, 0, 0.08);
+}
+table.t tr.proposed td:first-child {
+  box-shadow: inset 3px 0 0 rgb(230, 159, 0);
+}
+.proposed-mark {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 0 6px;
+  border-radius: 8px;
+  background: rgba(230, 159, 0, 0.22);
+  font-size: 12px;
+  white-space: nowrap;
+}
+/* the border rule's note under a reach: why it is not proposed, or that it is near */
+.reach-border {
+  font-size: 12px;
+  color: var(--ink-3);
+}
+
+/* a row with a second line under it (conductors, a source, a note) */
+table.t tr.lead td {
+  border-bottom: 0;
+  padding-bottom: 1px;
+}
+
+table.t tr.sub td {
+  padding-top: 0;
+}
+
+/* a table whose next page is loading keeps its rows, dimmed, so the layout holds */
+table.t[aria-busy="true"] tbody,
+table.t[aria-busy="true"] tfoot {
+  opacity: 0.55;
+}
+
+table.t td.cliptd {
+  max-width: 0;
+}
+
+table.t td .clip {
+  display: block;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.note {
+  font-size: 12px;
+  color: var(--ink-3);
+}
+
+.band {
+  font-size: 11.5px;
+  color: var(--ink-3);
+  font-family: var(--body);
+  white-space: nowrap;
+}
+
+.num .band {
+  margin-left: 4px;
+}
+
+.num.missing {
+  color: var(--ink-3);
+}
+
+.flags {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 8px;
+}
+
+.flag {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px 10px;
+  display: grid;
+  gap: 4px;
+  align-content: start;
+}
+
+.flag .fl {
+  font-size: 11.5px;
+  color: var(--ink-3);
+}
+
+.flag .fv {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 15px;
+  white-space: nowrap;
+}
+/* a status card's head: its label, and its status at the right on the same line */
+.flag .fh {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0 6px;
+}
+
+/* the label keeps its line, and a long status goes under it rather than squeezing it into two
+   ("Grid arriving" wrapped beside "Not known yet") */
+.flag .fh .fl {
+  white-space: nowrap;
+}
+
+/* a status card's colour is what its status means: a reason to check, clear, or not known yet; a
+   "yes" on these flags is a reason to check, never good news */
+.flag.status-check {
+  border-color: var(--warn-ink);
+}
+.flag.status-check .fv {
+  color: var(--warn-ink);
+}
+.flag.status-clear .fv {
+  color: var(--good-ink);
+}
+.flag.status-unknown .fv {
+  color: var(--ink-3);
+}
+.flag .fm {
+  font-size: 12.5px;
+  line-height: 1.3;
+}
+
+.flag .ev {
+  font-size: 11.5px;
+  line-height: 1.3;
+  color: var(--ink-2);
+}
+
+.offer {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 6px 12px;
+  align-items: center;
+  font-size: 13px;
+}
+
+.offer input,
+.offer select {
+  width: 110px;
+}
+
+/* Home's filters, beside the search, read as words like the form's other text fields, and wrap
+   under it where the panel is narrow */
+.filters select {
+  font-family: var(--body);
+  flex: 1 1 0;
+  min-width: 0;
+}
+/* the first visit's three steps on one line, each with its number */
+.welcome ol {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  counter-reset: step;
+}
+.welcome li {
+  display: inline;
+  counter-increment: step;
+}
+.welcome li::before {
+  content: counter(step) ". ";
+  font-weight: 600;
+}
+.welcome li + li {
+  margin-left: 4px;
+}
+.welcome > .row {
+  margin-top: 8px;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.grow {
+  flex: 1;
+}
+
+.modes,
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chip {
+  font-size: 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 3px 10px;
+  color: var(--ink-2);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.chip input {
+  margin: 0;
+}
+
+.rules {
+  display: grid;
+  gap: 8px;
+}
+
+.rule {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 10px;
+  font-size: 12.5px;
+  border-top: 1px solid var(--line);
+  padding-top: 7px;
+}
+
+.rule .rk {
+  color: var(--ink-3);
+}
+
+/* Context, Country and region: one line a figure where it fits, words in the body's type */
+.rules.snap {
+  gap: 3px;
+}
+
+.rules.snap .rule {
+  grid-template-columns: minmax(120px, 30%) 1fr;
+  padding-top: 3px;
+}
+
+/* each comparison on a snapshot line kept whole on a wide screen, so a line that wraps breaks
+   between them */
+@media (min-width: 900px) {
+  .rules.snap .unit {
+    white-space: nowrap;
+  }
+}
+
+/* a snapshot figure's source, after its tag */
+.rules.snap a.src {
+  text-decoration: none;
+  font-size: 11.5px;
+}
+
+/* a series' caption over the figures that read it: its reader name and year */
+.rules.snap .rule.cap {
+  display: block;
+  border-top: 0;
+  padding-top: 1px;
+  margin-bottom: -3px;
+  font-size: 11.5px;
+  color: var(--ink-3);
+}
+
+.rule .txt {
+  font-size: 12px;
+}
+
+/* a value not yet sourced reads in the body's type, muted */
+.txt.missing {
+  color: var(--ink-3);
+}
+
+.scrollbox > .rules.snap {
+  padding: 0 8px 4px;
+}
+
+.stack {
+  display: flex;
+  height: 16px;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+
+.stack span {
+  display: block;
+  height: 100%;
+}
+
+.stackkey {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  font-size: 11.5px;
+  color: var(--ink-2);
+  margin-top: 6px;
+}
+
+.sw {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  margin-right: 6px;
+  vertical-align: -1px;
+}
+
+.error {
+  border: 1px solid var(--bad);
+  color: var(--bad);
+  background: color-mix(in srgb, var(--bad) 8%, var(--panel));
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 13px;
+}
+
+.waiting {
+  color: var(--ink-3);
+  font-size: 13px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* charts: plain SVG, one colour one meaning within a chart */
+svg.chart {
+  display: block;
+  overflow: visible;
+}
+
+svg.chart text {
+  font-family: var(--body);
+  fill: var(--ink-2);
+  font-size: 11px;
+}
+
+svg.chart text.mono {
+  font-family: var(--mono);
+}
+
+svg.chart .grid {
+  stroke: var(--line);
+}
+
+/* ------------------------------------------------------------------ map extras */
+
+.mapbar {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  display: flex;
+  gap: 6px;
+  z-index: 2;
+  flex-wrap: wrap;
+}
+
+.mapbar button {
+  background: var(--panel);
+}
+
+.maplegend {
+  position: absolute;
+  top: 52px;
+  left: 10px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 12px;
+  z-index: 2;
+  max-width: 260px;
+  display: grid;
+  gap: 3px;
+}
+
+.maplegend b {
+  font-weight: 600;
+}
+
+.maplegend .item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.swatch {
+  width: 14px;
+  height: 10px;
+  border-radius: 2px;
+  flex: none;
+}
+
+.swatch.line,
+.swatch.dash {
+  height: 3px;
+}
+
+.swatch.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+/* a business the tool places: a ring of its type's colour */
+.swatch.ring {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2.5px solid;
+  background: transparent;
+  box-sizing: border-box;
+}
+
+/* the map's colours sit on a light basemap; a thin ring keeps a dark swatch visible on a
+   dark legend */
+.maplegend .swatch {
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--ink) 30%, transparent);
+}
+
+/* F5: the households in bands of their chance of connecting, under the households entry */
+.chance-bands {
+  margin: 2px 0 4px 20px;
+}
+
+.chance-bands table {
+  border-collapse: collapse;
+  font-size: 11px;
+}
+
+.chance-bands th {
+  font-weight: 500;
+  color: var(--ink-2);
+  text-align: right;
+  padding: 0 0 1px 8px;
+}
+
+.chance-bands td {
+  text-align: right;
+  padding: 0 0 0 8px;
+  font-variant-numeric: tabular-nums;
+}
+
+.chance-bands th:first-child,
+.chance-bands td:first-child {
+  text-align: left;
+  padding-left: 0;
+  white-space: nowrap;
+}
+
+.chance-bands td:first-child .swatch {
+  display: inline-block;
+  vertical-align: -1px;
+  margin-right: 5px;
+}
+
+.chance-bands tr.all td {
+  border-top: 1px solid var(--line);
+  font-weight: 600;
+}
+
+.chance-bands .note {
+  margin-top: 3px;
+  line-height: 1.3;
+}
+
+.maphint {
+  position: absolute;
+  top: 10px;
+  right: 54px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  color: var(--ink-2);
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  z-index: 3;
+  max-width: 300px;
+}
+
+.busy .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  animation: pulse 1s ease-in-out infinite;
+}
+
+.busy {
+  position: absolute;
+  right: 10px;
+  bottom: 30px;
+  z-index: 2;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 4px 10px;
+  font-size: 12px;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+/* ------------------------------------------------------------------ site entry, home */
+
+.drop {
+  border: 2px dashed var(--line);
+  border-radius: var(--radius);
+  padding: 14px;
+  text-align: center;
+  color: var(--ink-3);
+}
+
+.drop.over {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.results {
+  list-style: none;
+  margin: 6px 0;
+  padding: 0;
+}
+
+.results li {
+  padding: 6px 4px;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+}
+
+.results li .actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+/* Home's two paths: a new study, or one already made, each in its own box under a heading of its
+   own */
+.home-path {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin: 8px 0;
+  background: var(--panel);
+}
+
+.home-path > h3 {
+  margin: 0;
+  font-family: var(--body);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.home-path p.note {
+  margin: 0;
+}
+
+.home-more {
+  gap: 2px 10px;
+  font-size: 13px;
+}
+
+.home-runs {
+  display: grid;
+  /* two cards a row in Narrow's 420 px */
+  grid-template-columns: repeat(auto-fill, minmax(min(170px, 100%), 1fr));
+  gap: 10px;
+}
+
+/* one neutral edge whatever the run's state, which the card says in words: the verdict's colours
+   are planned for this card, and a colour keeps one meaning */
+.runcard {
+  text-align: left;
+  display: block;
+  width: 100%;
+  border-left: 4px solid var(--line);
+  background: var(--panel);
+}
+
+/* Programme's run column: the date, the engine and the pill on one line */
+table.t td.runcell {
+  white-space: nowrap;
+}
+
+.stale {
+  display: inline-block;
+  font-size: 11px;
+  line-height: 16px;
+  padding: 0 6px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+
+.runcard .name {
+  font-weight: 600;
+}
+
+/* ------------------------------------------------------------------ drawers (s7) */
+
+/* above the top bar: since the v3 shell the top bar is a flex item of the frame, and a
+   flex item's z-index (30) stacks even when it is not positioned, so it covered every
+   drawer's title and Close button; and above the full-screen map (50) and its top bar (60) */
+.drawer {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 15, 20, 0.4);
+  display: flex;
+  justify-content: flex-end;
+  z-index: 65;
+}
+
+.drawer .d {
+  background: var(--panel);
+  width: min(760px, 100%);
+  height: 100%;
+  overflow: auto;
+  padding: 18px 20px;
+  display: grid;
+  gap: 14px;
+  align-content: start;
+  border-left: 1px solid var(--line);
+}
+
+.drawer .d h2 {
+  font-size: 19px;
+}
+
+.meta {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--ink-2);
+  overflow-wrap: anywhere;
+}
+
+.asm td.val input {
+  width: 110px;
+}
+
+.asm tr.edited td {
+  background: var(--accent-soft);
+}
+
+.asm td .default {
+  font-size: 11px;
+  color: var(--ink-3);
+}
+
+.asm .sec td {
+  background: var(--bg);
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.asm td.src {
+  max-width: 160px;
+  /* a word breaks only where it can't fit its column whole, so a source's name keeps its words */
+  overflow-wrap: break-word;
+}
+
+/* Settings, Assumptions on a phone: the five columns run to about 1,000 px, so below 600 px each
+   input stacks as a card, its name on a line, then its value, unit and tag, then its source,
+   labelled, so nothing sits out of view to the right */
+@media (max-width: 600px) {
+  table.asm thead {
+    display: none;
+  }
+  table.asm,
+  table.asm tbody {
+    display: block;
+    width: 100%;
+  }
+  table.asm tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    column-gap: 8px;
+    align-items: center;
+    border-bottom: 1px solid var(--line);
+    padding: 6px 0;
+  }
+  table.asm td {
+    display: block;
+    border: 0;
+    padding: 2px 4px;
+  }
+  table.asm td.name {
+    grid-column: 1 / -1;
+  }
+  table.asm td.src {
+    grid-column: 1 / -1;
+    max-width: none;
+    font-size: 12px;
+    color: var(--ink-2);
+  }
+  table.asm td.src::before {
+    content: "Source: ";
+    color: var(--ink-3);
+  }
+  table.asm td.src:empty {
+    display: none;
+  }
+  table.asm tr.sec {
+    display: block;
+  }
+  table.asm tr.sec td {
+    display: block;
+  }
+  table.asm td.val input {
+    width: 100%;
+    max-width: 160px;
+  }
+  /* a choice's long label (the household rule's options run to about 600 px) stays in the card */
+  table.asm td.val {
+    min-width: 0;
+  }
+  table.asm td.val select {
+    max-width: 100%;
+  }
+}
+
+/* ------------------------------------------------------------------ small screens */
+
+@media (max-width: 1100px) {
+  .main {
+    grid-template-columns: 1fr;
+  }
+  .nav {
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .nav .h {
+    width: 100%;
+  }
+  .nav button {
+    width: auto;
+  }
+  .mapwrap {
+    position: relative;
+    height: 60vh;
+    min-height: 340px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chipstep.running .dot {
+    animation: none;
+  }
+}
+
+/* the run map: the declared graph, rows by depth, edges behind; the whole graph scaled into the
+   room the panel leaves it, no scroll */
+/* both frames' panels: v3's beside the map, v4's floating over it */
+:is(.work, .floatpanel) > .panel > .runmap-fit {
+  flex: 1 1 0;
+  min-height: 0;
+  overflow: hidden;
+}
+:is(.work, .floatpanel) > .panel > .runmap-fit.scrollbox {
+  overflow: auto;
+}
+.runmap-sizer {
+  position: relative;
+  overflow: hidden;
+}
+.runmap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 4px 0 8px;
+  transform-origin: top center;
+}
+.runmap-edges {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: visible;
+}
+.runmap-edges .edge {
+  fill: none;
+  stroke: var(--ink-3);
+  stroke-width: 1.2;
+  opacity: 0.55;
+}
+.runmap-edges .edge.soft {
+  stroke-dasharray: 4 3;
+}
+.runmap-edges .edge.hot {
+  stroke: var(--oi-orange);
+  opacity: 0.95;
+  stroke-width: 2;
+}
+.runmap-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  position: relative;
+}
+.runmap .node {
+  background: var(--paper, #f7f2ea);
+  border: 1px solid var(--line, #d9cfc2);
+  border-radius: 8px;
+  padding: 4px 9px;
+  min-width: 118px;
+  max-width: 260px;
+  font-size: 12px;
+  line-height: 1.3;
+  position: relative;
+}
+.runmap .node .t {
+  font-weight: 600;
+  color: var(--ink);
+}
+.runmap .node .v {
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--ink-3);
+}
+/* all of a step's text at 12 px, so the floor of 11 px holds for every line */
+.runmap .node .note,
+.runmap .node .num {
+  font-size: 12px;
+}
+.runmap .node .s {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 2px;
+}
+.runmap .node.lens {
+  border-style: double;
+  border-width: 3px;
+}
+.runmap .node.reruns {
+  background: color-mix(in srgb, var(--oi-orange) 16%, var(--paper, #f7f2ea));
+}
+.runmap .node.feeds {
+  outline: 2px solid var(--oi-orange);
+}
+.runmap .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  background: var(--ink-3);
+}
+.runmap .dot.done,
+.runmap .dot.cached {
+  background: var(--oi-green);
+}
+.runmap .dot.cached {
+  opacity: 0.6;
+}
+.runmap .dot.running {
+  background: var(--ink-2);
+  animation: pulse 1s ease-in-out infinite;
+}
+.runmap .dot.failed {
+  background: var(--oi-vermillion);
+}
+
+/* the preview-first design: the engine a supply-derived figure came from, MicroGridsPy's status
+   chip, the verdict's figures and the banner */
+.eng {
+  font-style: normal;
+  font-family: var(--body);
+  font-size: 10.5px;
+  font-weight: 600;
+  line-height: 1;
+  padding: 2px 5px;
+  border-radius: 4px;
+  border: 1px solid var(--line);
+  color: var(--ink-3);
+  align-self: center;
+  cursor: help;
+  white-space: nowrap;
+}
+
+.eng.mg {
+  border-color: var(--proxy);
+  color: var(--proxy);
+}
+
+.sizing-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.chipstep.sizing {
+  white-space: normal;
+}
+
+.chipstep.waiting .dot,
+.chipstep.not_run .dot {
+  background: var(--notyet);
+}
+
+.chipstep.engine {
+  border-color: var(--measured);
+  color: var(--ink-2);
+}
+
+.chipstep.engine .dot {
+  background: var(--measured);
+}
+
+.verdict-sizing {
+  display: grid;
+  gap: 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+.verdict-sizing .vs-head {
+  font-size: 13px;
+  color: var(--ink-2);
+}
+
+.callout.banner {
+  display: grid;
+  gap: 6px;
+}
+
+.callout.banner .t {
+  background: var(--panel);
+}
+
+/* productive use v2: an archetype's national strength band */
+.band-strong { color: var(--good); font-weight: 600; }
+.band-moderate { color: var(--oi-orange); }
+.band-weak { color: var(--warn); }
+
+/* a sub-page under its step in the left rail */
+.nav button.sub {
+  padding-left: 22px;
+  font-size: 12px;
+}
+
+/* a link that downloads, drawn as a button (the report page) */
+a.btn {
+  display: inline-block;
+  padding: 5px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+/* the field plan: the swing bar, the inputs, a dropped item */
+.swing { display: block; height: 6px; background: var(--line); border-radius: 3px; margin-top: 3px; min-width: 60px; }
+.swing i { display: block; height: 100%; border-radius: 3px; }
+.fieldinputs { gap: 14px; flex-wrap: wrap; margin: 8px 0 12px; }
+.fieldinputs input[type="number"] { width: 5em; }
+table.fieldlist tr.dropped { opacity: 0.45; }
+table.fieldlist td .chip { margin-left: 6px; }
+.downloads { display: flex; flex-direction: column; gap: 6px; }
+ol.schedule > li { margin-bottom: 6px; }
+
+/* interface conventions v3 */
+/* the top bar stays in place; the map and the rail stick under it, the panel scrolls */
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  box-shadow: 0 1px 0 var(--line);
+}
+.mapwrap,
+.nav {
+  top: 76px;
+}
+.mapwrap {
+  height: calc(100vh - 100px);
+}
+.topedge {
+  display: none;
+}
+/* the full-screen map: the top bar hides until the pointer reaches the top edge */
+.mapwrap.full {
+  position: fixed;
+  inset: 0;
+  height: 100vh;
+  max-height: none;
+  border-radius: 0;
+  z-index: 50;
+}
+body.mapfull {
+  overflow: hidden;
+}
+body.mapfull .topedge {
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 8px;
+  z-index: 70;
+}
+body.mapfull .top {
+  position: fixed;
+  top: 0;
+  left: 16px;
+  right: 16px;
+  z-index: 60;
+  transform: translateY(-110%);
+  transition: transform 0.18s ease;
+}
+body.mapfull .topedge:hover ~ .top,
+body.mapfull .top:hover {
+  transform: none;
+}
+button.theme {
+  min-width: 4.5em;
+}
+table.t tr.flag td {
+  color: var(--warn, #b5451b);
+}
+
+/* the risks page */
+.chip.level { border: 0; font-weight: 600; min-width: 5.5em; text-align: center; display: inline-block; }
+table.register details summary { cursor: pointer; }
+.screen-card { border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 14px; margin: 8px 0; }
+.screen-card .big { font-family: var(--display); font-size: 28px; font-weight: 600; }
+label.mitigation { display: flex; flex-direction: column; gap: 4px; margin-bottom: 8px; }
+label.mitigation textarea { width: 100%; font-family: var(--body); }
+
+/* ------------------------------------------------------------------ interface v3: the shell */
+/* One screen at 1440 x 900 and above, nothing below the fold. The top bar, then the rail of the 14
+   steps beside the page; the page's header with its tabs above the map and the 600 px panel; the
+   footer. The panel scrolls only as a fallback, and below 860 px the page stacks and scrolls as
+   before. */
+
+:root {
+  --planned: #5b6b8c;
+  --planned-bg: #f3f4f8;
+  --planned-ink: #3b4a6b;
+}
+
+.app {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  gap: 0;
+  height: 100vh;
+  min-height: 600px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.app > .top {
+  position: static;
+  flex: 0 0 auto;
+  min-height: 52px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  /* 12 px between items, so the bar keeps one line at 1440 with Run with changes */
+  gap: 8px 12px;
+  padding: 6px 18px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  box-shadow: none;
+  background: var(--panel);
+}
+
+.app > .top .brand {
+  font-size: 21px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+}
+/* the logo's lockup for the theme on screen */
+.app > .top .brand img {
+  display: block;
+  height: 28px;
+  width: auto;
+}
+.app > .top .brand .brand-dark {
+  display: none;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .app > .top .brand .brand-light {
+    display: none;
+  }
+  :root:not([data-theme="light"]) .app > .top .brand .brand-dark {
+    display: block;
+  }
+}
+:root[data-theme="dark"] .app > .top .brand .brand-light {
+  display: none;
+}
+:root[data-theme="dark"] .app > .top .brand .brand-dark {
+  display: block;
+}
+
+.sitechip {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+  min-width: 0;
+}
+
+.sitechip b {
+  font-weight: 600;
+}
+
+.sitechip small {
+  font-size: 12.5px;
+  color: var(--ink-2);
+}
+
+.app > .top .grow {
+  flex: 1 1 auto;
+}
+
+/* one row at desktop widths (Productive use, Supply and Network at 1440 when the tariff chip
+   shows): the controls keep their size, the site's name and line give way with an ellipsis (its
+   full text on hover), and the run's state keeps its dot */
+@media (min-width: 1100px) {
+  .app > .top {
+    flex-wrap: nowrap;
+    column-gap: 12px;
+  }
+  .app > .top > * {
+    flex-shrink: 0;
+  }
+  .app > .top > .sitechip {
+    flex: 0 1 auto;
+    min-width: 120px;
+    overflow: hidden;
+  }
+  .app > .top > .sitechip > * {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .app > .top > .grow {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}
+
+.app > .top .seg {
+  border-radius: 10px;
+  background: var(--panel);
+}
+
+.app > .top .seg button {
+  height: 36px;
+  padding: 0 12px;
+}
+
+.app > .top .seg button.on {
+  background: var(--accent-soft);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.btn {
+  height: 36px;
+  padding: 0 14px;
+  border-radius: 10px;
+}
+
+.btn.dark {
+  background: var(--ink);
+  color: var(--panel);
+  border-color: var(--ink);
+  font-weight: 600;
+}
+
+.runstate-box {
+  position: relative;
+}
+
+button.runstate {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  padding: 4px 6px;
+  font-size: 13px;
+  color: var(--ink-2);
+}
+
+button.runstate i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--line);
+}
+
+button.runstate.done i {
+  background: var(--measured);
+}
+
+button.runstate.running i {
+  background: var(--ink-2);
+  animation: pulse 1s ease-in-out infinite;
+}
+
+button.runstate.failed i {
+  background: var(--bad);
+}
+
+.runstate-pop {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 40;
+  width: min(760px, 80vw);
+  box-shadow: 0 6px 24px rgb(0 0 0 / 0.15);
+  border-radius: var(--radius);
+}
+
+.app > .body {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+}
+
+.steprail {
+  flex: 0 0 200px;
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+  background: var(--panel);
+  border-right: 1px solid var(--line);
+  overflow-y: auto;
+}
+
+.steprail .step {
+  flex: 0 0 auto;
+  min-height: 34px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 9px;
+  color: var(--ink);
+  white-space: nowrap;
+  text-align: left;
+}
+
+.steprail .step .n {
+  width: 20px;
+  font-size: 12.5px;
+  color: var(--ink-2);
+}
+
+.steprail .step.sec {
+  color: var(--ink-2);
+  padding-left: 39px;
+}
+
+.steprail .step.sec .d {
+  margin-left: -17px;
+}
+
+.steprail .step.cur {
+  background: var(--accent-soft);
+  font-weight: 700;
+}
+
+.steprail .step.cur .n {
+  color: var(--accent-ink);
+}
+
+.steprail .step:disabled {
+  opacity: 0.6;
+}
+
+.railsep {
+  flex: 0 0 1px;
+  background: var(--line);
+  margin: 6px;
+}
+
+/* The steps in five groups, each under a small heading */
+.railgroup {
+  display: flex;
+  flex-direction: column;
+}
+.railhead {
+  margin: 10px 10px 2px;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+.railsep + .railgroup .railhead {
+  margin-top: 4px;
+}
+
+/* the rail's dots: the run's progress on each step, as before v3: ready green, computing a pulsing
+   ring, failed red, not in this run an empty ring. A page not built yet has the dashed ring, and
+   so has a planned tab; a live tab has no dot. No dot is amber. */
+i.d {
+  display: inline-block;
+  flex: 0 0 8px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1.5px solid var(--line);
+  background: transparent;
+}
+
+i.d.ready {
+  background: var(--measured);
+  border-color: var(--measured);
+}
+
+i.d.running {
+  border-color: var(--ink-2);
+  animation: pulse 1s ease-in-out infinite;
+}
+
+/* Supply between its quick sizing and its detailed one: orange until MicroGridsPy has finished,
+   then green */
+i.d.partial {
+  background: var(--oi-orange);
+  border-color: var(--oi-orange);
+  animation: pulse 1s ease-in-out infinite;
+}
+
+i.d.failed {
+  background: var(--bad);
+  border-color: var(--bad);
+}
+
+i.d.planned,
+.tab > i.planned {
+  display: inline-block;
+  flex: 0 0 9px;
+  background: transparent;
+  border: 2px dashed var(--planned);
+  border-radius: 50%;
+  width: 9px;
+  height: 9px;
+}
+
+.pagemain {
+  flex: 1 1 560px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.ph {
+  flex: 0 0 auto;
+  padding: 10px 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.ph h1 {
+  display: inline;
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.ph h1 .pn {
+  font-family: var(--body);
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--ink-3);
+  margin-right: 8px;
+}
+
+.ph .q {
+  color: var(--ink-2);
+  margin-left: 12px;
+}
+
+.ph .tabs {
+  display: flex;
+  gap: 2px;
+  margin-top: 4px;
+  overflow-x: auto;
+}
+
+.ph .tab {
+  height: 40px;
+  padding: 0 12px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  background: transparent;
+  white-space: nowrap;
+  color: var(--ink-2);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.ph .tab.on {
+  border-bottom-color: var(--accent);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+/* the strip in its row (Shell.tsx) */
+.tabsrow {
+  display: flex;
+  align-items: flex-end;
+}
+.tabsrow > .tabs {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.work {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+}
+
+.work > .mapwrap {
+  position: relative;
+  top: auto;
+  flex: 1 1 auto;
+  min-width: 0;
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  border: 0;
+  border-radius: 0;
+}
+
+/* the expanded map covers the window again, as it did before the v3 shell: the frame's rule above
+   outranked .mapwrap.full and kept it in its column while the top bar hid and the page moved up.
+   Only the map grows; the page under it stays as it is, and the legend, the buttons and the Drawn
+   at chip are the map's own */
+.work > .mapwrap.full {
+  position: fixed;
+  inset: 0;
+  height: 100vh;
+  max-height: none;
+  z-index: 50;
+}
+
+.work > .panel {
+  flex: 0 0 clamp(420px, 42vw, 600px);
+  width: clamp(420px, 42vw, 600px);
+  min-height: 0;
+  overflow-y: auto;
+  border: 0;
+  border-left: 1px solid var(--line);
+  border-radius: 0;
+  padding: 14px 20px;
+  gap: 12px;
+}
+
+.work > .panel > * {
+  flex-shrink: 0;
+}
+
+.app > .foot {
+  flex: 0 0 auto;
+  min-height: 28px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 20px;
+  font-size: 12px;
+  color: var(--ink-2);
+  text-align: left;
+  background: var(--panel);
+  border-top: 1px solid var(--line);
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.app > .foot .legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+}
+
+.app > .foot .grow {
+  flex: 1 1 auto;
+}
+
+.app > .foot button.theme {
+  font-size: 12px;
+  padding: 1px 8px;
+}
+
+/* the working notes switch: in the footer, and at the head of Settings */
+.notes-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 24px;
+  cursor: pointer;
+}
+.notes-switch input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+}
+.notes-switch-long {
+  align-items: flex-start;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  margin: 0 0 10px;
+  font-weight: 600;
+}
+.notes-switch-long input {
+  margin-top: 3px;
+}
+.notes-switch-long .note {
+  display: block;
+  font-weight: 400;
+}
+
+/* the full-screen map leaves the frame */
+body.mapfull .app > .top {
+  position: fixed;
+}
+
+@media (max-width: 860px) {
+  .app {
+    height: auto;
+    overflow: visible;
+  }
+  .app > .body,
+  .work {
+    flex-direction: column;
+  }
+  .steprail {
+    flex: 0 0 auto;
+    width: auto;
+    flex-direction: row;
+    overflow-x: auto;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  /* the rail runs sideways: a line between groups, not their headings */
+  .railgroup {
+    flex-direction: row;
+    flex: 0 0 auto;
+  }
+  .railgroup + .railgroup {
+    border-left: 1px solid var(--line);
+    margin-left: 4px;
+    padding-left: 4px;
+  }
+  .railhead {
+    display: none;
+  }
+  .work > .mapwrap {
+    min-height: 340px;
+  }
+  .work > .panel {
+    width: auto;
+    flex: 0 0 auto;
+    border-left: 0;
+    overflow: visible;
+  }
+}
+
+/* the map's buttons, hint and legend, one column down the map's left side */
+.mapside {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  max-width: min(400px, calc(100% - 70px));
+  /* ends above the map's foot, its credit and scale as tall as they draw (MapView.tsx) */
+  max-height: calc(100% - 20px - var(--map-foot, 30px));
+  pointer-events: none;
+}
+
+.mapside > * {
+  pointer-events: auto;
+}
+
+.mapside > .mapbar,
+.mapside > .maphint,
+.mapside > .maplegend {
+  position: static;
+  max-width: 100%;
+}
+
+.mapside > .maplegend {
+  min-height: 0;
+  overflow-y: auto;
+}
+
+/* the footer in one line, as the boards draw it */
+.app > .foot .legend {
+  flex-wrap: nowrap;
+  white-space: nowrap;
+}
+
+/* the wide pages (Costs, Business model, Run map, Settings): no map, the panel
+   takes the width; the map stays loaded behind them for the next page */
+.work.wide > .mapwrap {
+  display: none;
+}
+
+.work.wide > .panel {
+  flex: 1 1 auto;
+  width: auto;
+  border-left: 0;
+  padding: 16px 28px;
+}
+
+/* a row of tiles whose tiles all sit under other tabs draws nothing */
+.tiles:empty {
+  display: none;
+}
+
+/* a list or table keeps its frame, but no box inside a card scrolls: it runs at its full height
+   and the card scrolls as one. A tab that runs far past one screen shows its parts one at a time
+   instead. A page that wraps its parts in one element lets them sit in the panel as its own
+   (.panelparts) */
+.panel > .panelparts {
+  display: contents;
+}
+
+:is(.work, .floatpanel) > .panel > .panelparts > * {
+  flex-shrink: 0;
+}
+
+.scrollbox {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  /* a grid item that may shrink below its table's width, so a wide table scrolls sideways in its
+     own .tw on a phone and never pushes the card wider than itself */
+  min-width: 0;
+}
+
+/* a list of label and value rows in a box (the Site card): clear of the box's border */
+.scrollbox > .kvbox {
+  padding: 2px 10px 6px;
+}
+
+/* notes that open a box (Water's river reaches): clear of the box's border */
+.scrollbox > .note {
+  padding: 4px 10px 0;
+}
+
+/* figures' tiles in a box (Detailed sizing's sizes): clear of the box's border */
+.scrollbox > .tiles {
+  padding: 8px;
+}
+
+.scrollbox table.t thead th {
+  background: var(--panel);
+}
+
+/* a page whose last part fills the panel's height (the report's preview) */
+.panel > .fillpanel {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 100%;
+}
+/* with the narrative block above it, the fill takes what the panel has left */
+.panel:has(> .fillpanel) {
+  display: flex;
+  flex-direction: column;
+}
+.panel:has(> .fillpanel) > .fillpanel {
+  flex: 1 1 0;
+  min-height: 0;
+  height: auto;
+}
+
+/* a chart is drawn at its box's own width (src/charts/fitWidth.ts); the finance diagram
+   alone scales with its box, so it stops at its own size */
+svg.chart[data-testid="finance-diagram"] {
+  max-width: 640px;
+}
+
+/* v4's full panel is v3's wide page: the same width for its content, so every tab wraps and fits
+   as it does there. The card stands 12 px in from the canvas with a 1 px border, so 15 px inside
+   it puts the content 28 px from the canvas's edges, as v3's 28 px margins do */
+main.canvas.w-full > .floatpanel > .panel {
+  padding: 16px 15px;
+}
+
+/* the business model's two by three: the lenses as rows, the affordable tariff, where price and
+   uptake meet and the alternatives as columns */
+/* the rate table beside the verdict: 260 px and tight cells keep the grid's third column wide
+   enough that the tab still fits one screen at 1440 x 900 in Playwright's headless shell, as CI
+   runs it (rate-scenarios.spec); at 280 px the grid wraps a line there */
+.rate-comparison {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 260px;
+  gap: 12px;
+  align-items: start;
+}
+.rate-comparison .grid23 {
+  grid-template-columns: 100px repeat(3, minmax(0, 1fr));
+}
+.rate-comparison .grid23 > div {
+  padding: 4px 8px;
+}
+.rate-scenarios table {
+  table-layout: fixed;
+}
+.rate-scenarios caption {
+  text-align: left;
+  padding-bottom: 6px;
+}
+.rate-scenarios table.t td,
+.rate-scenarios table.t th {
+  padding: 3px 4px;
+}
+.rate-scenarios table.t th.n {
+  white-space: normal;
+}
+.rate-scenarios th:first-child {
+  width: 34%;
+}
+/* the case picker in the caption: one group of cases at a time */
+.rate-scenarios caption select {
+  font: inherit;
+  padding: 0 2px;
+  max-width: 100%;
+}
+.rate-scenarios th:nth-child(2) {
+  width: 20%;
+}
+@media (max-width: 1100px) {
+  .rate-comparison {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.grid23 {
+  display: grid;
+  grid-template-columns: 150px repeat(3, minmax(0, 1fr));
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+}
+
+.grid23 > div {
+  padding: 8px 12px;
+  border-top: 1px solid var(--line);
+  min-width: 0;
+}
+
+.grid23 > .gh {
+  border-top: 0;
+  font-size: 12px;
+  color: var(--ink-2);
+}
+
+.grid23 > .gh b,
+.grid23 > .rl b {
+  display: block;
+  font-size: 13px;
+  color: var(--ink);
+}
+
+.grid23 > .rl {
+  font-size: 12px;
+  color: var(--ink-2);
+}
+
+.grid23 > .cell .tile {
+  border: 0;
+  padding: 0;
+  background: none;
+}
+
+.grid23 > .alt {
+  font-size: 13px;
+  display: grid;
+  gap: 4px;
+  align-content: start;
+}
+
+.grid23 .money {
+  font-family: var(--mono);
+  white-space: nowrap;
+}
+
+/* the tariff the page is drawn at, in the top bar, and the map's own chip with its switch. The
+   map's chip takes the map's bottom edge, bottom left as on the boards; the scale bar and the
+   attribution move up above it, so the chip never covers the attribution, and the column of
+   buttons, hint and legend stops short of it. */
+.top .tariffchip {
+  font-size: 12px;
+  white-space: nowrap;
+  /* the label over the tariff, as the site chip's two lines, so the bar keeps one line at 1440
+     with Run with changes beside it */
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+  line-height: 1.15;
+  border-radius: 10px;
+}
+
+.mapwrap > .mapdrawn {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  z-index: 3;
+  max-width: calc(100% - 20px);
+}
+
+.mapwrap.drawn .maplibregl-ctrl-bottom-right {
+  bottom: 36px;
+}
+
+.mapwrap.drawn > .mapside {
+  max-height: calc(100% - 86px);
+}
+
+.chip.drawnat {
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  border-radius: 8px;
+  padding: 4px 6px 4px 10px;
+  background: var(--panel);
+  color: var(--ink);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 12%);
+}
+
+.chip.drawnat > span:first-child {
+  white-space: nowrap;
+}
+
+.chip.drawnat .seg {
+  border-radius: 6px;
+}
+
+.chip.drawnat .seg button {
+  font-size: 12px;
+  padding: 2px 8px;
+  white-space: nowrap;
+  background: transparent;
+  color: var(--ink);
+}
+
+.chip.drawnat .seg button.on {
+  background: var(--accent-soft);
+  font-weight: 700;
+}
+
+/* a tariff the run holds no map at: dashed, as everything not built */
+.chip.drawnat .seg button:disabled {
+  color: var(--ink-3);
+  outline: 1px dashed var(--ink-3);
+  outline-offset: -3px;
+  cursor: not-allowed;
+}
+
+/* the planned boxes: the boards' dashed navy box, its milestone in capitals above the method text,
+   and "Also planned here", a button in the same dashes that opens the page's Later entries in a
+   drawer */
+.plannedhere {
+  display: grid;
+  gap: 10px;
+}
+
+div.planned,
+button.planned {
+  border: 2px dashed var(--planned);
+  border-radius: 10px;
+  padding: 9px 12px;
+  background: var(--planned-bg);
+  font-size: 13px;
+  line-height: 1.38;
+  color: var(--ink);
+}
+
+.planned b.h {
+  display: block;
+  color: var(--planned-ink);
+  font-size: 13px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  margin-bottom: 3px;
+}
+
+button.planned.also {
+  display: block;
+  width: 100%;
+  height: auto;
+  text-align: left;
+  font: inherit;
+  font-size: 12.5px;
+  line-height: 1.35;
+  padding: 8px 11px;
+  border-width: 1.5px;
+  color: var(--ink-2);
+  cursor: pointer;
+}
+
+button.planned.also b.h {
+  display: inline;
+  margin-bottom: 0;
+}
+
+button.planned.also:hover {
+  border-color: var(--planned-ink);
+}
+
+/* Study options: six cards of switches, each switch on one line with its status dot; wired
+   switches live, locked ones on and disabled with their note, the rest off with their milestone. A
+   changed switch is outlined in blue until it is re-run. */
+.presets {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 2px 0 8px;
+  font-size: 13px;
+}
+.presets .chip:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  background: transparent;
+}
+/* the Study options board in five sections: each a fold of an accordion, its heading a full-width
+   button with the count of its switches by state; one open at a time */
+.optsections {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.optsection {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel);
+}
+.sechead {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  width: 100%;
+  padding: 7px 12px;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+}
+.sechead .chev {
+  width: 10px;
+  color: var(--ink-3);
+}
+.sechead .secsum {
+  color: var(--ink-3);
+  font-size: 12.5px;
+}
+.sechead .secheld {
+  margin-left: auto;
+  color: var(--oi-blue);
+  font-size: 12px;
+  font-weight: 600;
+}
+.optsection .optgrid {
+  display: grid;
+  gap: 10px;
+  padding: 0 12px 6px;
+}
+.optgrid.n1 {
+  grid-template-columns: minmax(0, 1fr);
+}
+.optgrid.n2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+/* a section of one group lays its rows in two columns, so it is half as tall */
+.optgrid.n1 .optrows {
+  columns: 2;
+  column-gap: 28px;
+}
+.optrows .opt {
+  break-inside: avoid;
+}
+/* on a phone each section's groups and rows stand in one column, and a switch's tail wraps, so its choices keep
+   their width instead of running over the next column's rows */
+@media (max-width: 860px) {
+  .optgrid.n2 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .optgrid.n1 .optrows {
+    columns: 1;
+  }
+  .optcard .opt.sel .tail {
+    flex-wrap: wrap;
+    flex-shrink: 1;
+    min-width: 0;
+  }
+  .optcard .opt.sel .tail .seg {
+    flex-shrink: 0;
+  }
+}
+.optcard {
+  padding: 8px 12px;
+}
+.optsection .optcard {
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+  background: none;
+}
+.optcard h3 {
+  margin: 0 0 3px;
+  font-size: 14px;
+}
+/* Compact controls keep one open Study options section within the desktop panel. */
+.optcard .opt {
+  padding-block: 1px;
+  min-height: 20px;
+}
+.opt {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  line-height: 1.3;
+  padding: 3px 4px;
+  border-radius: 4px;
+  border: 1px solid transparent;
+  min-height: 24px;
+}
+.opt.sel {
+  flex-wrap: wrap;
+}
+.opt .lbl {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.opt .lbl small {
+  color: var(--ink-3);
+  font-size: 11px;
+}
+.opt .seg {
+  flex: 0 1 auto;
+}
+.opt.sel .tail {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: 0 0 auto;
+  margin-left: auto;
+}
+.opt .seg button {
+  font-size: 11px;
+  padding: 1px 6px;
+}
+/* a switch's choices in a dropdown (electric cooking): words in the body's type, as narrow as the
+   longest choice */
+.opt select {
+  font-family: var(--body);
+  font-size: 12px;
+  padding: 2px 6px;
+  max-width: 100%;
+}
+.opt .boolean-choice {
+  padding: 0 2px;
+}
+.opt.is-planned,
+.opt.is-locked,
+.opt.is-elsewhere {
+  color: var(--ink-2);
+}
+.opt.is-planned .lbl {
+  color: var(--ink-3);
+}
+.opt.staged {
+  border-color: var(--oi-blue);
+}
+.opt .ms {
+  font-style: normal;
+  font-size: 11px;
+  color: var(--planned-ink, #5b6b8c);
+  white-space: nowrap;
+}
+.opt .ms.locked {
+  color: var(--ink-3);
+}
+/* a view row's mark: what the pages show, no run */
+.opt .ms.view {
+  color: var(--ink-3);
+}
+.opt .usd input {
+  width: 64px;
+  font-size: 12px;
+}
+/* the line under an entered value the switch shows: lever 2's note */
+.opt .rowvalue-note {
+  display: block;
+  white-space: normal;
+}
+.opt i.d,
+.presets i.d {
+  flex: 0 0 8px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--good);
+}
+.opt i.d.p {
+  background: transparent;
+  border: 1.5px dashed var(--planned, #5b6b8c);
+  box-sizing: border-box;
+}
+.optbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+  font-size: 13px;
+  min-height: 30px;
+}
+.optbar.held {
+  font-weight: 600;
+}
+.inplace {
+  margin: 0 0 8px;
+}
+.inplace-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 14px;
+}
+.inplace .opt {
+  flex: 0 1 auto;
+}
+.inplace .optbar {
+  margin-top: 2px;
+  min-height: 24px;
+}
+/* the compact card: one line, the checkbox as tall as its words (as on an option card) */
+.inplace.compact .opt input[type="checkbox"] {
+  margin-block: 0;
+}
+table.rerun {
+  width: 100%;
+  font-size: 12.5px;
+}
+table.rerun td {
+  vertical-align: top;
+  padding: 5px 8px;
+}
+table.rerun td:nth-child(2) {
+  width: 50%;
+}
+table.rerun code {
+  font-size: 11.5px;
+  /* under the switch's name: what it sets in reader words keeps its words, and a raw key in
+     working notes may break anywhere it must */
+  overflow-wrap: break-word;
+}
+table.rerun code.raw {
+  overflow-wrap: anywhere;
+}
+table.rerun .sets {
+  margin-top: 2px;
+}
+
+.price-date {
+  display: inline-block;
+  margin-left: 0.5em;
+  color: var(--ink-2);
+  font-weight: normal;
+}
+/* an acronym or a raw dataset name in reader mode: dotted, and its hint on hover or tap */
+::highlight(term) {
+  text-decoration: underline dotted var(--ink-3);
+  text-underline-offset: 3px;
+}
+body.term-hover {
+  cursor: help;
+}
+.term-hint {
+  position: fixed;
+  z-index: 1000;
+  max-width: min(320px, calc(100vw - 16px));
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.45;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  pointer-events: none;
+}
+.term-hint strong {
+  display: block;
+  margin-bottom: 2px;
+}
+
+/* a price more than 90 days older than the run: its date in bold, the age in its tooltip */
+.price-date.old {
+  font-weight: 600;
+}
+
+/* Seen and said: the district's text, Commons photos, news leads */
+.seen-text { margin: 0 0 8px; }
+.seen-text p { margin: 4px 0 0; }
+.seen-photos { display: flex; flex-wrap: wrap; gap: 8px; }
+.seen-photos a { display: flex; flex-direction: column; width: 120px; text-decoration: none; }
+.seen-photos img { width: 120px; height: 80px; object-fit: cover; border-radius: 4px; background: var(--line); }
+
+/* Around the site: the context lines under the flags */
+.around-lines { table-layout: fixed; width: 100%; }
+.around-lines col.around-name { width: 36%; }
+.around-lines col.around-tag { width: 36px; }
+.around-lines td { vertical-align: top; }
+.around-lines td:first-child { white-space: normal; color: var(--ink-2); }
+.around-lines td:last-child { text-align: right; }
+.around-lines tr.around-group th { background: var(--bg); }
+
+.around-lines tr.around-group th { text-align: left; padding-top: 8px; font-weight: 600; }
+.around-summary { margin-top: 8px; }
+
+/* The tools stay visible above the one scrolling list. */
+.twin-toolbar { display: flex; flex-direction: column; gap: 10px; }
+.twin-toolbar p { margin: 0; }
+.twin-toolbar .modes { flex-wrap: wrap; }
+.twin-toolbar button[aria-pressed="true"] { border-color: var(--ink); background: var(--paper-2); }
+.twin-toolbar input[type="number"] { width: 60px; }
+.twin-toolbar label { font-size: 13px; }
+.twin-row { display: flex; gap: 8px; align-items: center; justify-content: space-between; padding: 9px 4px; border-bottom: 1px solid var(--line); font-size: 13px; }
+.twin-row.unsaved { border-left: 4px solid rgb(213, 94, 0); padding-left: 8px; }
+.twin-row > span { min-width: 0; overflow-wrap: anywhere; }
+
+/* What the top bar's switches mean */
+.switchhelp {
+  position: relative;
+  display: inline-flex;
+  margin-left: -10px;
+}
+.switchhelp .info {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink-2);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 0;
+  line-height: 1;
+}
+.switchhelp-box {
+  /* placed under its button in the window, inside a 16 px gutter (SwitchHelp.tsx) */
+  position: fixed;
+  z-index: 40;
+  width: min(340px, calc(100vw - 32px));
+  background: var(--panel);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: 0 6px 24px rgb(0 0 0 / 14%);
+  padding: 10px 12px;
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+.switchhelp-box p {
+  margin: 0 0 6px;
+}
+.switchhelp-box p:last-child {
+  margin-bottom: 0;
+}
+
+/* What's next is a small button beside the page's title */
+.ph button.whatsnext {
+  margin-left: 10px;
+  vertical-align: 4px;
+  min-height: 24px;
+  border-radius: 7px;
+}
+
+/* the What's next drawer: one entry a line, a light status chip before it */
+.wn-list {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+}
+.wn-list li {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 13.5px;
+}
+.wn-chip {
+  flex: 0 0 auto;
+  min-width: 4.2em;
+  text-align: center;
+  font-size: 11.5px;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 1px 8px;
+}
+.wn-done {
+  background: #e3f3ec;
+  color: #00573f;
+}
+.wn-next {
+  background: #fbebc8;
+  color: #7a5000;
+}
+.wn-later {
+  background: #ece8e2;
+  color: #5a4f46;
+}
+.wn-ms {
+  color: var(--ink-3);
+  font-size: 12px;
+}
+.wn-coming {
+  border: 1px dashed var(--line);
+  border-radius: var(--radius);
+  padding: 8px 12px;
+  margin: 8px 0;
+  font-size: 13.5px;
+}
+.wn-coming h3 {
+  font-family: var(--body);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  margin: 0 0 4px;
+}
+.wn-coming ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+/* the one "Coming later" line at the bottom of a sub-page, the same everywhere */
+.panel .later {
+  margin-top: 14px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--line);
+  font-size: 13px;
+  color: var(--ink-2);
+}
+/* placed by a page right under its sentence block: the block's own margin parts them */
+.panel .later.tight {
+  margin-top: 0;
+}
+.panel .later .later-ms {
+  color: var(--ink-3);
+}
+
+/* The run's outputs, step by step, on Settings, Data and licences */
+.stepdownloads h3 {
+  font-family: var(--body);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin: 4px 0;
+}
+.stepdownloads-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.stepdownloads-list .btn {
+  height: auto;
+  min-height: 30px;
+  padding: 2px 10px;
+  font-size: 13px;
+}
+
+/* Read by a screen reader, not shown */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* the skip link (WCAG 2.4.1): hidden until a keyboard reaches it */
+.skip {
+  position: absolute;
+  left: 8px;
+  top: -48px;
+  z-index: 100;
+  background: var(--panel);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  padding: 8px 12px;
+  text-decoration: none;
+}
+.skip:focus {
+  top: 8px;
+}
+.panel:focus {
+  outline: none;
+}
+
+/* the page an unknown address opens */
+.notfound h2 {
+  font-size: 20px;
+  margin: 0 0 6px;
+}
+
+/* the map's sources read as links (WCAG 1.4.1) */
+.maplibregl-ctrl-attrib a {
+  text-decoration: underline;
+}
+
+/* checkboxes and radios big enough to hit (WCAG 2.5.8) */
+.panel input[type="checkbox"],
+.panel input[type="radio"],
+.legend input[type="checkbox"] {
+  min-width: 16px;
+  min-height: 16px;
+}
+
+/* The map fills the space right of the rail, the page floats over it in a panel with three widths,
+   and the map's own controls sit left of the panel. Below 900 px the map and the panel stack, as
+   v3 does on a phone. Every tab was laid out in v3's panel, 600 x 729 px at 1440 x 900, so the
+   panel gives it that room: Narrow opens 600 px wide there, and the head keeps to the title's
+   line, the question's and the tabs'. */
+
+.app > .body.v4 {
+  position: relative;
+}
+
+.body.v4 > .steprail {
+  z-index: 6;
+}
+
+/* the rail folded to the steps' numbers and dots */
+.body.v4.rail-mini > .steprail {
+  flex-basis: 58px;
+  width: 58px;
+}
+.body.v4.rail-mini > .steprail .step {
+  font-size: 0;
+  gap: 4px;
+  padding: 0 6px;
+}
+.body.v4.rail-mini > .steprail .step .n {
+  font-size: 12.5px;
+}
+/* folded to numbers: a line between groups, not their headings */
+.body.v4.rail-mini > .steprail .railhead {
+  display: none;
+}
+.body.v4.rail-mini > .steprail .railgroup + .railgroup {
+  border-top: 1px solid var(--line);
+  margin-top: 4px;
+  padding-top: 4px;
+}
+.body.v4 > .railtoggle {
+  position: absolute;
+  left: 160px;
+  bottom: 8px;
+  z-index: 7;
+  min-width: 28px;
+  min-height: 28px;
+  padding: 0 6px;
+  border-radius: 8px;
+}
+.body.v4.rail-mini > .railtoggle {
+  left: 15px;
+}
+/* the rail's last row, Settings, ends before the fold button, so the button never sits inside
+   it when Settings is open */
+.body.v4:not(.rail-mini) > .steprail > .step:last-child {
+  margin-right: 36px;
+}
+
+.body.v4 > main.canvas {
+  flex: 1 1 auto;
+  min-width: 0;
+  position: relative;
+  /* the floating panel's width: Narrow is the reader's own, 420 px unless they drag the panel's
+     edge, never so wide the map goes; the map's controls stand clear of it */
+  --pw: min(var(--narrow, 420px), calc(100% - 160px));
+}
+/* Wide's and Full's own sizes, dragged at the panel's edge */
+.body.v4 > main.canvas.w-wide {
+  --pw: var(--wide, 64%);
+}
+/* the panel hidden: the whole map, its controls back at the window's edge */
+.body.v4 > main.canvas.panel-hidden {
+  --pw: 0px;
+}
+main.canvas > .floatpanel[hidden] {
+  display: none;
+}
+.body.v4 > main.canvas.w-full {
+  --pw: calc(var(--full, 100%) - 24px);
+}
+
+main.canvas > .mapwrap:not(.full) {
+  position: absolute;
+  inset: 0;
+  height: auto;
+  max-height: none;
+  border: 0;
+  border-radius: 0;
+}
+
+main.canvas > .floatpanel {
+  position: absolute;
+  top: 4px;
+  right: 12px;
+  bottom: 4px;
+  width: var(--pw);
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgb(43 36 32 / 12%);
+  overflow: hidden;
+}
+
+.floatpanel > .ph {
+  padding: 3px 16px 0;
+}
+.floatpanel > .ph h1 {
+  line-height: 1.2;
+}
+.floatpanel > .ph button.whatsnext {
+  vertical-align: 3px;
+}
+/* the page's question on a line of its own under the title, not wrapped around the width
+   switch */
+.floatpanel > .ph .q {
+  display: block;
+  margin: 1px 0 0;
+  font-size: 13px;
+  line-height: 1.25;
+}
+/* every sub-page's tab in sight across the panel's top: the strip wraps onto a second row where
+   the panel is narrow, in place of a More list. On a phone the panel sits under the map and the
+   strip scrolls, as in v3. */
+.floatpanel > .ph .tabs {
+  margin-top: 0;
+  flex-wrap: wrap;
+  overflow-x: visible;
+  column-gap: 2px;
+  row-gap: 0;
+}
+/* the question clear of the title's descenders; 25 px tall, so a second row costs the panel
+   25 px, not 30 (still above the 24 px a pointer target needs) */
+.floatpanel > .ph .tab {
+  height: 25px;
+  padding: 0 9px;
+  font-size: 14px;
+}
+@media (max-width: 900px) {
+  .floatpanel > .ph .tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+}
+.floatpanel > .ph .widths {
+  float: right;
+  display: inline-flex;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  margin-left: 8px;
+}
+.floatpanel > .ph .widths button {
+  border: 0;
+  border-radius: 0;
+  background: var(--panel);
+  padding: 2px 10px;
+  min-height: 28px;
+  font-size: 13px;
+}
+.floatpanel > .ph .widths button.on {
+  background: var(--accent-soft);
+  font-weight: 600;
+}
+
+.floatpanel > .panel {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  border: 0;
+  border-radius: 0;
+  padding: 14px 18px;
+  gap: 12px;
+}
+.floatpanel > .panel > * {
+  flex-shrink: 0;
+}
+
+/* the map's controls: the zoom, the scale, the sources and the basemap's credit stand left of
+   the panel (in full screen, at the window's edge) */
+main.canvas .mapwrap .maplibregl-ctrl-top-right,
+main.canvas .mapwrap .maplibregl-ctrl-bottom-right,
+main.canvas .mapwrap .mapcredit {
+  right: calc(var(--pw) + 24px);
+}
+main.canvas .mapwrap.full .maplibregl-ctrl-top-right,
+main.canvas .mapwrap.full .maplibregl-ctrl-bottom-right,
+main.canvas .mapwrap.full .mapcredit {
+  right: 10px;
+}
+/* the 3D model's two cards, the year's energy and the verdict, and its sources stand left of
+   the panel too */
+main.canvas .mapwrap .model-overlays {
+  right: calc(var(--pw) + 24px);
+  top: 52px;
+  width: 200px;
+}
+main.canvas .mapwrap .mapscene .sceneattr {
+  right: calc(var(--pw) + 18px);
+  max-width: calc((100% - var(--pw) - 24px) * 0.55);
+}
+main.canvas .mapwrap.full .model-overlays {
+  right: 12px;
+}
+main.canvas .mapwrap.full .mapscene .sceneattr {
+  right: 6px;
+}
+.mapwrap .mapcredit {
+  position: absolute;
+  bottom: 34px;
+  z-index: 3;
+  max-width: 340px;
+  font-size: 11px;
+  line-height: 1.3;
+  color: var(--ink-2);
+  background: rgb(255 253 249 / 88%);
+  border-radius: 4px;
+  padding: 2px 6px;
+}
+.mapwrap .mapcredit a {
+  color: inherit;
+  text-decoration: underline;
+}
+/* above the scale, which stands above the Drawn at chip, as v3's credit does */
+.mapwrap.drawn .mapcredit {
+  bottom: 70px;
+}
+/* every source, behind the map's Sources button */
+body.frame-v4 .mapwrap:not(.sources-open) .maplibregl-ctrl-attrib {
+  display: none;
+}
+body.frame-v4 .mapwrap.sources-open .maplibregl-ctrl-attrib {
+  margin-bottom: 30px;
+  max-width: 360px;
+}
+body.frame-v4 .mapwrap.sources-open .maplibregl-ctrl-attrib .maplibregl-ctrl-attrib-inner {
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .app > .body.v4 {
+    flex-direction: column;
+  }
+  .body.v4 > .railtoggle,
+  .floatpanel > .ph .widths {
+    display: none;
+  }
+  .body.v4 > main.canvas {
+    display: flex;
+    flex-direction: column;
+    --pw: 0px;
+  }
+  /* the map as tall as v3's on a phone, the window less the top bar's room: at 45% of the
+     window a long legend, such as the grid's, ran into the basemap's credit */
+  main.canvas > .mapwrap:not(.full) {
+    position: relative;
+    height: calc(100vh - 200px);
+    min-height: 340px;
+    max-height: 900px;
+  }
+  main.canvas > .floatpanel {
+    position: static;
+    width: auto;
+    border-radius: 0;
+    box-shadow: none;
+    border-left: 0;
+    border-right: 0;
+  }
+  /* a table or a row wider than a phone scrolls sideways inside the panel, where the earlier
+     frame scrolled the whole page; the panel's box would otherwise cut it off */
+  .floatpanel > .panel {
+    overflow-x: auto;
+  }
+}
+
+/* the frame switch at the head of Settings */
+.frame-switch {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 6px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.frame-switch input {
+  margin-top: 3px;
+}
+.frame-switch .note {
+  display: block;
+  font-weight: 400;
+}
+
+/* the panel at full width covers the map: its buttons and credits stay out of sight */
+main.canvas.w-full > .mapwrap:not(.full) .mapside,
+main.canvas.w-full > .mapwrap:not(.full) .mapcredit,
+main.canvas.w-full > .mapwrap:not(.full) .mapdrawn,
+main.canvas.w-full > .mapwrap:not(.full) .maplibregl-control-container {
+  display: none;
+}
+
+/* The top bar's one "Run with changes" button and its list */
+.runchanges {
+  position: relative;
+  display: inline-flex;
+}
+.runchanges-box {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 40;
+  width: min(420px, calc(100vw - 32px));
+  background: var(--panel);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: 0 6px 24px rgb(0 0 0 / 14%);
+  padding: 10px 12px;
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+.runchanges-box ul {
+  list-style: none;
+  margin: 0 0 8px;
+  padding: 0;
+}
+.runchanges-box li {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  padding: 5px 0;
+  border-bottom: 1px solid var(--line);
+}
+/* a choice held for the next run: dashed, so it reads as picked but not yet run */
+button.held {
+  outline: 2px dashed var(--accent);
+  outline-offset: 1px;
+}
+/* the narrative block at the top of every sub-page: what the tab shows, filled from the run, then
+   why it matters and what the reader can change in note type */
+.narrative {
+  margin: 0 0 10px;
+}
+.narrative p {
+  margin: 0;
+}
+/* a named source in a sentence: its full reference on the hover */
+.narrative .cite {
+  text-decoration: underline dotted;
+  text-underline-offset: 2px;
+  cursor: help;
+}
+.narrative .shows {
+  font-size: 14px;
+  line-height: 1.4;
+}
+.narrative .why {
+  margin-top: 3px;
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: var(--ink-2);
+}
+.narrative .why b {
+  font-weight: 600;
+  color: var(--ink);
+}
+/* the line that tells a tab's two words apart, read as the opening's last line */
+.tab-words {
+  /* 3 px under the opening, as its own last line sits, inside the panel's 12 px gap */
+  margin: -19px 0 6px;
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: var(--ink-2);
+}
+.tab-words b {
+  font-weight: 600;
+  color: var(--ink);
+}
+/* a tab that prints its own answer sentence says what it shows there: the block keeps only why it
+   matters and what can be changed */
+.panel:has([data-testid="answer"]) > .narrative .shows {
+  display: none;
+}
+.panel:has([data-testid="answer"]) > .narrative .why {
+  margin-top: 0;
+}
+/* the study's name in the top bar, a click to rename it */
+.sitechip button.studyname {
+  border: 0;
+  padding: 0;
+  background: none;
+  font: inherit;
+  font-weight: 600;
+  color: inherit;
+  text-align: left;
+  cursor: text;
+}
+.sitechip button.studyname:hover {
+  text-decoration: underline dotted;
+}
+.sitechip .studyname-edit {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.sitechip .studyname-edit input {
+  width: 180px;
+  font: inherit;
+  padding: 2px 6px;
+}
+
+/* the team access key's prompt: over everything, until a key is given */
+.keyprompt {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(20, 16, 12, 0.45);
+  padding: 16px;
+}
+.keyprompt-box {
+  background: var(--panel);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 20px 24px;
+  max-width: 440px;
+  width: 100%;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+.keyprompt-box h2 {
+  margin: 0 0 8px;
+}
+.keyprompt-box input {
+  width: 100%;
+  margin: 6px 0 12px;
+  font: inherit;
+  padding: 6px 8px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--bg, #fff);
+  color: inherit;
+}
+
+/* Context's Growth, Night lights and People: two of the kit's charts side by side where the panel
+   has room, one above the other where it hasn't */
+.row.history-charts {
+  align-items: flex-start;
+}
+.row.history-charts > * {
+  flex: 1 1 240px;
+  min-width: 0;
+}
+
+/* Around the site: each group's line on why it matters, under its name, wrapping within the
+   table's width */
+.around-lines tr.around-group th {
+  white-space: normal;
+}
+
+/* on a phone a line's name stands on its own row above its reading and tag, so the reading
+   keeps the width (the names don't wrap at 1440, and pushed it off a phone's screen) */
+@media (max-width: 860px) {
+  .around-lines tr:not(.around-group) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .around-lines tr:not(.around-group) td:first-child {
+    grid-column: 1 / -1;
+    white-space: normal;
+    border-bottom: 0;
+    padding-bottom: 0;
+    color: var(--ink-3);
+  }
+}
+
+.around-group .around-why {
+  display: block;
+  font-weight: normal;
+  color: var(--ink-3);
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+/* Seen and said: each section's line on what it is, tight under its title */
+.note.seen-why {
+  margin: 0 0 6px;
+}
+
+/* The grid's route table: the headers wrap, so at 390 every column stays in its box ("priced km"
+   was cut at the right) */
+table.route-table th.n {
+  white-space: normal;
+}
+
+/* How this is calculated, folded in a map legend */
+.maplegend button.why {
+  background: none;
+  border: 0;
+  padding: 0;
+  min-height: 24px;
+  color: var(--accent-ink);
+  font-weight: 600;
+  font-size: 11px;
+}
+.maplegend .why-box {
+  margin-top: 4px;
+  font-size: 11.5px;
+}
+
+/* Context's Served today: the sentence on how a building counts as served, and the ring's caption
+   that it is the share lit */
+.served-top {
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+/* a missing value's reason, on its own line under "Not yet available" */
+.missing-why {
+  display: block;
+  color: var(--ink-3);
+  font-size: 12px;
+}
+.served-lead {
+  margin: 0;
+  flex: 1 1 12rem;
+}
+/* the lit areas' count under the ring, close under it so the card fits one screen */
+p.served-areas {
+  margin: 0 0 8px;
+}
+figure.served-ring {
+  margin: 0;
+  text-align: center;
+}
+figure.served-ring figcaption {
+  margin-top: 2px;
+}
+
+.wealth-spending {
+  margin: 4px 0 0;
+}
+.wealth-spending > div {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+  padding: 4px 0;
+  border-bottom: 1px solid var(--line);
+}
+.wealth-spending dd {
+  margin: 0;
+}
+
+/* what the studies behind a tab found, under what it shows, with its sources in the same box as
+   How this is calculated */
+.narrative .found {
+  margin-top: 3px;
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: var(--ink-2);
+}
+.narrative .found b {
+  font-weight: 600;
+  color: var(--ink);
+}
+.narrative .found button.sources {
+  margin: 0;
+  font-size: 11px;
+  line-height: inherit;
+  color: var(--accent-ink);
+  font-weight: 600;
+  background: none;
+  border: 0;
+  padding: 0 4px;
+  min-width: 24px;
+  min-height: 24px;
+}
+.narrative .why-box {
+  margin-top: 4px;
+}
+.narrative .why-box ul {
+  margin: 0;
+  padding-left: 16px;
+}
+
+/* Price's offer, two fields to a row where the panel has room */
+.offer.two-up {
+  grid-template-columns: 1fr auto 1fr auto;
+}
+.offer.two-up input {
+  width: 84px;
+}
+@media (max-width: 700px) {
+  .offer.two-up {
+    grid-template-columns: 1fr auto;
+  }
+}
+
+/* the panel's left edge, dragged to set the width it is in */
+.floatpanel > .panelgrip {
+  position: absolute;
+  left: -5px;
+  top: 0;
+  bottom: 0;
+  width: 10px;
+  cursor: col-resize;
+  z-index: 6;
+  touch-action: none;
+}
+/* a phone shows the page under the map, at the window's width: no edge to drag */
+@media (max-width: 860px) {
+  .floatpanel > .panelgrip {
+    display: none;
+  }
+}
+.floatpanel > .panelgrip:hover,
+.floatpanel > .panelgrip:focus-visible {
+  background: linear-gradient(90deg, transparent 3px, var(--accent) 3px, var(--accent) 6px, transparent 6px);
+  outline: none;
+}
+.floatpanel > .ph .widths button.hidepanel {
+  border-left: 1px solid var(--line);
+}
+/* the panel hidden: one button brings it back, at the map's right edge */
+/* the hidden card's stub: the page it holds and Show, where the card was, clear of the
+   map's zoom buttons at the window's edge */
+main.canvas > .showpanel {
+  position: absolute;
+  top: 6px;
+  right: 64px;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: calc(100% - 140px);
+  padding: 8px 10px 8px 14px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgb(43 36 32 / 12%);
+}
+main.canvas > .showpanel .sp-where {
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+main.canvas > .showpanel .sp-where .n {
+  margin-right: 6px;
+  color: var(--ink-3);
+}
+main.canvas > .showpanel .btn {
+  flex: 0 0 auto;
+}
+
+/* Next and Previous at the panel's foot, outside what scrolls */
+.floatpanel > .subnav {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  /* one slim line: it takes its height from every sub-page, so it keeps to 31 px */
+  padding: 3px 12px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+}
+.floatpanel > .subnav button {
+  padding: 1px 10px;
+  min-height: 24px;
+  max-width: 42%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.floatpanel > .subnav button.next {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #2a2420;
+  font-weight: 600;
+}
+.floatpanel > .subnav .where {
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+
+/* the map's key: the page's layer toggles by theme, then the legend, in one box the reader
+   collapses to its heading */
+.maplegend.mapkey {
+  padding: 0;
+  max-height: min(62vh, 560px);
+  display: flex;
+  flex-direction: column;
+}
+.maplegend.mapkey[hidden] {
+  display: none;
+}
+.mapkey > .keyhead {
+  border: 0;
+  background: transparent;
+  text-align: left;
+  font-weight: 600;
+  font-size: 12px;
+  padding: 6px 10px;
+  min-height: 0;
+  border-radius: 8px;
+}
+.mapkey > .keybody {
+  padding: 0 10px 8px;
+  overflow-y: auto;
+  min-height: 0;
+}
+.mapkey > .keybody[hidden] {
+  display: none;
+}
+.mapkey .maplayers:empty {
+  display: none;
+}
+
+.mapkey .maplayers-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-bottom: 6px;
+  margin-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+}
+.mapkey .maplayers-group > b {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-3);
+}
+.mapkey .maplayers-group .chips {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.mapkey .maplayers-group .chip {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  font-size: 12px;
+}
+
+/* the female- and male-headed split's reason, in its tile's place while the run has no figure */
+.tiles > .split-why {
+  margin: 0;
+  align-self: center;
+}
+
+/* a placeholder rate says so in place; its basis is on the hover */
+.placeholder-rate {
+  text-decoration: underline dotted;
+  text-underline-offset: 2px;
+  cursor: help;
+}
+
+/* a done item's link, for the reader */
+.wn-built {
+  color: var(--ink-3);
+  font-size: 12px;
+}
+
+.as-of-line { gap: 12px; align-items: baseline; flex-wrap: wrap; margin-top: 8px; }
+.as-of-line .card-figures { margin: 0; }
+.as-of-line form { gap: 8px; align-items: baseline; }
+.as-of-line > .note { flex-basis: 100%; margin: 0; }
+.card-figures b { font-weight: 600; color: var(--ink); }
+
+/* Community, Homesteads: what a homestead is, a diagram in the map's green outline and its key */
+.homestead-what { display: flex; gap: 14px; align-items: flex-start; flex-wrap: wrap; margin: 8px 0; font-size: 13px; line-height: 1.45; }
+.homestead-what > div { flex: 1 1 220px; min-width: 0; }
+.homestead-diagram { flex: 0 0 auto; max-width: 100%; height: auto; }
+.homestead-diagram .hd-l { font-size: 10px; fill: var(--ink-3); }
+.homestead-what .hd-swatch { display: inline-block; width: 14px; height: 10px; border: 2px solid var(--oi-green); border-radius: 3px; vertical-align: -1px; margin-right: 4px; }
+
+/* Site card in groups: each group a small heading over its tiles */
+.card-groups { display: grid; gap: 6px; margin-top: 2px; }
+.card-group h3 { margin: 0 0 3px; font-family: var(--body); font-size: 12px; font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+.card-group .tiles { margin: 0; }
+/* a tile whose value is a word or a name (Tile's `text`): the body face, wrapping, so a
+   province or a settlement type stays inside its tile */
+.tile .v > .num.txt { font-family: var(--body); font-size: 16px; font-weight: 600; line-height: 1.25; white-space: normal; overflow-wrap: anywhere; min-width: 0; }
+.card-group .tile { padding-top: 8px; padding-bottom: 8px; }
+/* The Results map (page 10): its layer controls in the map's key, one row a
+   layer (the name, how it is shown, and On top), and its list of layers by theme */
+.mapkey .maplayers-group .rm-row { display: grid; grid-template-columns: minmax(0, 1fr) 112px 56px; gap: 4px; align-items: center; font-size: 12px; }
+.mapkey .maplayers-group .rm-row .rm-name { min-width: 0; }
+.mapkey .maplayers-group .rm-row select { font: inherit; font-size: 12px; padding: 1px 2px; width: 100%; }
+.mapkey .maplayers-group .rm-row .rm-front { font-size: 11px; padding: 1px 6px; min-height: 0; }
+.results-map-layers { min-width: 560px; }
+/* Supply, Sizes: four headline sizes or more on one row, so Sizes keeps one screen */
+.panel .tiles.t3:has(> .tile:nth-child(4)):has(~ .supply-serves) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+/* the run's own layers in the map key: a toggle each, the shown one's legend */
+.run-layers { display: grid; gap: 4px; margin-top: 6px; }
+.run-layer .chip { display: inline-flex; gap: 6px; align-items: center; }
+.run-ramp .bar { height: 8px; border-radius: 2px; margin: 3px 0 1px; }
+.run-ramp .ends { display: flex; justify-content: space-between; font-size: 11px; color: var(--ink-2); }
+.run-classes { display: grid; gap: 2px; margin-top: 2px; }
+
+/* Home's example studies: the demo's sites as chips, the papers' in one menu */
+.home-examples { display: grid; gap: 6px; }
+.home-examples .chips { align-items: center; }
+.home-examples .examples-label { font-size: 13px; font-weight: 600; margin-right: 4px; }
+.home-examples .examples-menu { gap: 8px; align-items: center; }
+/* a study's card from its dot on Home's map: over the map's open part, bottom left, clear of the
+   floating page on the right; on a phone, at the top of the page below the map. The selected dot
+   carries a ring (Home.tsx) */
+.mapwrap > .mapcard {
+  position: absolute;
+  left: 10px;
+  bottom: calc(10px + var(--map-foot, 30px));
+  z-index: 5;
+  width: min(320px, calc(100% - 20px));
+}
+.dotcard {
+  display: grid;
+  gap: 4px;
+  padding: 10px 12px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: 0 6px 24px rgb(43 36 32 / 12%);
+}
+.dotcard:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.dotcard p { margin: 0; }
+.dotcard .dotcard-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.dotcard h3 { margin: 0; font-size: 15px; }
+.dotcard .dotcard-head button.link { font-size: 20px; line-height: 1; min-width: 28px; min-height: 28px; }
+.dotcard .head { font-weight: 600; }
+.dotcard .row { margin-top: 4px; }
+.panel > .dotcard { margin-bottom: 8px; }
+/* on a phone the card's buttons are a thumb's size (44 px targets) */
+@media (max-width: 860px) {
+  .dotcard .dotcard-head button.link,
+  .dotcard .row > button { min-height: 44px; min-width: 44px; }
+}
+/* the key's own text, not the browser's monospace face */
+.maplegend .dot-picker { margin-top: 6px; max-width: 100%; font: inherit; font-size: 12px; }
+/* the ranks: where this place sits among its district's, province's and country's settlements */
+.ranks .rank { margin: 6px 0 10px; }
+.ranks .rank > p { margin: 0 0 4px; }
+.ranks ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; }
+/* the block at a scroll box's end (ranksContext.tsx): clear of the box's border */
+.scrollbox > .ranks { padding: 4px 10px 8px; margin: 0; }
+.ranks li { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 8px; align-items: center; font-size: 13px; line-height: 1.35; }
+/* the rank bar: the track, the quartile ticks, the shared span, the place */
+.rank-bar .rank-track { fill: var(--notyet); }
+.rank-bar .rank-tick { fill: var(--ink-3); opacity: 0.45; }
+.rank-bar .rank-tie { fill: var(--accent); opacity: 0.25; }
+.rank-bar rect.here { fill: var(--accent); }
+/* the set's histogram: the area's places by figure, this place's bar dark */
+.rank-hist rect { fill: var(--notyet); }
+.rank-hist rect.here { fill: var(--accent); }
+.ranks .rank-caption, .ranks .rank-read { margin: 0 0 4px; }
+/* a figure drawn wide (Wealth's histograms on the page, not behind a hover): a row per level, its
+   words over its full-width bars, each bar's count above it */
+.ranks .rank-wide-list { gap: 10px; }
+.ranks .rank-wide-list li { display: block; }
+.ranks .rank-wide-list li > span { display: block; margin: 0 0 2px; }
+.rank-wide rect { fill: var(--notyet); }
+.rank-wide rect.here { fill: var(--accent); }
+.ck-svg.rank-wide .rank-count.here { fill: var(--accent-ink); font-weight: 600; }
+.rank-wide .rank-mark { fill: var(--accent-ink); }
+.ck-svg.rank-wide .rank-mark-text { fill: var(--accent-ink); font-weight: 600; }
+/* Supply, Sizes as one view: two charts side by side, the battery beside the capacity, then how
+   the system grows beside what it is sized to serve, then the sources considered */
+.supply-sizes-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: start; margin: 4px 0 6px; }
+.supply-cap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: start; }
+.supply-battery { display: grid; gap: 1px; padding: 6px 10px; border-left: 4px solid; font-size: 12px; margin-top: 22px; min-width: 96px; }
+.supply-battery .num { font-size: 15px; }
+.supply-battery .sub { color: var(--ink-3); font-size: 11px; margin-bottom: 4px; }
+.supply-sources caption { text-align: left; font-weight: 600; padding: 4px 0; caption-side: top; }
+.supply-sources td:first-child { white-space: nowrap; }
+.supply-sources .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; vertical-align: -1px; }
+.supply-sources .sub { color: var(--ink-3); font-size: 11px; }
+@media (max-width: 700px) { .supply-sizes-row { grid-template-columns: minmax(0, 1fr); } }
+/* the legend and the CSV link on one line under each Sizes chart, so the sources table keeps rows
+   in sight (the fit rule) */
+.supply-sizes-row .ck { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 8px; margin: 0; }
+.supply-sizes-row .ck > * { grid-column: 1 / -1; }
+.supply-sizes-row .ck > .ck-legend { grid-column: 1; }
+.supply-sizes-row .ck > .ck-foot { grid-column: 2; margin-top: 2px; }
+.supply-sizes-row .ck > .ck-legend + .ck-foot { margin-top: 0; }
+.supply-sizes-row .supply-serves .note { margin: 2px 0 0; }
+.supply-sizes-row.one { grid-template-columns: minmax(0, 1fr); }
+.supply-energy > .supply-serves { margin-top: 6px; }
+.supply-below .callout { margin: 22px 0 0; }
+.panel > p.note[data-testid="supply-prices"] { margin-bottom: 4px; }
+.panel > .supply-sizes-row { margin: 0 0 2px; row-gap: 0; }
+.supply-growth .ck-svg { max-height: 120px; }
+/* Uptake's share curves at 200 px, not the kit's 220: the tab keeps the line that tells uptake
+   from who connects on its one screen at 1440 */
+.share-curves .ck-svg { max-height: 200px; }
+/* both curves at once, side by side where the panel is wide enough */
+.share-curves-both { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; align-items: start; }
+
+/* Site, Combine nearby settlements: the picks and the server's answer */
+.atlas-combine p {
+  margin: 4px 0;
+}
+.atlas-combine .atlas-picks {
+  margin: 4px 0;
+  padding-left: 18px;
+}
+.atlas-combine .atlas-picks li {
+  margin: 2px 0;
+  overflow-wrap: anywhere;
+}
+.atlas-combine .atlas-picks button.link {
+  margin-left: 8px;
+  min-height: 24px;
+}
+
+/* a long list's Previous and Next under it, in place of a box that scrolls */
+.pager {
+  margin: 8px 0 4px;
+  font-size: 13px;
+  color: var(--ink-2);
+}
+
+/* Demand, Households by group: what a household of each group runs, one line a group, its
+   watts in the margin */
+h3.runs-head {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-3);
+  margin: 8px 0 2px;
+}
+
+dl.runs {
+  margin: 0;
+  font-size: 11.5px;
+  line-height: 1.3;
+}
+
+dl.runs > div {
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: 8px;
+  padding: 1px 0;
+}
+
+dl.runs dt {
+  font-weight: 600;
+}
+
+dl.runs dd {
+  margin: 0;
+}
+
+p.types-basis {
+  font-size: 11.5px;
+  line-height: 1.4;
+  margin: 6px 0 0;
+}
+
+/* the household file's link under the table, granular view only */
+p.types-csv {
+  font-size: 12px;
+  margin: 6px 0 0;
+}
+
+/* How a mini-grid gets permission to operate: one short paragraph per heading, each sentence with
+   its article, two columns where the card is wide enough */
+.licence-process h4 { margin: 0 0 4px; font-size: 13px; }
+.licence-process p { margin: 0 0 4px; }
+.licence-sections section { margin-bottom: 8px; }
+.licence-process h4 { break-after: avoid; }
+.licence-process p { orphans: 2; widows: 2; }
+.licence-categories { break-inside: avoid; }
+@media (min-width: 1100px) {
+  .licence-sections { columns: 2; column-gap: 24px; }
+}
+.licence-ref { color: var(--ink-3); font-size: 12px; white-space: nowrap; }
+a.licence-ref { color: var(--ink-3); text-decoration: underline dotted; }
+.licence-categories { border-collapse: collapse; margin: 2px 0 4px; font-size: 13px; }
+.licence-categories th, .licence-categories td { padding: 2px 12px 2px 0; text-align: left; }
+.licence-categories th { color: var(--ink-3); font-weight: 500; }
+.licence-study { font-weight: 500; }
+
+/* Productive use: how an activity's site score is built */
+.score-build { width: 100%; margin: 6px 0; border-collapse: collapse; font-size: 13px; line-height: 1.3; }
+.score-build th, .score-build td { padding: 3px 8px 3px 0; text-align: left; font-weight: 400; vertical-align: baseline; font-variant-numeric: tabular-nums; }
+.score-build thead th { color: var(--muted); font-size: 12px; white-space: nowrap; }
+.score-build .score-component { border-top: 1px solid var(--line); }
+.score-build .score-component th { font-weight: 600; }
+.score-build .score-criterion th { padding-left: 14px; font-size: 12px; color: var(--ink-2); }
+.score-build tfoot th, .score-build tfoot td { font-weight: 600; border-top: 1px solid var(--line); }
+
+/* Demand, What each group runs: the group's appliances beside its day; and each kind of public
+   building with its day */
+.classes-group { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 16px; align-items: start; margin-top: 8px; }
+.classes-table { width: 100%; border-collapse: collapse; font-size: 13px; line-height: 1.3; }
+.classes-table th, .classes-table td { padding: 3px 6px 3px 0; border-top: 1px solid var(--line); text-align: left; font-weight: 400; vertical-align: baseline; }
+.classes-table thead th { border-top: 0; color: var(--muted); font-size: 12px; white-space: nowrap; }
+.classes-table td { font-variant-numeric: tabular-nums; }
+.classes-table .day-line { display: block; }
+.classes-table .public-shape { display: block; font-size: 12px; }
+/* a facility's basis and source on one line each, in full on the hover */
+.public-facilities td:nth-child(n + 3) { max-width: 220px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; }
+@container (max-width: 560px) {
+  .classes-group { grid-template-columns: 1fr; }
+}
+
+/* Wealth's national map of the relative wealth index (RwiMapFigure.tsx) */
+.rwi-map { margin: 0; }
+.rwi-map-title { font-weight: 600; margin: 0 0 6px; }
+.rwi-map-row { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start; }
+.rwi-map-row canvas { display: block; flex: none; cursor: crosshair; }
+.rwi-map-side { flex: 1 1 140px; min-width: 0; }
+/* the wealth card and the national map side by side where their container is wide, one under the
+   other where it is not, as on a phone */
+.wealth-pair { container-type: inline-size; }
+.wealth-pair-grid { display: grid; grid-template-columns: minmax(0, 1fr); column-gap: 24px; }
+@container (min-width: 700px) {
+  .wealth-pair-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+}
+.rwi-key { display: grid; gap: 2px; max-width: 220px; margin: 2px 0 8px; }
+.rwi-ramp { display: block; height: 10px; border-radius: 2px; }
+.rwi-ends { display: flex; justify-content: space-between; font-size: 12px; color: var(--ink-2); }
+.rwi-ring { display: inline-block; width: 10px; height: 10px; border: 2px solid var(--ink); border-radius: 50%; box-shadow: 0 0 0 2px var(--panel); vertical-align: -1px; }
+/* The RAMP archetypes' three citations, one line under a source line */
+.ramp-cites {
+  margin: 2px 0 0;
+  font-size: 12px;
+}
+/* What the card's own width decides (panelWidth.ts sets its data-fit), never the window's.
+   Narrow: each chart the card's width, one under the other */
+.panel[data-fit="narrow"] :is(.supply-sizes-row, .business-two-charts, .business-offers, .business-flow-list, .classes-group) {
+  grid-template-columns: minmax(0, 1fr);
+}
+.panel[data-fit="narrow"] .supply-cap { grid-template-columns: minmax(0, 1fr); }
+.panel[data-fit="narrow"] .supply-battery {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 8px;
+  margin-top: 0;
+}
+.panel[data-fit="narrow"] .supply-battery .sub { margin: 0 10px 0 0; }
+.panel[data-fit="narrow"] .supply-energy .ck + .ck,
+.panel[data-fit="narrow"] .supply-energy > .supply-serves { margin-top: 12px; }
+.panel[data-fit="narrow"] .supply-growth .ck-svg { max-height: 220px; }
+/* a chart's key at narrow: its own line, its CSV link under it */
+.panel[data-fit="narrow"] .supply-sizes-row .ck { grid-template-columns: minmax(0, 1fr); }
+.panel[data-fit="narrow"] .supply-sizes-row .ck > :is(.ck-legend, .ck-foot) { grid-column: 1; }
+/* a wide table scrolls sideways in its own box, and never pushes the card wider than itself */
+.panel[data-fit="narrow"] .scrollbox { overflow-x: auto; }
+.panel[data-fit="narrow"] .classes-table { display: block; overflow-x: auto; }
+/* a picker, a row of controls or a figure's number is never wider than the card */
+.panel[data-fit="narrow"] :is(select, .row, label.row, .tw) { max-width: 100%; min-width: 0; }
+.panel[data-fit="narrow"] > * { max-width: 100%; }
+.panel[data-fit="narrow"] label.row { flex-wrap: wrap; }
+.panel[data-fit="narrow"] .num { white-space: normal; overflow-wrap: anywhere; }
+/* the batch's table is wider than the card at every width */
+.panel[data-page="portfolio"] .scrollbox { overflow-x: auto; }
+/* Network's tables as the phone shows them: a row a block, each figure under its name, and the
+   page's parts one under the other, so nothing after the table is drawn over it */
+.panel[data-fit="narrow"] > .network-page:has(> .scrollbox) { display: block; }
+.panel[data-fit="narrow"] .network-page > .scrollbox { overflow: visible; border: 0; }
+.panel[data-fit="narrow"] .network-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.panel[data-fit="narrow"] .network-table :is(tbody, tr, th, td) { display: block; width: auto; }
+.panel[data-fit="narrow"] .network-table tr { border: 1px solid var(--line); border-radius: 5px; margin: 10px 0; padding: 8px; }
+.panel[data-fit="narrow"] .network-table td::before { content: attr(data-label); display: block; font-size: 11px; font-weight: 600; }
+.panel[data-fit="narrow"] .network-table :is(th, td) { border: 0; padding: 4px; }
+/* the project company's diagram keeps its words readable and scrolls in its own box */
+.panel[data-fit="narrow"] :has(> [data-testid="finance-diagram"]) { overflow-x: auto; }
+.panel[data-fit="narrow"] [data-testid="finance-diagram"] { min-width: 560px; }
+/* what the map says where the open sub-page's own layer is not on it */
+.mapnotice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  max-width: 340px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.35;
+  box-shadow: 0 2px 10px rgb(43 36 32 / 18%);
+  pointer-events: auto;
+}
+.mapnotice[data-kind="lost"] { border-left-color: var(--warn); }
+/* a wait shorter than a second says nothing */
+.mapnotice[data-kind="waiting"] { animation: mapnotice-in 1ms 1s backwards; }
+@keyframes mapnotice-in { from { visibility: hidden; } }
+
+/* Narrow is every page's first width: in a card that narrow a table's heads wrap, in balanced
+   lines, and its cells sit a little closer, so a table fits the card instead of scrolling
+   sideways; a figure keeps to its line */
+.panel[data-fit="narrow"] table.t {
+  font-size: 12px;
+}
+.panel[data-fit="narrow"] table.t th {
+  white-space: normal;
+  text-wrap: balance;
+  font-size: 11px;
+  padding: 4px 4px;
+}
+.panel[data-fit="narrow"] table.t td {
+  padding: 4px 4px;
+}
+.panel[data-fit="narrow"] table.t td:not(.n) {
+  overflow-wrap: anywhere;
+}
+/* a head held to two whole lines at Wide may wrap within them at Narrow */
+.panel[data-fit="narrow"] table.t th .nw {
+  white-space: normal;
+}
+/* a table on its side: its row heads read as the first column's words */
+table.t.turned tbody th {
+  font-weight: 500;
+  color: var(--ink-2);
+  white-space: normal;
+  border-bottom: 1px solid var(--line);
+}

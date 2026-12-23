@@ -1,0 +1,33 @@
+activity_id,rule,source
+agro_input_shop,roadside,ASSUMPTION
+bakery,market_cluster,ASSUMPTION
+bar_restaurant,market_cluster,ASSUMPTION
+barber,market_cluster,existing shop cluster
+brick_press,roadside,ASSUMPTION
+carpentry,roadside,roadside
+cassava_grater,roadside,as milling
+chest_freezer,market_cluster,ASSUMPTION: in a shop
+cinema_tv,market_cluster,ASSUMPTION
+cold_room,landing_site,near the market or landing site
+egg_incubator,centre_of_gravity,ASSUMPTION: home-based
+feed_mill,roadside,ASSUMPTION
+fish_dryer,landing_site,ASSUMPTION: at the landing
+grain_dryer,roadside,as milling
+guest_house,roadside,roadside
+hair_salon,market_cluster,existing shop cluster
+hammer_mill,roadside,"nearest commercial cluster to the main road, kept (PRODUSE p.108)"
+ice_maker,landing_site,near the market or landing site
+irrigation_pump,field_edge,on the field edge nearest the water
+milk_chiller,roadside,roadside
+mobile_money,market_cluster,existing shop cluster
+oil_expeller,roadside,as milling
+phone_charging,market_cluster,existing shop cluster
+poultry_brooder,centre_of_gravity,ASSUMPTION: home-based
+rice_huller,roadside,as milling
+sawmill,roadside,roadside
+shop,market_cluster,ASSUMPTION
+soap_making,market_cluster,ASSUMPTION
+tailoring,market_cluster,existing shop cluster
+thresher_sheller,field_edge,"ASSUMPTION: at the fields, harvest-season work"
+water_kiosk,centre_of_gravity,"settlement centre, as the demand-weighted centre of gravity"
+welding,roadside,ASSUMPTION
